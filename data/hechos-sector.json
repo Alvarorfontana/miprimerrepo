@@ -1,6 +1,17 @@
 {
  "hechos": [
   {
+   "id": "prensa-UUlRkbE5SP29jPTU",
+   "fecha": "2026-11-28",
+   "tipo": "despidos",
+   "cantidad": null,
+   "fuente": "DeGremiales.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbjRjdElSN1d3RDktdmk4dDFBVG82Um9BX1Y4U2h3WnFlS2dEdDUwNVBqR0ltMmdGeTJHcEo3d2dzXzUtelFhU3ZSZWxXLWloeDdVdHRDbTFTUFA5YUZQYmI0TFZjY3VHMFBLTjNQZjFRLXJCT1M5aF9VdGtlek4tSlFFTWFYc0UtVTJyc29XTkgzR3EzUXV1X2xRbnNwR0FWVk5MS1g0Ty0yaU1LTFBJcVZfMUk2V3M3VXFDVlJkN1FMZTRTdlNR?oc=5",
+   "nota": "La UOM frenó los despidos en Electrolux y habrá conciliación obligatoria hasta el 20 de octubre",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-wVWtoM1RRP29jPTU",
    "fecha": "2026-11-27",
    "tipo": "despidos",
@@ -9,7 +20,13 @@
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPREt2dnZPMHJpaDdfT1B0elFrVlUtLWI1Sml6YU53aHE1bWNpbU9tXzNBRzk4U0JDSDAtRWp6eTJLZjRDM2pRWG9IX09iVHJWcXAwdTZWSVB1VlUyMGNMTUhTbVJVeXBxb0xjNmljcU9yVEJCLWxlN2NyX3ZzQTJzaUV6UzgzeTBVRGNIR2FSOEF3X0pLNVdFbV8wX0FxSVkzVXdCbm9zMFdVellMdlNpY2xDcmI4WnpUWWppakFiUTBuU2VVS2Rwa3M4TVpTSnNHS1RuTGM2VkZpSHBiejdYdDZ3NElfakRfczNrSEwyWWtQMGlpOVdpZ1dSWUowazR6ci1NWG5lU2NxbkVhcjV0Ukh3TQ?oc=5",
    "nota": "Crisis en Plantium: el momento en el que 110 trabajadores recibieron el telegrama de despido de la fábrica de maquinaria agrícola de Santa Fe",
    "origen": "prensa",
-   "otras": []
+   "otras": [
+    {
+     "fuente": "Canal26",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPREt2dnZPMHJpaDdfT1B0elFrVlUtLWI1Sml6YU53aHE1bWNpbU9tXzNBRzk4U0JDSDAtRWp6eTJLZjRDM2pRWG9IX09iVHJWcXAwdTZWSVB1VlUyMGNMTUhTbVJVeXBxb0xjNmljcU9yVEJCLWxlN2NyX3ZzQTJzaUV6UzgzeTBVRGNIR2FSOEF3X0pLNVdFbV8wX0FxSVkzVXdCbm9zMFdVellMdlNpY2xDcmI4WnpUWWppakFiUTBuU2VVS2Rwa3M4TVpTSnNHS1RuTGM2VkZpSHBiejdYdDZ3NElfakRfczNrSEwyWWtQMGlpOVdpZ1dSWUowazR6ci1NWG5lU2NxbkVhcjV0Ukh3TQ?oc=5",
+     "fecha": "2026-11-27"
+    }
+   ]
   },
   {
    "id": "prensa-XeEllRlJCP29jPTU",
@@ -20,7 +37,13 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTE9TcW0ycXh1aVpLUzMwSlh6VGV5YjZWZUJ6RGpwaVZFZnJwYUF1RjJjUVlwdmdmRTl6d3NnOV9SckVqZUFVRndZaXdDczhDX2RfVFlXSTlnV01Hb0lGdHJWTGhKTnNGWUptNEJXOUQ4VEpNc2t3MEUteE10TWdWZ3h0UV9WV1VuZXZzX2g2VkdJM1laTXZweEFNVFVjeDR0RE1pYWpaOHYxSWdzcTltNXlEYUrSAboBQVVfeXFMUFpxQjNaMVlPbnBYTlJ2TmVNSFEzTzBVV3JTQWJzbncwVS1WeHFCT21MRHhkNzJXY2ZPVUxuWU9IMzFOZ3FOUXZsc0RNMDU3MWdhdVA2SFlqZ2lDd2Q4VFdsUHhCeWFHZHZFNGl4dGZlbmdDYkxjQ3lnRW1lMDBTSkZKZ29YU1JFcFg5VkwwRUlIUFVlWDA2U2NvTkRnVnMwYWxXT0hZQzZSUF80QWtYU3lSZVNjZWxIeFRB?oc=5",
    "nota": "Una fábrica de maquinaria agrícola despidió a 110 trabajadores",
    "origen": "prensa",
-   "otras": []
+   "otras": [
+    {
+     "fuente": "El Ancasti",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTE9TcW0ycXh1aVpLUzMwSlh6VGV5YjZWZUJ6RGpwaVZFZnJwYUF1RjJjUVlwdmdmRTl6d3NnOV9SckVqZUFVRndZaXdDczhDX2RfVFlXSTlnV01Hb0lGdHJWTGhKTnNGWUptNEJXOUQ4VEpNc2t3MEUteE10TWdWZ3h0UV9WV1VuZXZzX2g2VkdJM1laTXZweEFNVFVjeDR0RE1pYWpaOHYxSWdzcTltNXlEYUrSAboBQVVfeXFMUFpxQjNaMVlPbnBYTlJ2TmVNSFEzTzBVV3JTQWJzbncwVS1WeHFCT21MRHhkNzJXY2ZPVUxuWU9IMzFOZ3FOUXZsc0RNMDU3MWdhdVA2SFlqZ2lDd2Q4VFdsUHhCeWFHZHZFNGl4dGZlbmdDYkxjQ3lnRW1lMDBTSkZKZ29YU1JFcFg5VkwwRUlIUFVlWDA2U2NvTkRnVnMwYWxXT0hZQzZSUF80QWtYU3lSZVNjZWxIeFRB?oc=5",
+     "fecha": "2026-11-27"
+    }
+   ]
   },
   {
    "id": "prensa-MWhaYWpsWj9vYz01",
@@ -31,7 +54,13 @@
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zaEFrN0tTb1h3dm1sbDZyUVY0LUV6dzRiOTEwWTYwbWdnZVBTTjAzZm1SRXRfb1hZajlZ?oc=5",
    "nota": "Alarma por el empleo en Santa Fe: la crisis metalúrgica y siderúrgica golpea a miles de trabajadores",
    "origen": "prensa",
-   "otras": []
+   "otras": [
+    {
+     "fuente": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zaEFrN0tTb1h3dm1sbDZyUVY0LUV6dzRiOTEwWTYwbWdnZVBTTjAzZm1SRXRfb1hZajlZ?oc=5",
+     "fecha": "2026-11-27"
+    }
+   ]
   },
   {
    "id": "prensa-h6RmpMV2M_b2M9NQ",
@@ -42,7 +71,13 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbE9YSzNzdWxpTzVJUGRDdkx5SnAxZGlpN1FpODdmd1pwSTA3a3RvaVllemFLYTI1aVozclhJZ0hINjF5WDlmbldESEZJd0lUc1BTSnQ0SW81LU9DZFlGM3F3MmRfcVpyaV8zcTNXNEtaZWdqMWVRV2RZVnVJNzc4MXV1Mm9PUG9ERW1vYnVkaVFydzByRnMza0FQbHVZSGl5Z2VCWjBkVkdGNTVqTE41bmVZZjdRMFIy0gG-AUFVX3lxTFBSdjJGZlRDenZDd0tlMHh5VVJRcWNUTVc0ZVcxdm5FQ3hEdVVhZUQ3SVNoZE1HQ0Nudko4dzFWaUtfNWEwdTFnbHFJUXNQcjl6a2l0SUdqcjhzLWJjVGcwNUUwQjNpMUJPR2ZUR0lFc3o4WkxsMVBMWVJMZnk3Vzk4azFOZkFHTThkTEZEMXNmZ0p6cXRSOEV3bVNKQTRQaloxMzdBTmw4V0dDU3puYy1qLWZUMDItLU5sXzFjLWc?oc=5",
    "nota": "El gigante turco Tosyali emerge en el concurso de Tubos Reunidos con una oferta por todas las plantas",
    "origen": "prensa",
-   "otras": []
+   "otras": [
+    {
+     "fuente": "El Correo",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbE9YSzNzdWxpTzVJUGRDdkx5SnAxZGlpN1FpODdmd1pwSTA3a3RvaVllemFLYTI1aVozclhJZ0hINjF5WDlmbldESEZJd0lUc1BTSnQ0SW81LU9DZFlGM3F3MmRfcVpyaV8zcTNXNEtaZWdqMWVRV2RZVnVJNzc4MXV1Mm9PUG9ERW1vYnVkaVFydzByRnMza0FQbHVZSGl5Z2VCWjBkVkdGNTVqTE41bmVZZjdRMFIy0gG-AUFVX3lxTFBSdjJGZlRDenZDd0tlMHh5VVJRcWNUTVc0ZVcxdm5FQ3hEdVVhZUQ3SVNoZE1HQ0Nudko4dzFWaUtfNWEwdTFnbHFJUXNQcjl6a2l0SUdqcjhzLWJjVGcwNUUwQjNpMUJPR2ZUR0lFc3o4WkxsMVBMWVJMZnk3Vzk4azFOZkFHTThkTEZEMXNmZ0p6cXRSOEV3bVNKQTRQaloxMzdBTmw4V0dDU3puYy1qLWZUMDItLU5sXzFjLWc?oc=5",
+     "fecha": "2026-11-27"
+    }
+   ]
   },
   {
    "id": "prensa-IyNTJkbWM_b2M9NQ",
@@ -70,7 +105,13 @@
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdkoyaElCbVo0Sjk5THctQ3hqOTZ0YzVCTzdSZHdsUTc3UXBPajhlTTctSnFTUE9jSGZfMUdIQ2w5amROZ2VmNWNzSElyWnl4UTRvT2h2NW56SU9PS0NNMUlXRzBmMThEcGZtc3JBSjRKeTZvdDQ0eFpHTVFZYUpJMGxHTGVRdGFUV2dqZENNQ1pjaTF4anA1U1ktbHdPR2MxR3Q4cDVOTHdQZTZCWURJQW9BNGo2SDJWX3BBMXBIaXo5LVZ3X2tmTFJCQ1Z4WmxES2FCaTZTMGxraXdxd1dNYkxhT1AyWm40M3dhSEhRNGVBSjBs0gGPAkFVX3lxTE1hZFRhR2JBdzh6WFRwMkpJN1pGR3Fzak8yVEJGNl85NG9fcW56dGdzaTRMRTctaF96a3RSRENyRFNUN25NeWZma2V3OTBDZVJWcjlJQktDRDhMU2IwQnRoN1V5MzQxMVF1bm9LR3FmbzE1TGNRUEZwMWFtY1hCX0VrSE5EUzNnVFl6SkJycDJ1eUZNb1VXTDJVZjVFNmUtWXRZb2c3dmJyNXU4cnltNEQxdTc5dVJrYjNldEpXNGpmN3dFVkx3VHNOa01ibzRsYURTN1VOZzNSdUZLMTNhSEFDU1p6T2U2dTlWQW9yN3RDXzFEZDlHd3B6MndvX21vV0ZYTy1oSDV1b3BGOU1SUzQ?oc=5",
    "nota": "Uno por uno, así repartían los telegramas de despido a 110 empleados de una fábrica de maquinaria agrícola de Santa Fe",
    "origen": "prensa",
-   "otras": []
+   "otras": [
+    {
+     "fuente": "Criterio Online",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQajkzRDF4eEphV0hsTVVsaExGbnNiTjd4elhEeExNSm9jRnRXQlo3QlZhUXFSRXJrOUVybzRvQTJqbzUwY0VObUx0azdMU0ktcW5vbFpWZlcwOVIxd09MdzVTWm1PZmpZRjd6TWJCTmd5SWc4VTBhVllRMm5NNGlNNEI1LWthTWRkVFBpcDh4dTg5T0k4UnZwQ2MxQ01TSzBKbG9VVUJaU3RSLXM0aHVVNVNhSG1VaGcwejFKMHdmVHNvX1Bfc1hacllLVWh3UGpnT1pHRVdwOE9XUDZtN3hKa1RxNzRCeXk0eHIycWRn?oc=5",
+     "fecha": "2026-11-26"
+    }
+   ]
   },
   {
    "id": "prensa-YMkV6ZVVVP29jPTU",
@@ -147,6 +188,11 @@
      "fuente": "Notitdf",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHBMNmFUcV9TQkV6bW1rZWZkblFaRkhZZVQ0VDRUSDYwZ1BHNDY5SjNMa2g3S29BeE91VVN0RmU5Vm9WMGVpaUpPSmxmZ2JtZTVwcFloU2VKZnNjQ1N4WF84Y2NNWElzd2hIVFZ0aFA2eVFRU0tvRnZzSWFaTzZTb1hzTFhaT0ROLWY1aFVqbzlkVkdjeElCekhFMmZkSHBMekhqM3JwLXhIMG5MMmlEb1M0a3FnMkQ4VC03Q1lPb0NDSFRPU0pN?oc=5",
      "fecha": "2026-11-21"
+    },
+    {
+     "fuente": "Notitdf",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHBMNmFUcV9TQkV6bW1rZWZkblFaRkhZZVQ0VDRUSDYwZ1BHNDY5SjNMa2g3S29BeE91VVN0RmU5Vm9WMGVpaUpPSmxmZ2JtZTVwcFloU2VKZnNjQ1N4WF84Y2NNWElzd2hIVFZ0aFA2eVFRU0tvRnZzSWFaTzZTb1hzTFhaT0ROLWY1aFVqbzlkVkdjeElCekhFMmZkSHBMekhqM3JwLXhIMG5MMmlEb1M0a3FnMkQ4VC03Q1lPb0NDSFRPU0pN?oc=5",
+     "fecha": "2026-11-27"
     }
    ]
   },
@@ -402,6 +448,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-11-27",
+ "actualizado": "2026-11-28",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }
