@@ -1,6 +1,17 @@
 {
  "hechos": [
   {
+   "id": "prensa-4wOVRYMEU_b2M9NQ",
+   "fecha": "2026-11-29",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Diario Cambio",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMTR1dGU3cE1wOXVMTWNLWnp4bDdjT1dhOG42ZEwzUFZoYVc3ckRObVVnSW1hSVFOV2ZDQ1B2d2Z1Y3hENC02Q1A3Y0V3WnlaYmdvb3JvckxjT0Y3bTJuVWIxc2pyVEFMZ1luRjhfU3pXTTVzUXFsbjF3SGpaVzcxNHc4dUdib2F6c3pNdGF4NmJOVTl2OGthSEtGdXBvU2Y3N19pVEtwc25uSUVhY3F3T2FJQ3JNZUdfRFZiN3FuNWtfYURvNEVRQmU2a2ZsdzJXLXg2UEVQdFRwbWpMWU1kZXlnMXNyN09TX0E?oc=5",
+   "nota": "Lodo, congestionamientos y robos de autopartes marcaron el cierre del Tecate Comuna 2026",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-UUlRkbE5SP29jPTU",
    "fecha": "2026-11-28",
    "tipo": "despidos",
@@ -8,6 +19,23 @@
    "fuente": "DeGremiales.com",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbjRjdElSN1d3RDktdmk4dDFBVG82Um9BX1Y4U2h3WnFlS2dEdDUwNVBqR0ltMmdGeTJHcEo3d2dzXzUtelFhU3ZSZWxXLWloeDdVdHRDbTFTUFA5YUZQYmI0TFZjY3VHMFBLTjNQZjFRLXJCT1M5aF9VdGtlek4tSlFFTWFYc0UtVTJyc29XTkgzR3EzUXV1X2xRbnNwR0FWVk5MS1g0Ty0yaU1LTFBJcVZfMUk2V3M3VXFDVlJkN1FMZTRTdlNR?oc=5",
    "nota": "La UOM frenó los despidos en Electrolux y habrá conciliación obligatoria hasta el 20 de octubre",
+   "origen": "prensa",
+   "otras": [
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbjRjdElSN1d3RDktdmk4dDFBVG82Um9BX1Y4U2h3WnFlS2dEdDUwNVBqR0ltMmdGeTJHcEo3d2dzXzUtelFhU3ZSZWxXLWloeDdVdHRDbTFTUFA5YUZQYmI0TFZjY3VHMFBLTjNQZjFRLXJCT1M5aF9VdGtlek4tSlFFTWFYc0UtVTJyc29XTkgzR3EzUXV1X2xRbnNwR0FWVk5MS1g0Ty0yaU1LTFBJcVZfMUk2V3M3VXFDVlJkN1FMZTRTdlNR?oc=5",
+     "fecha": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "prensa-VFcxd1RrZz9vYz01",
+   "fecha": "2026-11-28",
+   "tipo": "suspensiones",
+   "cantidad": null,
+   "fuente": "Diario Norte",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UNjgwQzFUWTg0cTdCMzVKejBRa2JwWTZzQ1FieW05N25WMndmR21xcVhkcldlTU5qS2xBN2xSQUNWeDRVZk9SUmVfRzlYbDRhOUtuRjFkX21FLWZMTmNGYWl3VFd2Z1lxVmhkQTJaOHFPOGhzQTQ0TW1wTkg?oc=5",
+   "nota": "Metalúrgica suspende actividades",
    "origen": "prensa",
    "otras": []
   },
@@ -155,7 +183,13 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmJydDVuc3JuN19mVmZ2NVVMb0dLczJoZUVqNjlfTFhmbFBZbk1OQ0hnTHVFYmk3RTZpbEFNdU5LUm1ma1BGOTFCMkQ3YjRvQVpRZkFhZXBfQ1dpWm11eWxLQmdTNlBtZjhXY19URm5KVElBZlg4Sk50cE1EUm5LOVo1MEc1R2ZZVGp1RWFLZ1lFZGVJRkRfRGI1Z0xlRkhzMFdSVlp4d3U2RmxiYm4xaWpGWFY4WGctd0pyMEJkVHEyNDg?oc=5",
    "nota": "La UOM busca reabrir las paritarias y recuperar la negociación salarial tras la intervención",
    "origen": "prensa",
-   "otras": []
+   "otras": [
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmJydDVuc3JuN19mVmZ2NVVMb0dLczJoZUVqNjlfTFhmbFBZbk1OQ0hnTHVFYmk3RTZpbEFNdU5LUm1ma1BGOTFCMkQ3YjRvQVpRZkFhZXBfQ1dpWm11eWxLQmdTNlBtZjhXY19URm5KVElBZlg4Sk50cE1EUm5LOVo1MEc1R2ZZVGp1RWFLZ1lFZGVJRkRfRGI1Z0xlRkhzMFdSVlp4d3U2RmxiYm4xaWpGWFY4WGctd0pyMEJkVHEyNDg?oc=5",
+     "fecha": "2026-11-29"
+    }
+   ]
   },
   {
    "id": "prensa-NUMFpoZEE_b2M9NQ",
@@ -448,6 +482,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }

@@ -1,6 +1,35 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "eventos": [
+  {
+   "id": "prensa-duVjRlWGM_b2M9NQ",
+   "plantaId": "mirgor-rio-grande",
+   "fecha": "2026-11-28",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Página|12",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHNCVk44WXl6dWYxTUFJSmNoZGxqWlc1N1J4Qjc4WkRoMWxxR3RtLTg3eEJPcXN5d0JMTTg4SC1ZYklJd0ZYR0duN0psRFBFXzBTV2YwS3NpdFFDa29CRlh5X2s3aGRWT1NfR1JHcGY2UFJaTnNDQm92NGxaSWlDSE9zb0xxUXlDMDlPcVY1QWtUUWJYM1hObWdLbWhvd1YtWklBWFZCWnV4eXc?oc=5",
+   "nota": "Toyota terceriza, Mirgor gana contratos y los trabajadores denuncian",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-ZFVacFJVRT9vYz01",
+   "plantaId": "pauny-las-varillas",
+   "fecha": "2026-11-27",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Telefe Córdoba",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUkM3WnFoalFCMVBSTGQ5X0JJVVBmTmpVYnZFTk9LZ3JrLUloVzZ5allMYVl0YTN4eFRDTlMyeWhzZ1VPSVNXSmFMb05LM3pGWXhsUjJWNFVLMW1OQldIemJXQ2F2ZWhyTmdGZlVuTkNnMXM2cm1FWlMwTUJocFVwdnlQM0NxLUFYVDVpRUJad3B1M1UzMWRJWjJBYy1ONHowZTNCaXZGWkFCNmhJMGs2dFdncll3WDdWUzcteF9rUVF3UDlJVDRtcTlTYm1BLWxmTXBkZEU4SFhXdUZpRUE?oc=5",
+   "nota": "Crece la incertidumbre en Pauny: retiraron la propuesta para los trabajadores y peligra el acuerdo",
+   "origen": "prensa",
+   "otras": [
+    {
+     "fuente": "Rafaela Noticias",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTEpNdGlrQ2ZBRnNvYzFGQlRES2poa1NQdUFacTU4LW5HeFUyWkxETlh3Mmp5RWJBVk9TOVJWMXcxczZEbWx0cE1kQjl5SlF2eDVPamFHekZSX0VpajRHR1pqRnZSLWktRUtLdTBmTWozQVlFa1NXNnh4Y0dqNkFGbWptZHZmRVBzMy00Zk9aYnhwbVZKOUpUM216ckItekJNczVweVJfRWJxNGowWE96MV94S2NMaDJ4VDM0eW9ZSHdTbFBlbHh3WEh3aWZmODcxY2tLM3pB0gHOAUFVX3lxTE9qZ3R0SG5keWJaTENNaklMQmxGbFhQUi1IT25WbkxHMjlRYjlhTXZYQlhfemtTeHpFZDREWUFQVUVNLWhrMGpsSHlUXzRWSHlpQUIxQXRMNjBWZTRTaGV3OXdXOVZabkJmTHZfZkpyWmxrSVVlRUdheWIwbWdmV2g2MXhPUWNwbXNtcWlNdk9CZDhiYzAzcENXTlNyeGNkekQ0cHJCeFhVUmZCMHUxOXdsVnJIMUJKMEpVS0diWGdidTkwSmZxS2dmeWNVOUJR?oc=5"
+    }
+   ]
+  },
   {
    "id": "prensa-tdFZSREF3P29jPTU",
    "plantaId": "aluar-puerto-madryn",
@@ -310,6 +339,11 @@
      "fuente": "Notitdf",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVlBubmRfNVJ3ZzdFOVQ3VXJPcWw1dElOMEpiNVl4dmtYdlg5ZUxvYUdiVzRMQ0lWYjI0dS11TUhjWENjZEY4bGdwbWIwdlVrQjdYdW1ueUtCVUdLMG5vYmdqZ0xzUDVTQ3FN?oc=5",
      "fecha": "2026-11-28"
+    },
+    {
+     "fuente": "Notitdf",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVlBubmRfNVJ3ZzdFOVQ3VXJPcWw1dElOMEpiNVl4dmtYdlg5ZUxvYUdiVzRMQ0lWYjI0dS11TUhjWENjZEY4bGdwbWIwdlVrQjdYdW1ueUtCVUdLMG5vYmdqZ0xzUDVTQ3FN?oc=5",
+     "fecha": "2026-11-29"
     }
    ]
   },
