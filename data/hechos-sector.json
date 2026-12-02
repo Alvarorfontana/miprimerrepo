@@ -1,6 +1,50 @@
 {
  "hechos": [
   {
+   "id": "prensa-ZEdOTmRHcz9vYz01",
+   "fecha": "2026-12-01",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "MendoVoz",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZmhXUTBiVHhFV2JzUHJST3NLN2x2RkJ4NnpxVExuOHRUVmFCcXJhZUQ5RUxlSE43bWxBRXAxWC1CR0FBRUN6M3hxZXZFNnZjNXNLaXp4X3FWd1FQX0Y5R3IzbURpN1h3aE5wMnVpTmJJUFpfb1BWSm5oSlhSWVctQl9VaXphTXowMDJFYkIyOXo5LUxlTndnSXB0NG9LZDY3RlZWVEVRbXdMc0tqUlFpdUNPU0x6YmFRb3NvdURDaFRkV3hBc0ZvYzN2YXF2Wm1fSnFaRGpMck94Q3o3NXotR1hSdGNNdGs?oc=5",
+   "nota": "Extienden 180 días la intervención judicial de la UOM mientras rehacen los padrones",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-YQTJObDlSP29jPTU",
+   "fecha": "2026-12-01",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Punto Biz",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX2JKNE1uVVhaNWtURlRacnk2dHJFQ2RXRGdGN2tkM0lNZFV3ZjBpQkdJWHhFaUYwb0hKMVQ1enUyN1lEZFhnMnpyQTRZTThvWDA3LTRpZ3h0U2JxRGRMbTZOZlNGa0p3TkoxV3NMSzNqT0s4ckNibU9DOUFldGh2ekRORkJ0MkFRZUlKTnRvcFVuSTd3RHFrYTY2WmJjVHpSZkFMTHNOcVJGUllkQjhnalQxWkZ1QjRvLXA2Nl9R?oc=5",
+   "nota": "Metalúrgica sinceró su pasivo y logró que la justicia habilitara su concurso",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-JNa3d5U1E_b2M9NQ",
+   "fecha": "2026-12-01",
+   "tipo": "despidos",
+   "cantidad": null,
+   "fuente": "Infocielo",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLXRaZHpMZjYyc3Mzb0tfanNONjZkcVBXTTBYc0s4cTZFbnUyMy1oSG04YTJucGN5a2NmR2xyLXhSakd3a0hKMUNWd1lUb3habnhrbldRdHZRaWJsUkw2X1dsUWRrbXlaakQwSjRPcFRpMHF5YzRXWUZkNGVzY0Nnc1JqX0RiUVI5ZW9LdjNEbl80X1RXWi1HZFREblNJZlhOY3NEcnZyWTdkZEhDUUtQcGgyVkhuMm5LQ0ExR2tya0loMkU3SXJHUjB0aVA5cHROaVVDeTBXTXp5OTZQZHk2MkwySQ?oc=5",
+   "nota": "La industria de maquinaria agrícola en alerta: se desploman las ventas, hay despidos y fábricas en crisis",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-9HNHdTV2M_b2M9NQ",
+   "fecha": "2026-12-01",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "INFO7",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMWZRNXZLVE9OM29pR1VQVy00TG92VUg4QUZ4WlZCYkVQZ0RFS3Y2NTZ2dnhoWFM2MmZGb0JGb3RoZl9NcUNWM29zWU54MXdYMEwzX09iOW52YzFTejdaT3RjOU9XM3ZmdXRqSExmQkhRWDFsblFxelpZd3l0OWl4bW0xQ3g3SnpwcFVsdE5kbVJ3a2pKeHM5VW85T2h6OG4wSWc?oc=5",
+   "nota": "Acusan trabajadores de AHMSA intento de abaratar la siderúrgica",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-4wOVRYMEU_b2M9NQ",
    "fecha": "2026-11-29",
    "tipo": "conflicto",
@@ -296,6 +340,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-11-30"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
+     "fecha": "2026-12-02"
     }
    ]
   },
@@ -514,6 +563,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }

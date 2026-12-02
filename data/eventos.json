@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "eventos": [
+  {
+   "id": "prensa-RXazFUVVE_b2M9NQ",
+   "plantaId": "ternium-san-nicolas",
+   "fecha": "2026-12-01",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Opinando San Nicolás",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYm1ES3NQQUtiZkd3WFNZVG9YdDVFZ1VHWGN0d2VFMF82V3NQV2s4SFloQnlfbWpPRThqbU5weW8wcThqbnp1VmV1S21rZnBSX09SOUozNV8wV0czajQtWFJ5Mmh4T19vM0FVdzYxdnhUTUVqejFUZjRaSXlON0M1VE0wM3I3TFg2VWZ4TzFTWk1TUQ?oc=5",
+   "nota": "Acuerdos de la UOM: montos en Ternium y contratistas de Ramallo",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-yYjNOZlVBP29jPTU",
+   "plantaId": "metalfor-marcos-juarez",
+   "fecha": "2026-12-01",
+   "tipo": "despidos",
+   "cantidad": null,
+   "fuente": "Rosario3",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPekQ3dmp2T3lHWUZtX3A5VEI0M3JCR19hb1NBMlctVHNETzE0Vlc5eDdmX2FYbWdFaWdmdndROEktMVd0MVNrRl9vUXpfaUxsZDNyeEEtdVpjRGYwYzVDY09ITEtqYnRXRDd0WGQ3WTduNU4xc1ZaczhZQUdFRTF3c1N0YVNtRmRoemEzYnVQOFJMdHNfQ041Tlc3dDU2eW9mRXljUTdtN1Nia2Q2ZmlTcVk0RnpXSThXQUVIMzhWV1hjTVU2VUhsNnhNM29JbmY5eWxjcUd6UzFBTmFHSFhWNW1PYXd3LUh5dmVpRGpSNUJWVG42b3NfUA?oc=5",
+   "nota": "Claves del día: Makro apuesta a Rosario, cruje el grupo Metalfor y los despidos abren un negocio millonario",
+   "origen": "prensa",
+   "otras": []
+  },
   {
    "id": "prensa-duVjRlWGM_b2M9NQ",
    "plantaId": "mirgor-rio-grande",
@@ -32,6 +56,11 @@
      "fuente": "Hoy Día Córdoba",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVFNLVWNUVl9Xc3lKNnN5ZTNVNUU5VU5PeHZrR2g0OW9DazE5WFZ5ZXVOdVJLS0VoUU4wbWxwQUdHU1p6S3RUc2ZMYmhkVDZSck9UTDVvNlJhQjE2d0owSVJKcjFPQjZOZDVXQkpOalZmZW1XZU9pZm5VeXBzR0hINEU2aEhhN21jSUd1OFY4QjBPcU1MWWI4Q1NvNXhMZHRUSG82NGV6LWs2ejgzNFpqVFdaWWl0QldNdTJHWFczMFdscjIzNEhBU3BldnNVemFGN1ptNmt1cDdnQdIB3wFBVV95cUxOb3Z2X2N2a3NNeW5EUFIyUkZsa2lIMi1GLURGV2xvVWhSS1hRSFFNMWE4SGd2cl9nQzJVb1ZfS0VUT1VpTDAybWdyOXBhT1BOT0JWTjRvR0ljN2pkcEdSV0k2ODBxMXVNRDU5dWltaHpZQVNLUWowUkpsUGtaTWRXR2tOTkVoT2JNZWo4aFlfOTFaQXl3Y1U3Rlg4T25seXNFenpQS2VZNnRzM3VGdTJRNFJOWnp5SUEwTW0xUmNuWjByRnJ2WFVrZWhiOEMtWDV1RUYtS0lwUG5MMG9iVGZZ?oc=5",
      "fecha": "2026-11-29"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlZoTUk1MkhfbUpwNFlZbG42bmpINVNhZTJ1Ny0tR25jMDd6elJVNjA4NmZCTXRLeXRFZTI1YjZUNEFpaXV5eDhqMHMwNkVaNWRiSDAyM1h1SzFJN2FrRlhUZW8wV3l6WVBCVk4yU0NPcVFnWmxNNUptZkp2N0hpemx2U2tDT0FEc2hQUHNGMEFfZHBQMmtWVmFDVDRZWjNidGxqZ3lvTFNKSTJXRVAtWG1za0RaMzNQb2gtdzRvOGRqUE1MeHhLSg?oc=5",
+     "fecha": "2026-12-01"
     }
    ]
   },
@@ -354,6 +383,11 @@
      "fuente": "Notitdf",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVlBubmRfNVJ3ZzdFOVQ3VXJPcWw1dElOMEpiNVl4dmtYdlg5ZUxvYUdiVzRMQ0lWYjI0dS11TUhjWENjZEY4bGdwbWIwdlVrQjdYdW1ueUtCVUdLMG5vYmdqZ0xzUDVTQ3FN?oc=5",
      "fecha": "2026-11-30"
+    },
+    {
+     "fuente": "Notitdf",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVlBubmRfNVJ3ZzdFOVQ3VXJPcWw1dElOMEpiNVl4dmtYdlg5ZUxvYUdiVzRMQ0lWYjI0dS11TUhjWENjZEY4bGdwbWIwdlVrQjdYdW1ueUtCVUdLMG5vYmdqZ0xzUDVTQ3FN?oc=5",
+     "fecha": "2026-12-01"
     }
    ]
   },
