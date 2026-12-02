@@ -1,6 +1,17 @@
 {
  "acuerdos": [
   {
+   "fecha": "2026-12-02",
+   "norma": "Disposición 991/2026",
+   "empresa": "METALMECANICA SOCIEDAD ANONIMA",
+   "cuit": "",
+   "gremio": "ASIMRA",
+   "seccional": "",
+   "tipo": "acuerdo",
+   "enAnexo": false,
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351265/20261202"
+  },
+  {
    "fecha": "2026-11-30",
    "norma": "Disposición 962/2026",
    "empresa": "ROCA ARGENTINA SOCIEDAD ANONIMA",
@@ -123,7 +134,7 @@
   }
  ],
  "menciones": [],
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "fuente": "Boletín Oficial de la República Argentina (primera y segunda sección)",
  "nota": "Acuerdos homologados por la Secretaría de Trabajo donde firma la UOM o ASIMRA, y avisos de la segunda sección que nombran empresas seguidas. Cuando la empresa figura solo en el anexo, se marca enAnexo."
 }
