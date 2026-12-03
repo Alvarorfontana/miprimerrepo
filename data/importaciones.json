@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-16",
+ "actualizado": "2026-12-03",
  "fuente": "INDEC, Sistema de consulta de comercio exterior de bienes (importaciones por NCM)",
  "descripcion": "Importaciones de productos metalúrgicos que compiten con la producción local, en millones de dólares CIF por mes.",
  "series": [
@@ -532,6 +532,11 @@
      "periodo": "2026-09",
      "valor": 80.18,
      "toneladas": 55888
+    },
+    {
+     "periodo": "2026-10",
+     "valor": 123.76,
+     "toneladas": 118615
     }
    ]
   },
@@ -1063,7 +1068,12 @@
     {
      "periodo": "2026-09",
      "valor": 151.62,
-     "toneladas": 44469
+     "toneladas": 44482
+    },
+    {
+     "periodo": "2026-10",
+     "valor": 126.71,
+     "toneladas": 44874
     }
    ]
   },
@@ -1596,6 +1606,11 @@
      "periodo": "2026-09",
      "valor": 49.55,
      "toneladas": 8694
+    },
+    {
+     "periodo": "2026-10",
+     "valor": 47.18,
+     "toneladas": 8037
     }
    ]
   },
@@ -2128,6 +2143,11 @@
      "periodo": "2026-09",
      "valor": 33.08,
      "toneladas": 3222
+    },
+    {
+     "periodo": "2026-10",
+     "valor": 30.57,
+     "toneladas": 2897
     }
    ]
   },
@@ -2660,6 +2680,11 @@
      "periodo": "2026-09",
      "valor": 43.15,
      "toneladas": 3471
+    },
+    {
+     "periodo": "2026-10",
+     "valor": 43.86,
+     "toneladas": 3399
     }
    ]
   },
@@ -3192,6 +3217,11 @@
      "periodo": "2026-09",
      "valor": 77.91,
      "toneladas": 16630
+    },
+    {
+     "periodo": "2026-10",
+     "valor": 80.7,
+     "toneladas": 16893
     }
    ]
   },
@@ -3724,6 +3754,11 @@
      "periodo": "2026-09",
      "valor": 301.71,
      "toneladas": 32073
+    },
+    {
+     "periodo": "2026-10",
+     "valor": 310.35,
+     "toneladas": 31105
     }
    ]
   },
@@ -4256,6 +4291,11 @@
      "periodo": "2026-09",
      "valor": 209.85,
      "toneladas": 12902
+    },
+    {
+     "periodo": "2026-10",
+     "valor": 187.08,
+     "toneladas": 14413
     }
    ]
   },
@@ -4788,6 +4828,11 @@
      "periodo": "2026-09",
      "valor": 269.51,
      "toneladas": 15331
+    },
+    {
+     "periodo": "2026-10",
+     "valor": 177.05,
+     "toneladas": 10885
     }
    ]
   }
