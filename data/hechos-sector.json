@@ -1,6 +1,28 @@
 {
  "hechos": [
   {
+   "id": "prensa-tbHRValJCP29jPTU",
+   "fecha": "2026-12-02",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "DeGremiales.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZm10MjNxN0NxTDVTQ1ptSG9fSURxaXFGMnZWcTZsR3diaE5WSlc4R3JYSUhfSk9fNTlLNFZmMzlLRThxc0UwWFpOZ1FaczJBU2p5YjAtR3Q4YVFoM3BtWkYyXzBiTDlkYzA3RUhIVEFlcWdXamVRVFdpOXF2OUpidkR6N2tQaXAtb2R2YVFYd2lMUzZpMV8wNzBkYWgzYTBNV2VYZEF1emlsNUVUOTlpRURPdWRPUDVTRmltUjRB?oc=5",
+   "nota": "La UOM Córdoba profundiza su plan de lucha y convoca a una gran movilización metalúrgica",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-SEJEYlY5Mz9vYz01",
+   "fecha": "2026-12-02",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "DeGremiales.com",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNzV2d285UWdjcGQwWXFTOVg2QWl6SFJzU2RIRzR1c25qUDd5b0R2WlJCaWJpcjg5SEVvUVUzc1JsUk9SUXJ0SG9NczdlbXBIdV9pRnd2NWN6Tlc5ZlJaajYwN01idXJTM3pkbzJqQWdkU0JvLW0weDBpcU9PNjZKUGdJQmVLOTMwQlNfcTUzU1FzWDA2UzMtSHdlcGZ5SVVSaU1vLVgtdk5aZ2RkZXBtdnB6VUlkdkVyMFhOXzdRcG5jT0c3anV0cGdzVjlGdkNST2VUYlZ6RkxHZ2tjLXA2cWZvVVQ0S2toZHBDbV93?oc=5",
+   "nota": "Pablo González rechazó la paritaria siderúrgica de la UOM: “Firmar este acuerdo implica resignar hasta $800.000 de salario bruto”",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-ZEdOTmRHcz9vYz01",
    "fecha": "2026-12-01",
    "tipo": "conflicto",
@@ -20,7 +42,13 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX2JKNE1uVVhaNWtURlRacnk2dHJFQ2RXRGdGN2tkM0lNZFV3ZjBpQkdJWHhFaUYwb0hKMVQ1enUyN1lEZFhnMnpyQTRZTThvWDA3LTRpZ3h0U2JxRGRMbTZOZlNGa0p3TkoxV3NMSzNqT0s4ckNibU9DOUFldGh2ekRORkJ0MkFRZUlKTnRvcFVuSTd3RHFrYTY2WmJjVHpSZkFMTHNOcVJGUllkQjhnalQxWkZ1QjRvLXA2Nl9R?oc=5",
    "nota": "Metalúrgica sinceró su pasivo y logró que la justicia habilitara su concurso",
    "origen": "prensa",
-   "otras": []
+   "otras": [
+    {
+     "fuente": "Punto Biz",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX2JKNE1uVVhaNWtURlRacnk2dHJFQ2RXRGdGN2tkM0lNZFV3ZjBpQkdJWHhFaUYwb0hKMVQ1enUyN1lEZFhnMnpyQTRZTThvWDA3LTRpZ3h0U2JxRGRMbTZOZlNGa0p3TkoxV3NMSzNqT0s4ckNibU9DOUFldGh2ekRORkJ0MkFRZUlKTnRvcFVuSTd3RHFrYTY2WmJjVHpSZkFMTHNOcVJGUllkQjhnalQxWkZ1QjRvLXA2Nl9R?oc=5",
+     "fecha": "2026-12-01"
+    }
+   ]
   },
   {
    "id": "prensa-JNa3d5U1E_b2M9NQ",
@@ -31,7 +59,13 @@
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLXRaZHpMZjYyc3Mzb0tfanNONjZkcVBXTTBYc0s4cTZFbnUyMy1oSG04YTJucGN5a2NmR2xyLXhSakd3a0hKMUNWd1lUb3habnhrbldRdHZRaWJsUkw2X1dsUWRrbXlaakQwSjRPcFRpMHF5YzRXWUZkNGVzY0Nnc1JqX0RiUVI5ZW9LdjNEbl80X1RXWi1HZFREblNJZlhOY3NEcnZyWTdkZEhDUUtQcGgyVkhuMm5LQ0ExR2tya0loMkU3SXJHUjB0aVA5cHROaVVDeTBXTXp5OTZQZHk2MkwySQ?oc=5",
    "nota": "La industria de maquinaria agrícola en alerta: se desploman las ventas, hay despidos y fábricas en crisis",
    "origen": "prensa",
-   "otras": []
+   "otras": [
+    {
+     "fuente": "Infocielo",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLXRaZHpMZjYyc3Mzb0tfanNONjZkcVBXTTBYc0s4cTZFbnUyMy1oSG04YTJucGN5a2NmR2xyLXhSakd3a0hKMUNWd1lUb3habnhrbldRdHZRaWJsUkw2X1dsUWRrbXlaakQwSjRPcFRpMHF5YzRXWUZkNGVzY0Nnc1JqX0RiUVI5ZW9LdjNEbl80X1RXWi1HZFREblNJZlhOY3NEcnZyWTdkZEhDUUtQcGgyVkhuMm5LQ0ExR2tya0loMkU3SXJHUjB0aVA5cHROaVVDeTBXTXp5OTZQZHk2MkwySQ?oc=5",
+     "fecha": "2026-12-01"
+    }
+   ]
   },
   {
    "id": "prensa-9HNHdTV2M_b2M9NQ",
@@ -254,6 +288,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmJydDVuc3JuN19mVmZ2NVVMb0dLczJoZUVqNjlfTFhmbFBZbk1OQ0hnTHVFYmk3RTZpbEFNdU5LUm1ma1BGOTFCMkQ3YjRvQVpRZkFhZXBfQ1dpWm11eWxLQmdTNlBtZjhXY19URm5KVElBZlg4Sk50cE1EUm5LOVo1MEc1R2ZZVGp1RWFLZ1lFZGVJRkRfRGI1Z0xlRkhzMFdSVlp4d3U2RmxiYm4xaWpGWFY4WGctd0pyMEJkVHEyNDg?oc=5",
      "fecha": "2026-11-30"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmJydDVuc3JuN19mVmZ2NVVMb0dLczJoZUVqNjlfTFhmbFBZbk1OQ0hnTHVFYmk3RTZpbEFNdU5LUm1ma1BGOTFCMkQ3YjRvQVpRZkFhZXBfQ1dpWm11eWxLQmdTNlBtZjhXY19URm5KVElBZlg4Sk50cE1EUm5LOVo1MEc1R2ZZVGp1RWFLZ1lFZGVJRkRfRGI1Z0xlRkhzMFdSVlp4d3U2RmxiYm4xaWpGWFY4WGctd0pyMEJkVHEyNDg?oc=5",
+     "fecha": "2026-12-03"
     }
    ]
   },
@@ -340,6 +379,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-11-30"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
+     "fecha": "2026-12-02"
     },
     {
      "fuente": "DeGremiales.com",
@@ -563,6 +607,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }
