@@ -1,11 +1,26 @@
 {
- "actualizado": "2026-11-22",
- "total": 158,
+ "actualizado": "2026-12-05",
+ "total": 164,
  "alta": 60,
- "media": 98,
+ "media": 104,
  "alertas": [
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
+   "provincia": "Córdoba",
+   "nivel": "alta",
+   "tema": "Plantas",
+   "ambito": "Córdoba",
+   "variable": "despidos",
+   "periodo": "2026-12-01",
+   "valor": null,
+   "titulo": "Metalfor · Marcos Juárez: despidos",
+   "detalle": "Claves del día: Makro apuesta a Rosario, cruje el grupo Metalfor y los despidos abren un negocio millonario",
+   "fuente": "Rosario3",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPekQ3dmp2T3lHWUZtX3A5VEI0M3JCR19hb1NBMlctVHNETzE0Vlc5eDdmX2FYbWdFaWdmdndROEktMVd0MVNrRl9vUXpfaUxsZDNyeEEtdVpjRGYwYzVDY09ITEtqYnRXRDd0WGQ3WTduNU4xc1ZaczhZQUdFRTF3c1N0YVNtRmRoemEzYnVQOFJMdHNfQ041Tlc3dDU2eW9mRXljUTdtN1Nia2Q2ZmlTcVk0RnpXSThXQUVIMzhWV1hjTVU2VUhsNnhNM29JbmY5eWxjcUd6UzFBTmFHSFhWNW1PYXd3LUh5dmVpRGpSNUJWVG42b3NfUA?oc=5",
+   "planta": "metalfor-marcos-juarez"
+  },
+  {
+   "fecha": "2026-12-05",
    "provincia": "Tierra del Fuego",
    "nivel": "alta",
    "tema": "Plantas",
@@ -20,22 +35,7 @@
    "planta": "mirgor-rio-grande"
   },
   {
-   "fecha": "2026-11-22",
-   "provincia": "Córdoba",
-   "nivel": "alta",
-   "tema": "Plantas",
-   "ambito": "Córdoba",
-   "variable": "despidos",
-   "periodo": "2026-08-06",
-   "valor": 225,
-   "titulo": "Metalfor · Marcos Juárez: despidos (225 trabajadores)",
-   "detalle": "Recorte anunciado: salida de 225 de los 375 trabajadores directos de Marcos Juárez (60%).",
-   "fuente": "iProfesional",
-   "url": "https://www.iprofesional.com/negocios/461705-gigante-del-agro-metalfor-recortara-mas-de-200-empleos-por-el-derrumbe-de-las-ventas",
-   "planta": "metalfor-marcos-juarez"
-  },
-  {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tierra del Fuego",
    "nivel": "alta",
    "tema": "Plantas",
@@ -50,7 +50,7 @@
    "planta": "mirgor-rio-grande"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tierra del Fuego",
    "nivel": "alta",
    "tema": "Índice de riesgo",
@@ -63,7 +63,7 @@
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "San Luis",
    "nivel": "alta",
    "tema": "Índice de riesgo",
@@ -76,7 +76,7 @@
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Chubut",
    "nivel": "alta",
    "tema": "Índice de riesgo",
@@ -89,7 +89,7 @@
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Córdoba",
    "nivel": "alta",
    "tema": "Índice de riesgo",
@@ -102,7 +102,7 @@
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Misiones",
    "nivel": "alta",
    "tema": "Índice de riesgo",
@@ -115,7 +115,7 @@
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Salta",
    "nivel": "alta",
    "tema": "Índice de riesgo",
@@ -128,7 +128,7 @@
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "alta",
    "tema": "Producción",
@@ -141,7 +141,7 @@
    "fuente": "INDEC"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "alta",
    "tema": "Producción",
@@ -154,7 +154,7 @@
    "fuente": "INDEC"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "alta",
    "tema": "Producción",
@@ -167,7 +167,7 @@
    "fuente": "INDEC + OEDE"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "alta",
    "tema": "Producción",
@@ -180,7 +180,7 @@
    "fuente": "INDEC"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "alta",
    "tema": "Producción",
@@ -193,7 +193,7 @@
    "fuente": "INDEC + OEDE"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Corrientes",
    "nivel": "alta",
    "tema": "Empresas",
@@ -206,7 +206,7 @@
    "fuente": "OEDE–SIPA (empresas)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Santa Cruz",
    "nivel": "alta",
    "tema": "Empresas",
@@ -219,7 +219,7 @@
    "fuente": "OEDE–SIPA (empresas)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Misiones",
    "nivel": "alta",
    "tema": "Empresas",
@@ -232,7 +232,7 @@
    "fuente": "OEDE–SIPA (empresas)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Chaco",
    "nivel": "alta",
    "tema": "Empresas",
@@ -245,7 +245,7 @@
    "fuente": "OEDE–SIPA (empresas)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tucumán",
    "nivel": "alta",
    "tema": "Empresas",
@@ -258,7 +258,7 @@
    "fuente": "OEDE–SIPA (empresas)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "San Luis",
    "nivel": "alta",
    "tema": "Empresas",
@@ -271,7 +271,7 @@
    "fuente": "OEDE–SIPA (empresas)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tierra del Fuego",
    "nivel": "alta",
    "tema": "Empleo",
@@ -284,7 +284,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Salta",
    "nivel": "alta",
    "tema": "Empleo",
@@ -297,7 +297,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tierra del Fuego",
    "nivel": "alta",
    "tema": "Empleo",
@@ -310,7 +310,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Salta",
    "nivel": "alta",
    "tema": "Empleo",
@@ -323,7 +323,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Jujuy",
    "nivel": "alta",
    "tema": "Empleo",
@@ -336,7 +336,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Corrientes",
    "nivel": "alta",
    "tema": "Empleo",
@@ -349,7 +349,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Salta",
    "nivel": "alta",
    "tema": "Empleo",
@@ -362,7 +362,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Jujuy",
    "nivel": "alta",
    "tema": "Empleo",
@@ -375,7 +375,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "San Luis",
    "nivel": "alta",
    "tema": "Empleo",
@@ -388,7 +388,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "alta",
    "tema": "Empleo",
@@ -401,7 +401,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tierra del Fuego",
    "nivel": "alta",
    "tema": "Empleo",
@@ -414,7 +414,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Misiones",
    "nivel": "alta",
    "tema": "Empleo",
@@ -427,7 +427,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Chubut",
    "nivel": "alta",
    "tema": "Empleo",
@@ -440,7 +440,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "San Luis",
    "nivel": "alta",
    "tema": "Empleo",
@@ -453,7 +453,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tucumán",
    "nivel": "alta",
    "tema": "Empleo",
@@ -466,7 +466,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "alta",
    "tema": "Empleo",
@@ -479,7 +479,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Misiones",
    "nivel": "alta",
    "tema": "Empleo",
@@ -492,7 +492,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "alta",
    "tema": "Empleo",
@@ -505,7 +505,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "alta",
    "tema": "Empleo",
@@ -518,7 +518,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "San Luis",
    "nivel": "alta",
    "tema": "Empleo",
@@ -531,7 +531,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "alta",
    "tema": "Empleo",
@@ -544,7 +544,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Chubut",
    "nivel": "alta",
    "tema": "Empleo",
@@ -557,7 +557,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "alta",
    "tema": "Empleo",
@@ -570,7 +570,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tucumán",
    "nivel": "alta",
    "tema": "Empleo",
@@ -583,7 +583,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "La Pampa",
    "nivel": "alta",
    "tema": "Empleo",
@@ -596,7 +596,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Mendoza",
    "nivel": "alta",
    "tema": "Empleo",
@@ -609,7 +609,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Río Negro",
    "nivel": "alta",
    "tema": "Empleo",
@@ -622,7 +622,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -635,7 +635,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tierra del Fuego",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -648,7 +648,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -661,7 +661,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "La Pampa",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -674,7 +674,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tierra del Fuego",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -687,7 +687,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tucumán",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -700,7 +700,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tucumán",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -713,7 +713,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -726,7 +726,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "La Rioja",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -739,7 +739,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Chubut",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -752,7 +752,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -765,7 +765,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -778,7 +778,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "alta",
    "tema": "Empleo industrial por partido",
@@ -791,7 +791,82 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
+   "provincia": "Córdoba",
+   "nivel": "media",
+   "tema": "Plantas",
+   "ambito": "Córdoba",
+   "variable": "reincorporacion",
+   "periodo": "2026-12-03",
+   "valor": null,
+   "titulo": "Pauny · Las Varillas: reincorporacion",
+   "detalle": "Crisis en Pauny: reincorporaron a trabajadores despedidos y la empresa planteó que se terminen dos tractores para pagar salarios adeudados - El Periódico",
+   "fuente": "El Periódico - San Francisco",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNU2NjU0cyUzdsUmo2VERIOWVYTHFiTlNrbERZeUs2UHFRNEhqLXdFRENObVBMWjBaVlRWWG9MU0RkcU1MNGpHajhuTHV5cDVJaE05Rm1pWnhYNjB5MjNMVmNYOG9ZZVJ0VmRITEFOOG1DVnU4Wng0WU5aelhUSUZCWG0yZ3hzeGV6aDBRQzBKdVd0cl9Da1BkeC1oaG1LRGN0ZGl6X2pOYmJnVXYzOUNMYTNPX0VZazlMUEdVQUVoN0duaGk1S3pIMC1uSkpQODhtTk1vQkFuSE53bmJQUjZGZTAyYUpISFQ1Yy1IYjVaUnQyLUVRNVpBQ1ZFY1pFbTFuOHFTZ2YzTXBvRGt1VkhmRVFHb21NTnZjZTRhZTFvRHlWQzBrMlBLazdSS25OeDdMY3fSAcACQVVfeXFMT0JCcWhVd1lJOUR4Y1d2VDRnMXNfMXR4QUF2THZrRDhqNFVpa2VXWU51UEc2ZUpaRVB3eV9zZFExU2FMcENYWnBxWDlRdTVLcE9rOWl4bzdYdkZhZWdtaGNqUzlYdUtfcVltaWtUZXVCY29FQzZYZXBUVkY5VEdSazBlWEdSWnFwTEFNaHcxUkVzQk9FMVM0Y21VN0R1LVRsQUFUTFo1VDZRY3p3LXFTN3g2U2NZR0JTc09ycFdjVC1NZnd1Qi1EQVVtRUZ4dUpvOE1rdEl4aHpSY2lmRXJMOUh4YlE3VVNvSFliMHo4RFdxWm13blctZ3JZU25kN09MY3hWY2xWYjNyd2xZWmdFbHpydWxiWU9VLXlpNnB1ZkFwMm53TExMVkN1bEw4SXRELV9MN2ZlSlFMWVJxVXYyZHI?oc=5",
+   "planta": "pauny-las-varillas"
+  },
+  {
+   "fecha": "2026-12-05",
+   "provincia": "Buenos Aires",
+   "nivel": "media",
+   "tema": "Plantas",
+   "ambito": "Buenos Aires",
+   "variable": "conflicto",
+   "periodo": "2026-12-01",
+   "valor": null,
+   "titulo": "Ternium · Planta General Savio (Ramallo): conflicto",
+   "detalle": "Acuerdos de la UOM: montos en Ternium y contratistas de Ramallo",
+   "fuente": "Opinando San Nicolás",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYm1ES3NQQUtiZkd3WFNZVG9YdDVFZ1VHWGN0d2VFMF82V3NQV2s4SFloQnlfbWpPRThqbU5weW8wcThqbnp1VmV1S21rZnBSX09SOUozNV8wV0czajQtWFJ5Mmh4T19vM0FVdzYxdnhUTUVqejFUZjRaSXlON0M1VE0wM3I3TFg2VWZ4TzFTWk1TUQ?oc=5",
+   "planta": "ternium-san-nicolas"
+  },
+  {
+   "fecha": "2026-12-05",
+   "provincia": "Tierra del Fuego",
+   "nivel": "media",
+   "tema": "Plantas",
+   "ambito": "Tierra del Fuego",
+   "variable": "conflicto",
+   "periodo": "2026-11-28",
+   "valor": null,
+   "titulo": "Mirgor · Río Grande: conflicto",
+   "detalle": "Toyota terceriza, Mirgor gana contratos y los trabajadores denuncian",
+   "fuente": "Página|12",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHNCVk44WXl6dWYxTUFJSmNoZGxqWlc1N1J4Qjc4WkRoMWxxR3RtLTg3eEJPcXN5d0JMTTg4SC1ZYklJd0ZYR0duN0psRFBFXzBTV2YwS3NpdFFDa29CRlh5X2s3aGRWT1NfR1JHcGY2UFJaTnNDQm92NGxaSWlDSE9zb0xxUXlDMDlPcVY1QWtUUWJYM1hObWdLbWhvd1YtWklBWFZCWnV4eXc?oc=5",
+   "planta": "mirgor-rio-grande"
+  },
+  {
+   "fecha": "2026-12-05",
+   "provincia": "Córdoba",
+   "nivel": "media",
+   "tema": "Plantas",
+   "ambito": "Córdoba",
+   "variable": "conflicto",
+   "periodo": "2026-11-27",
+   "valor": null,
+   "titulo": "Pauny · Las Varillas: conflicto",
+   "detalle": "Crece la incertidumbre en Pauny: retiraron la propuesta para los trabajadores y peligra el acuerdo",
+   "fuente": "Telefe Córdoba",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUkM3WnFoalFCMVBSTGQ5X0JJVVBmTmpVYnZFTk9LZ3JrLUloVzZ5allMYVl0YTN4eFRDTlMyeWhzZ1VPSVNXSmFMb05LM3pGWXhsUjJWNFVLMW1OQldIemJXQ2F2ZWhyTmdGZlVuTkNnMXM2cm1FWlMwTUJocFVwdnlQM0NxLUFYVDVpRUJad3B1M1UzMWRJWjJBYy1ONHowZTNCaXZGWkFCNmhJMGs2dFdncll3WDdWUzcteF9rUVF3UDlJVDRtcTlTYm1BLWxmTXBkZEU4SFhXdUZpRUE?oc=5",
+   "planta": "pauny-las-varillas"
+  },
+  {
+   "fecha": "2026-12-05",
+   "provincia": "Chubut",
+   "nivel": "media",
+   "tema": "Plantas",
+   "ambito": "Chubut",
+   "variable": "conflicto",
+   "periodo": "2026-11-26",
+   "valor": null,
+   "titulo": "Aluar · Puerto Madryn: conflicto",
+   "detalle": "“Nos ponen una bomba en medio del barrio”: trabajadores de Fate y vecinos rechazan la planta de baterías de litio de Aluar",
+   "fuente": "Prensa Obrera.",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNay1ON3JDWnRrWFlsb080aWxGaGpsXzdZVmpValV2TTV3bzJTRC16NWVXYXJ0VXIyOHdIRmdha25DdWJ5b2VLaElBS09mWWlGc3BmQVV1cWJDTnp2NzlnSEM2S0ExV1VBX0ZEdXVxSlVRRVd0dHh4cUlHOXF3cWlJdTY4RVJEb3BhTXZBMFpuWkk0eFhwbHpFdkRwREdYYWNoeEhwQ2JvUXNVNno0Q1RlZEhsRHB6aG1leWNwM3o1VUFUWnJqUnBmdXNUVTRVWEZXNkNzTEoySWNMMzZkU3VRYnFjdlAwNmtVRDAw?oc=5",
+   "planta": "aluar-puerto-madryn"
+  },
+  {
+   "fecha": "2026-12-05",
    "provincia": "Córdoba",
    "nivel": "media",
    "tema": "Plantas",
@@ -806,7 +881,7 @@
    "planta": "pauny-las-varillas"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Córdoba",
    "nivel": "media",
    "tema": "Plantas",
@@ -821,7 +896,7 @@
    "planta": "metalfor-marcos-juarez"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tierra del Fuego",
    "nivel": "media",
    "tema": "Plantas",
@@ -836,7 +911,7 @@
    "planta": "mirgor-rio-grande"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Córdoba",
    "nivel": "media",
    "tema": "Plantas",
@@ -851,7 +926,7 @@
    "planta": "pauny-las-varillas"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Santa Fe",
    "nivel": "media",
    "tema": "Plantas",
@@ -866,7 +941,7 @@
    "planta": "acindar-villa-constitucion"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Córdoba",
    "nivel": "media",
    "tema": "Plantas",
@@ -881,7 +956,22 @@
    "planta": "pauny-las-varillas"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
+   "provincia": "Buenos Aires",
+   "nivel": "media",
+   "tema": "Plantas",
+   "ambito": "Buenos Aires",
+   "variable": "conflicto",
+   "periodo": "2026-11-21",
+   "valor": 150,
+   "titulo": "Tenaris Siat · Valentín Alsina: conflicto (150 trabajadores)",
+   "detalle": "Tenaris SIAT despedirá a 150 trabajadores en su planta de Lanús",
+   "fuente": "Diario EL SOL",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95LWFEbzFHZFZfMnJ1QVV5SVlYbDVRelhXczJaUHJ0a213dFFmbmlPSDFpMEIzUFVVZ2lWT3FmQzZ6RzluSUZ6SUtibnhsUEhiel9hZHEtV2UzZS1QRDNMODZVQmFER1dienV6b0s3czE5LUc2WmVhaWRPUQ?oc=5",
+   "planta": "tenaris-siat-valentin-alsina"
+  },
+  {
+   "fecha": "2026-12-05",
    "provincia": "Córdoba",
    "nivel": "media",
    "tema": "Plantas",
@@ -896,33 +986,33 @@
    "planta": "pauny-las-varillas"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Índice de riesgo",
    "ambito": "Partidos del GBA",
    "variable": "Índice ponderado",
    "periodo": "2026T1",
-   "valor": 53,
-   "titulo": "Partidos del GBA: índice de riesgo 53/100",
+   "valor": 54,
+   "titulo": "Partidos del GBA: índice de riesgo 54/100",
    "detalle": "Pesa sobre todo: caída del empleo en el último año y trimestres seguidos en baja.",
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Índice de riesgo",
    "ambito": "Resto de Buenos Aires",
    "variable": "Índice ponderado",
    "periodo": "2026T1",
-   "valor": 51,
-   "titulo": "Resto de Buenos Aires: índice de riesgo 51/100",
+   "valor": 52,
+   "titulo": "Resto de Buenos Aires: índice de riesgo 52/100",
    "detalle": "Pesa sobre todo: caída del empleo en el último año y trimestres seguidos en baja.",
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Río Negro",
    "nivel": "media",
    "tema": "Índice de riesgo",
@@ -935,7 +1025,7 @@
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "CABA",
    "nivel": "media",
    "tema": "Índice de riesgo",
@@ -948,7 +1038,7 @@
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Jujuy",
    "nivel": "media",
    "tema": "Índice de riesgo",
@@ -961,7 +1051,7 @@
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "La Pampa",
    "nivel": "media",
    "tema": "Índice de riesgo",
@@ -974,7 +1064,7 @@
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tucumán",
    "nivel": "media",
    "tema": "Índice de riesgo",
@@ -987,7 +1077,7 @@
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Mendoza",
    "nivel": "media",
    "tema": "Índice de riesgo",
@@ -1000,7 +1090,7 @@
    "fuente": "MIDTM (ponderado)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Córdoba",
    "nivel": "media",
    "tema": "Producción",
@@ -1013,7 +1103,7 @@
    "fuente": "ADIMRA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Producción",
@@ -1026,7 +1116,7 @@
    "fuente": "INDEC"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Producción",
@@ -1039,7 +1129,7 @@
    "fuente": "ADIMRA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Entre Ríos",
    "nivel": "media",
    "tema": "Producción",
@@ -1052,7 +1142,7 @@
    "fuente": "ADIMRA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Producción",
@@ -1065,7 +1155,7 @@
    "fuente": "ADIMRA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "La Pampa",
    "nivel": "media",
    "tema": "Empresas",
@@ -1078,7 +1168,7 @@
    "fuente": "OEDE–SIPA (empresas)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Córdoba",
    "nivel": "media",
    "tema": "Empresas",
@@ -1091,7 +1181,7 @@
    "fuente": "OEDE–SIPA (empresas)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Chubut",
    "nivel": "media",
    "tema": "Empresas",
@@ -1104,7 +1194,7 @@
    "fuente": "OEDE–SIPA (empresas)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Santa Fe",
    "nivel": "media",
    "tema": "Empresas",
@@ -1117,7 +1207,7 @@
    "fuente": "OEDE–SIPA (empresas)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empresas",
@@ -1130,7 +1220,7 @@
    "fuente": "OEDE–SIPA (empresas)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Capacidad instalada",
@@ -1143,7 +1233,7 @@
    "fuente": "ADIMRA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Capacidad instalada",
@@ -1156,7 +1246,7 @@
    "fuente": "INDEC"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Capacidad instalada",
@@ -1169,7 +1259,7 @@
    "fuente": "INDEC"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tierra del Fuego",
    "nivel": "media",
    "tema": "Empleo",
@@ -1182,7 +1272,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Río Negro",
    "nivel": "media",
    "tema": "Empleo",
@@ -1195,7 +1285,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo",
@@ -1208,7 +1298,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Mendoza",
    "nivel": "media",
    "tema": "Empleo",
@@ -1221,7 +1311,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "San Luis",
    "nivel": "media",
    "tema": "Empleo",
@@ -1234,7 +1324,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo",
@@ -1247,7 +1337,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "CABA",
    "nivel": "media",
    "tema": "Empleo",
@@ -1260,7 +1350,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Chubut",
    "nivel": "media",
    "tema": "Empleo",
@@ -1273,7 +1363,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Mendoza",
    "nivel": "media",
    "tema": "Empleo",
@@ -1286,7 +1376,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Empleo",
@@ -1299,7 +1389,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "CABA",
    "nivel": "media",
    "tema": "Empleo",
@@ -1312,7 +1402,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo",
@@ -1325,7 +1415,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Santa Fe",
    "nivel": "media",
    "tema": "Empleo",
@@ -1338,7 +1428,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Empleo",
@@ -1351,7 +1441,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Empleo",
@@ -1364,7 +1454,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Empleo",
@@ -1377,7 +1467,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Empleo",
@@ -1390,7 +1480,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Empleo",
@@ -1403,7 +1493,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Empleo",
@@ -1416,7 +1506,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Empleo",
@@ -1429,7 +1519,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Empleo",
@@ -1442,7 +1532,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Empleo",
@@ -1455,7 +1545,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": null,
    "nivel": "media",
    "tema": "Empleo",
@@ -1468,7 +1558,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo",
@@ -1481,7 +1571,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo",
@@ -1494,7 +1584,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "CABA",
    "nivel": "media",
    "tema": "Empleo",
@@ -1507,7 +1597,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Misiones",
    "nivel": "media",
    "tema": "Empleo",
@@ -1520,7 +1610,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Córdoba",
    "nivel": "media",
    "tema": "Empleo",
@@ -1533,7 +1623,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Chubut",
    "nivel": "media",
    "tema": "Empleo",
@@ -1546,7 +1636,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "La Pampa",
    "nivel": "media",
    "tema": "Empleo",
@@ -1559,7 +1649,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "San Luis",
    "nivel": "media",
    "tema": "Empleo",
@@ -1572,7 +1662,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tucumán",
    "nivel": "media",
    "tema": "Empleo",
@@ -1585,7 +1675,7 @@
    "fuente": "OEDE–SIPA"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Santiago del Estero",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1598,7 +1688,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1611,7 +1701,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1624,7 +1714,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1637,7 +1727,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Misiones",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1650,7 +1740,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "San Luis",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1663,7 +1753,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1676,7 +1766,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1689,7 +1779,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Chubut",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1702,7 +1792,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Mendoza",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1715,7 +1805,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1728,7 +1818,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Catamarca",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1741,7 +1831,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1754,7 +1844,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "San Juan",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1767,7 +1857,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1780,7 +1870,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Chubut",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1793,7 +1883,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Tucumán",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1806,7 +1896,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Mendoza",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1819,7 +1909,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Mendoza",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1832,7 +1922,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1845,7 +1935,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Misiones",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1858,7 +1948,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Córdoba",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1871,7 +1961,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1884,7 +1974,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "San Luis",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1897,7 +1987,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Mendoza",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1910,7 +2000,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "San Juan",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1923,7 +2013,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1936,7 +2026,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1949,7 +2039,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1962,7 +2052,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Corrientes",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1975,7 +2065,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -1988,7 +2078,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Salta",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -2001,7 +2091,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Jujuy",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -2014,7 +2104,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -2027,7 +2117,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Misiones",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -2040,7 +2130,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -2053,7 +2143,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Jujuy",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -2066,7 +2156,7 @@
    "fuente": "OEDE–SIPA (por departamento)"
   },
   {
-   "fecha": "2026-11-22",
+   "fecha": "2026-12-05",
    "provincia": "Mendoza",
    "nivel": "media",
    "tema": "Empleo industrial por partido",
@@ -2104,7 +2194,7 @@
      "puntos": 0
     },
     "hechos_planta": {
-     "valor": 3,
+     "valor": 4,
      "puntos": 100
     },
     "actividad_adimra": {
@@ -2178,7 +2268,7 @@
      "puntos": 24
     },
     "hechos_planta": {
-     "valor": 0,
+     "valor": 1,
      "puntos": 0
     },
     "actividad_adimra": {
@@ -2215,7 +2305,7 @@
      "puntos": 73
     },
     "hechos_planta": {
-     "valor": 8,
+     "valor": 11,
      "puntos": 100
     },
     "actividad_adimra": {
@@ -2305,7 +2395,7 @@
   {
    "area": "Partidos del GBA",
    "provincia": "Buenos Aires",
-   "puntaje": 53,
+   "puntaje": 54,
    "nivel": "media",
    "empleo": 87913,
    "componentes": {
@@ -2326,8 +2416,8 @@
      "puntos": 58
     },
     "hechos_planta": {
-     "valor": 1,
-     "puntos": 9
+     "valor": 3,
+     "puntos": 13
     },
     "actividad_adimra": {
      "valor": -3.7,
@@ -2342,7 +2432,7 @@
   {
    "area": "Resto de Buenos Aires",
    "provincia": "Buenos Aires",
-   "puntaje": 51,
+   "puntaje": 52,
    "nivel": "media",
    "empleo": 43983,
    "componentes": {
@@ -2363,8 +2453,8 @@
      "puntos": 39
     },
     "hechos_planta": {
-     "valor": 1,
-     "puntos": 17
+     "valor": 3,
+     "puntos": 26
     },
     "actividad_adimra": {
      "valor": -3.7,
