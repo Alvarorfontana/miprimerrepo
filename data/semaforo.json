@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "sector": "metalúrgico",
  "nota": "Rojo: 50 puntos o más. Amarillo: 20 a 49. Verde: menos de 20. Fuentes: oficiales, Boletín Oficial, Banco Central y prensa. Pesos: cierre 60, despidos 30, suspensiones 20, retiros y conflictos 15 (hechos de los últimos 120 días); quiebra 60 y concurso 35 en el Boletín Oficial; atrasos en el Banco Central 30, cheques sin pagar 25.",
  "suspensionesHomologadasPorMes": {
@@ -21,19 +21,6 @@
    ]
   },
   {
-   "plantaId": "metalfor-marcos-juarez",
-   "planta": "Metalfor · Marcos Juárez",
-   "provincia": "Córdoba",
-   "rama": "Maquinaria agrícola",
-   "puntos": 75,
-   "color": "rojo",
-   "motivos": [
-    "2026-12-01 · despidos · Rosario3",
-    "2026-11-18 · conflicto · iProfesional",
-    "2026-08-06 · despidos (225) · iProfesional"
-   ]
-  },
-  {
    "plantaId": "pauny-las-varillas",
    "planta": "Pauny · Las Varillas",
    "provincia": "Córdoba",
@@ -50,6 +37,30 @@
    ]
   },
   {
+   "plantaId": "metalfor-marcos-juarez",
+   "planta": "Metalfor · Marcos Juárez",
+   "provincia": "Córdoba",
+   "rama": "Maquinaria agrícola",
+   "puntos": 45,
+   "color": "amarillo",
+   "motivos": [
+    "2026-12-01 · despidos · Rosario3",
+    "2026-11-18 · conflicto · iProfesional"
+   ]
+  },
+  {
+   "plantaId": "acindar-villa-constitucion",
+   "planta": "Acindar · Villa Constitución",
+   "provincia": "Santa Fe",
+   "rama": "Siderurgia",
+   "puntos": 35,
+   "color": "amarillo",
+   "motivos": [
+    "2026-12-05 · suspensiones · DeGremiales.com",
+    "2026-11-15 · conflicto · DeGremiales.com"
+   ]
+  },
+  {
    "plantaId": "ternium-san-nicolas",
    "planta": "Ternium · Planta General Savio (Ramallo)",
    "provincia": "Buenos Aires",
@@ -58,17 +69,6 @@
    "color": "verde",
    "motivos": [
     "2026-12-01 · conflicto · Opinando San Nicolás"
-   ]
-  },
-  {
-   "plantaId": "acindar-villa-constitucion",
-   "planta": "Acindar · Villa Constitución",
-   "provincia": "Santa Fe",
-   "rama": "Siderurgia",
-   "puntos": 15,
-   "color": "verde",
-   "motivos": [
-    "2026-11-15 · conflicto · DeGremiales.com"
    ]
   },
   {
