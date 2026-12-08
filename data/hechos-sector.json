@@ -1,6 +1,39 @@
 {
  "hechos": [
   {
+   "id": "prensa-Obmd3TFZFP29jPTU",
+   "fecha": "2026-12-08",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Periódico Zócalo",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTXd6Q2RnbWp5TXMtQ3hrZmtWMDNyTFhaWFFJdFJNWGwwaVZfU1MwTnBYR2R1cXl3YS1kLWZfS3Flb19wZ2J3M1ZMM3FfM216YjhPandHa1RjV2hpRXRKU3pOajdFdEItUVdsRmh5T3JobUZqM2VmQ29kdXRIMUlwNmJjeWFJN0p1MHpTSlowbG9CR0l1bWZVZUJscFlDYktDa3pUQ1NvMi1yNngwLVE?oc=5",
+   "nota": "Sector de autopartes prevé producción superior a 127 mil mdd al cierre de 2026: INA",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-UkdkblYxVT9vYz01",
+   "fecha": "2026-12-07",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "El Cierre Digital",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY3BpcXJDTjhMWXN5N3J2YXFBUVY2TGtkaEtrNmJQMl9BZHExdDhqUV9rWEIwQm56X0lyb1VyYnBNdE5IVzh6dWZDRXlQV0lWWmF2RjRQallDZE12UVc5VjVzTWluN0VzTW8xay1sZU9od0wzWllILXdjZTNhaWpELUpvbHFaeGs3V0pia3phLWNYdWctQVZ3ajRhQWtrZ2NQODZBSjI1cS1KUUtISFJWNVVEUzRSLWVlWEZORW9vRGdnV1U?oc=5",
+   "nota": "El futuro del gigante vasco Tubos Reunidos en 'el aire': El PNV presionará a Nuñez Feijóo para convencer a la SEPI",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-ibnBVVkZFP29jPTU",
+   "fecha": "2026-12-06",
+   "tipo": "despidos",
+   "cantidad": null,
+   "fuente": "Diario El Norte - San Nicolás",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYUxqUV93OVBFc0dqcjVuZE1sdWw4cDRMQmpoeEp1c3Q4emVaS25HVGdkckRRZEhrWmd3YnpNYXFibXAtY1F0N2xPc1M3NW5IRlJkdV9ZVFE0NDhfM2I0OEhiLWJRV2hZbjZ4a19NX21XLWw4VFoxZXE2UmoxeG4tZGFJYzd6OHQwUVFCc3lfS29rcTdzekM4U3g3YjhSZlhNSF9kT1hOS2lGenhPcGFGWkZzcDRHZVpHbURobDIzZnF6ODMwY1N5YWtibkZGbnpUVFE?oc=5",
+   "nota": "El sector siderometalúrgico sigue siendo el más afectado por despidos en empresas de San Nicolás y Ramallo - Diario El Norte",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-tbHRValJCP29jPTU",
    "fecha": "2026-12-02",
    "tipo": "conflicto",
@@ -424,6 +457,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-05"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
+     "fecha": "2026-12-07"
     }
    ]
   },
@@ -642,6 +680,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-08",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }
