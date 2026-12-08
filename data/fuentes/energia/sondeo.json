@@ -1,10 +1,64 @@
 {
- "fecha": "2026-12-04T21:50:31.163Z",
+ "fecha": "2026-12-08T02:54:04.160Z",
  "electricidad": {
-  "recursos": []
+  "metadata_modified": "2026-07-27T19:58:38.015752",
+  "recursos": [
+   {
+    "nombre": "Consumo eléctrico de sectores manufactureros - series originales",
+    "url": "https://datos.produccion.gob.ar/dataset/bf0da6da-4cb0-4362-a925-0bdd69cf1c61/resource/f476cffb-7121-4f03-8cda-e51523c034e0/download/consumo_electrico_sectores_manufactureros_original.csv",
+    "modificado": "2024-02-20T15:13:09.200355"
+   },
+   {
+    "nombre": "Consumo eléctrico de sectores manufactureros - series desestacionalizadas",
+    "url": "https://datos.produccion.gob.ar/dataset/bf0da6da-4cb0-4362-a925-0bdd69cf1c61/resource/3e342577-a2c3-414c-8290-39656c325c62/download/consumo_electrico_sectores_manufactureros_desestacionalizado.csv",
+    "modificado": "2024-02-20T15:13:40.818497"
+   }
+  ],
+  "columnas": [
+   "periodo",
+   "molienda_cereales_y_oleaginosas",
+   "resto_de_alimentos",
+   "bebidas",
+   "tabaco",
+   "textil_indumentaria_y_cuero",
+   "madera_papel_y_edicion",
+   "refinacion_de_petroleo",
+   "quimicos",
+   "caucho_y_plastico",
+   "minerales_no_metalicos",
+   "metales_basicos",
+   "metalmecanica",
+   "automotriz",
+   "resto_de_industria",
+   "total_industria"
+  ],
+  "ultimaFila": [
+   "2024-01-01",
+   "69824.89500000002",
+   "144415.9879999999",
+   "55861.80999999999",
+   "1847.146",
+   "39133.52400000003",
+   "97683.63099999998",
+   "65901.28799999999",
+   "194592.526",
+   "57725.044",
+   "135603.0460000001",
+   "265918.7690000001",
+   "19896.281",
+   "25014.172",
+   "1637.338",
+   "1175055.458"
+  ]
  },
  "gas": {
-  "recursos": [],
+  "metadata_modified": "2026-07-27T19:55:31.355341",
+  "recursos": [
+   {
+    "nombre": "Datos Operativos de Gas Natural",
+    "url": "https://www.enargas.gob.ar/secciones/transporte-y-distribucion/datos-operativos.php"
+   }
+  ],
   "paginas": {
    "https://www.enargas.gob.ar/secciones/transporte-y-distribucion/datos-operativos.php": {
     "status": 200,
