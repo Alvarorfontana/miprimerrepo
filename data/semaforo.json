@@ -1,25 +1,11 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "sector": "metalúrgico",
  "nota": "Rojo: 50 puntos o más. Amarillo: 20 a 49. Verde: menos de 20. Fuentes: oficiales, Boletín Oficial, Banco Central y prensa. Pesos: cierre 60, despidos 30, suspensiones 20, retiros y conflictos 15 (hechos de los últimos 120 días); quiebra 60 y concurso 35 en el Boletín Oficial; atrasos en el Banco Central 30, cheques sin pagar 25.",
  "suspensionesHomologadasPorMes": {
   "2026-09": 1
  },
  "plantas": [
-  {
-   "plantaId": "mirgor-rio-grande",
-   "planta": "Mirgor · Río Grande",
-   "provincia": "Tierra del Fuego",
-   "rama": "Electrónica",
-   "puntos": 95,
-   "color": "rojo",
-   "motivos": [
-    "2026-11-28 · conflicto · Página|12",
-    "2026-11-17 · suspensiones · DeGremiales.com",
-    "2026-11-12 · despidos (16) · La 97 Radio Fueguina",
-    "2026-08-10 · despidos (300) · Infobae"
-   ]
-  },
   {
    "plantaId": "pauny-las-varillas",
    "planta": "Pauny · Las Varillas",
@@ -34,6 +20,19 @@
     "2026-11-16 · conflicto · MONTE MAIZ MIRA",
     "2026-11-12 · retiros · Bichos de Campo",
     "2026-11-03 · conflicto (450) · Bichos de Campo"
+   ]
+  },
+  {
+   "plantaId": "mirgor-rio-grande",
+   "planta": "Mirgor · Río Grande",
+   "provincia": "Tierra del Fuego",
+   "rama": "Electrónica",
+   "puntos": 65,
+   "color": "rojo",
+   "motivos": [
+    "2026-11-28 · conflicto · Página|12",
+    "2026-11-17 · suspensiones · DeGremiales.com",
+    "2026-11-12 · despidos (16) · La 97 Radio Fueguina"
    ]
   },
   {
