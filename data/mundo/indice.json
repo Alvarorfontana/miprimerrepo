@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-12",
+ "actualizado": "2026-12-09",
  "metodo": "Puesto y percentil de la Argentina en cada indicador (último dato de cada país en una ventana de 3 años). Promedio simple de percentiles por área y de las áreas. No se suman valores de indicadores distintos.",
- "general": 43.4,
+ "general": 43.5,
  "lecturaGeneral": "por debajo de la mitad",
  "porArea": {
   "industria": {
@@ -11,7 +11,7 @@
   },
   "empleo": {
    "nombre": "Empleo y trabajo",
-   "percentil": 48.8,
+   "percentil": 49.3,
    "indicadores": 17
   },
   "macro": {
@@ -46259,11 +46259,11 @@
    "nota": null,
    "anioReferencia": 2025,
    "puesto": 51,
-   "total": 95,
-   "percentil": 46.8,
+   "total": 96,
+   "percentil": 47.4,
    "valor": 52.818,
    "anio": 2025,
-   "mediana": 48.801,
+   "mediana": 49.121,
    "lectura": "en la mitad de la tabla",
    "mundo": null,
    "mejorPais": {
@@ -46413,7 +46413,7 @@
      2025
     ],
     "DJI": [
-     52.59,
+     55.444,
      2025
     ],
     "DNK": [
@@ -46533,8 +46533,8 @@
      2025
     ],
     "LKA": [
-     66.354,
-     2024
+     64.358,
+     2025
     ],
     "LSO": [
      89.134,
@@ -46554,6 +46554,10 @@
     ],
     "MDA": [
      55.368,
+     2025
+    ],
+    "MDV": [
+     51.026,
      2025
     ],
     "MEX": [
@@ -46809,11 +46813,11 @@
    "nota": null,
    "anioReferencia": 2025,
    "puesto": 56,
-   "total": 94,
-   "percentil": 40.9,
+   "total": 95,
+   "percentil": 41.5,
    "valor": 61.203,
    "anio": 2025,
-   "mediana": 47.8845,
+   "mediana": 49.416,
    "lectura": "por debajo de la mitad",
    "mundo": null,
    "mejorPais": {
@@ -47079,8 +47083,8 @@
      2025
     ],
     "LKA": [
-     64.666,
-     2024
+     62.62,
+     2025
     ],
     "LSO": [
      81.067,
@@ -47100,6 +47104,10 @@
     ],
     "MDA": [
      23.685,
+     2025
+    ],
+    "MDV": [
+     78.488,
      2025
     ],
     "MEX": [
@@ -47360,7 +47368,7 @@
    "percentil": 8.6,
    "valor": -7.1,
    "anio": 2025,
-   "mediana": 1,
+   "mediana": 1.1400000000000001,
    "lectura": "entre los peores del mundo",
    "mundo": null,
    "mejorPais": {
@@ -47672,8 +47680,8 @@
      2025
     ],
     "LKA": [
-     -5.87,
-     2024
+     3.78,
+     2025
     ],
     "LTU": [
      -2.21,
@@ -47708,8 +47716,8 @@
      2025
     ],
     "MNE": [
-     12.94,
-     2024
+     2.93,
+     2025
     ],
     "MNG": [
      14.04,
@@ -47952,63 +47960,66 @@
    "minimo": 25,
    "url": "https://ilostat.ilo.org/data/?indicator=INJ_FATL_SEX_MIG_RT_A",
    "nota": null,
-   "anioReferencia": 2023,
-   "puesto": 34,
-   "total": 54,
-   "percentil": 37.7,
-   "valor": 3.26,
-   "anio": 2023,
-   "mediana": 2.6420000000000003,
+   "anioReferencia": 2024,
+   "puesto": 33,
+   "total": 58,
+   "percentil": 43.9,
+   "valor": 3.015,
+   "anio": 2024,
+   "mediana": 2.385,
    "lectura": "por debajo de la mitad",
    "mundo": null,
    "mejorPais": {
-    "pais": "BEL",
-    "valor": 0.12,
-    "anio": 2023,
-    "nombre": "Bélgica"
+    "pais": "ATG",
+    "valor": 0,
+    "anio": 2024,
+    "nombre": "Antigua y Barbuda"
    },
    "peorPais": {
-    "pais": "MYS",
-    "valor": 14.58,
-    "anio": 2022,
-    "nombre": "Malasia"
+    "pais": "ZAF",
+    "valor": 556.992,
+    "anio": 2024,
+    "nombre": "Sudáfrica"
    },
    "comparados": {
-    "BRA": null,
+    "BRA": {
+     "valor": 6.87,
+     "anio": 2024
+    },
     "CHL": null,
     "MEX": {
-     "valor": 7.69,
-     "anio": 2021
+     "valor": 5.82,
+     "anio": 2024
     },
     "URY": null,
     "COL": null,
     "HUN": {
-     "valor": 1.31,
-     "anio": 2023
+     "valor": 1.6,
+     "anio": 2024
     },
     "ESP": {
-     "valor": 1.712,
-     "anio": 2023
+     "valor": 1.892,
+     "anio": 2024
     },
     "POL": {
      "valor": 1.19,
      "anio": 2023
     },
     "TUR": {
-     "valor": 8.409,
-     "anio": 2023
+     "valor": 11.47,
+     "anio": 2024
     },
     "KOR": {
-     "valor": 3.93,
-     "anio": 2023
+     "valor": 3.86,
+     "anio": 2024
     },
     "WLD": null
    },
    "historia": {
     "desde": "2000",
-    "hasta": "2024",
-    "datos": 22,
-    "ultimo": 3.015,
+    "hasta": "2025",
+    "datos": 23,
+    "ultimo": 3.09,
     "peor": {
      "valor": 18.59,
      "periodo": "2000"
@@ -48022,20 +48033,24 @@
    },
    "paises": {
     "ARG": [
-     3.26,
-     2023
+     3.015,
+     2024
     ],
     "ARM": [
      4.19,
      2020
     ],
+    "ATG": [
+     0,
+     2024
+    ],
     "AUS": [
-     1.416,
-     2023
+     1.3,
+     2024
     ],
     "AUT": [
-     2.01,
-     2023
+     1.803,
+     2024
     ],
     "AZE": [
      4,
@@ -48058,52 +48073,60 @@
      2020
     ],
     "BLR": [
-     2.684,
-     2023
+     2.257,
+     2024
     ],
     "BLZ": [
      5.187,
      2022
+    ],
+    "BRA": [
+     6.87,
+     2024
+    ],
+    "BRN": [
+     2.25,
+     2024
     ],
     "CYP": [
      3.81,
      2020
     ],
     "DEU": [
-     0.69,
-     2022
+     0.58,
+     2024
     ],
     "ECU": [
      1,
      2023
     ],
     "ESP": [
-     1.712,
-     2023
+     1.892,
+     2024
     ],
     "EST": [
-     1.4,
-     2023
+     2,
+     2024
     ],
     "FIN": [
-     1.028,
-     2023
+     1.384,
+     2024
     ],
     "FRA": [
-     5.5,
-     2023
+     8.2,
+     2024
     ],
     "GEO": [
-     2.55,
-     2023
+     2.35,
+     2024
     ],
     "GTM": [
      0.14,
      2022
     ],
     "HUN": [
-     1.31,
-     2023
+     1.6,
+     2024
     ],
     "ISL": [
      1.38,
@@ -48114,60 +48137,56 @@
      2023
     ],
     "KOR": [
-     3.93,
-     2023
+     3.86,
+     2024
     ],
     "LKA": [
-     0.61,
-     2023
+     0.48,
+     2024
     ],
     "LTU": [
-     2.9,
-     2023
+     2.5,
+     2024
     ],
     "LUX": [
-     1.82,
-     2023
+     0.798,
+     2024
     ],
     "LVA": [
      3.53,
      2023
     ],
     "MDA": [
-     4,
-     2023
+     4.3,
+     2024
     ],
     "MEX": [
-     7.69,
-     2021
+     5.82,
+     2024
     ],
     "MLT": [
-     2,
-     2023
-    ],
-    "MMR": [
-     3.146,
-     2019
+     1.252,
+     2024
     ],
     "MNG": [
-     4.4,
-     2023
+     6.4,
+     2024
     ],
     "MUS": [
-     2.6,
-     2023
+     3.7,
+     2024
     ],
     "MYS": [
      14.58,
      2022
     ],
     "NOR": [
-     1.1,
-     2022
+     0.89,
+     2024
     ],
     "PAN": [
-     0.13,
-     2023
+     0.326,
+     2024
     ],
     "PHL": [
      3.2,
@@ -48178,8 +48197,8 @@
      2023
     ],
     "PRT": [
-     2.9,
-     2022
+     2.3,
+     2024
     ],
     "PSE": [
      1,
@@ -48190,48 +48209,56 @@
      2022
     ],
     "ROU": [
-     2.254,
-     2023
+     2.42,
+     2024
     ],
     "RUS": [
-     5.3,
-     2023
+     5.032,
+     2024
     ],
     "SAU": [
      1.751,
      2022
     ],
     "SVK": [
-     0.86,
-     2023
+     1.12,
+     2024
     ],
     "SVN": [
-     2.2,
-     2023
+     1.37,
+     2024
     ],
     "SWE": [
-     1.024,
-     2023
+     0.7,
+     2024
     ],
     "TKM": [
-     6.04,
-     2023
+     11.08,
+     2024
+    ],
+    "TUN": [
+     5.64,
+     2024
     ],
     "TUR": [
-     8.409,
-     2023
+     11.47,
+     2024
     ],
     "UKR": [
      7.6,
      2021
     ],
     "USA": [
-     3.5,
-     2023
+     3.3,
+     2024
     ],
     "UZB": [
-     4,
-     2023
+     3.6,
+     2024
+    ],
+    "ZAF": [
+     556.992,
+     2024
     ],
     "ZWE": [
      6,
@@ -48326,6 +48353,10 @@
     {
      "periodo": "2024",
      "valor": 3.015
+    },
+    {
+     "periodo": "2025",
+     "valor": 3.09
     }
    ]
   },
@@ -49968,12 +49999,12 @@
      0.466,
      2025
     ],
-    "ECU": [
-     0.433,
-     2025
-    ],
     "SLV": [
      0.407,
+     2025
+    ],
+    "ECU": [
+     0.433,
      2025
     ],
     "GTM": [
@@ -50000,12 +50031,12 @@
      0.405,
      2025
     ],
-    "DOM": [
-     0.398,
-     2025
-    ],
     "URY": [
      0.396,
+     2025
+    ],
+    "DOM": [
+     0.398,
      2025
     ]
    },
@@ -50449,1645 +50480,6 @@
   }
  ],
  "argentina": [
-  {
-   "clave": "uci_general",
-   "nombre": "Uso de la capacidad instalada de la industria",
-   "unidad": "%",
-   "mejor": "alto",
-   "fuente": "indec",
-   "codigo": "31.3_UNG_2004_M_18",
-   "organismo": "INDEC · Utilización de la capacidad instalada",
-   "comparar_desde": "2023-11",
-   "url": "https://apis.datos.gob.ar/series/api/series/?ids=31.3_UNG_2004_M_18&format=csv",
-   "historia": {
-    "desde": "2016-01",
-    "hasta": "2026-07",
-    "datos": 127,
-    "ultimo": 58.2,
-    "peor": {
-     "valor": 42,
-     "periodo": "2020-04"
-    },
-    "mejor": {
-     "valor": 69.6,
-     "periodo": "2022-08"
-    },
-    "esPeorHistorico": false,
-    "lugarEntreLosPeores": 28
-   },
-   "variacion": {
-    "desde": "2023-11",
-    "valorDesde": 66.4,
-    "hasta": "2026-07",
-    "valorHasta": 58.2,
-    "diferencia": -8.2,
-    "porcentaje": -12.35
-   },
-   "datos": [
-    {
-     "periodo": "2016-01",
-     "valor": 62.9
-    },
-    {
-     "periodo": "2016-02",
-     "valor": 64.2
-    },
-    {
-     "periodo": "2016-03",
-     "valor": 64.8
-    },
-    {
-     "periodo": "2016-04",
-     "valor": 64.8
-    },
-    {
-     "periodo": "2016-05",
-     "valor": 65
-    },
-    {
-     "periodo": "2016-06",
-     "valor": 64.9
-    },
-    {
-     "periodo": "2016-07",
-     "valor": 62
-    },
-    {
-     "periodo": "2016-08",
-     "valor": 63.6
-    },
-    {
-     "periodo": "2016-09",
-     "valor": 63.9
-    },
-    {
-     "periodo": "2016-10",
-     "valor": 65.4
-    },
-    {
-     "periodo": "2016-11",
-     "valor": 68.4
-    },
-    {
-     "periodo": "2016-12",
-     "valor": 63.6
-    },
-    {
-     "periodo": "2017-01",
-     "valor": 60.6
-    },
-    {
-     "periodo": "2017-02",
-     "valor": 60
-    },
-    {
-     "periodo": "2017-03",
-     "valor": 65.7
-    },
-    {
-     "periodo": "2017-04",
-     "valor": 64.5
-    },
-    {
-     "periodo": "2017-05",
-     "valor": 65.8
-    },
-    {
-     "periodo": "2017-06",
-     "valor": 67.1
-    },
-    {
-     "periodo": "2017-07",
-     "valor": 65.1
-    },
-    {
-     "periodo": "2017-08",
-     "valor": 67.3
-    },
-    {
-     "periodo": "2017-09",
-     "valor": 66.3
-    },
-    {
-     "periodo": "2017-10",
-     "valor": 68.3
-    },
-    {
-     "periodo": "2017-11",
-     "valor": 69.2
-    },
-    {
-     "periodo": "2017-12",
-     "valor": 64
-    },
-    {
-     "periodo": "2018-01",
-     "valor": 61.6
-    },
-    {
-     "periodo": "2018-02",
-     "valor": 64.4
-    },
-    {
-     "periodo": "2018-03",
-     "valor": 66.8
-    },
-    {
-     "periodo": "2018-04",
-     "valor": 67.6
-    },
-    {
-     "periodo": "2018-05",
-     "valor": 65.1
-    },
-    {
-     "periodo": "2018-06",
-     "valor": 61.8
-    },
-    {
-     "periodo": "2018-07",
-     "valor": 60.1
-    },
-    {
-     "periodo": "2018-08",
-     "valor": 63
-    },
-    {
-     "periodo": "2018-09",
-     "valor": 61.1
-    },
-    {
-     "periodo": "2018-10",
-     "valor": 64.8
-    },
-    {
-     "periodo": "2018-11",
-     "valor": 63.3
-    },
-    {
-     "periodo": "2018-12",
-     "valor": 56.6
-    },
-    {
-     "periodo": "2019-01",
-     "valor": 56.2
-    },
-    {
-     "periodo": "2019-02",
-     "valor": 58.5
-    },
-    {
-     "periodo": "2019-03",
-     "valor": 58.8
-    },
-    {
-     "periodo": "2019-04",
-     "valor": 61.6
-    },
-    {
-     "periodo": "2019-05",
-     "valor": 62
-    },
-    {
-     "periodo": "2019-06",
-     "valor": 59.1
-    },
-    {
-     "periodo": "2019-07",
-     "valor": 58.7
-    },
-    {
-     "periodo": "2019-08",
-     "valor": 60.5
-    },
-    {
-     "periodo": "2019-09",
-     "valor": 57.7
-    },
-    {
-     "periodo": "2019-10",
-     "valor": 62.1
-    },
-    {
-     "periodo": "2019-11",
-     "valor": 60.7
-    },
-    {
-     "periodo": "2019-12",
-     "valor": 56.9
-    },
-    {
-     "periodo": "2020-01",
-     "valor": 56.1
-    },
-    {
-     "periodo": "2020-02",
-     "valor": 59.4
-    },
-    {
-     "periodo": "2020-03",
-     "valor": 51.6
-    },
-    {
-     "periodo": "2020-04",
-     "valor": 42
-    },
-    {
-     "periodo": "2020-05",
-     "valor": 46.4
-    },
-    {
-     "periodo": "2020-06",
-     "valor": 53.3
-    },
-    {
-     "periodo": "2020-07",
-     "valor": 56.8
-    },
-    {
-     "periodo": "2020-08",
-     "valor": 58.4
-    },
-    {
-     "periodo": "2020-09",
-     "valor": 60.8
-    },
-    {
-     "periodo": "2020-10",
-     "valor": 61.8
-    },
-    {
-     "periodo": "2020-11",
-     "valor": 63.3
-    },
-    {
-     "periodo": "2020-12",
-     "valor": 58.4
-    },
-    {
-     "periodo": "2021-01",
-     "valor": 56.8
-    },
-    {
-     "periodo": "2021-02",
-     "valor": 57.9
-    },
-    {
-     "periodo": "2021-03",
-     "valor": 64.2
-    },
-    {
-     "periodo": "2021-04",
-     "valor": 63.2
-    },
-    {
-     "periodo": "2021-05",
-     "valor": 61.1
-    },
-    {
-     "periodo": "2021-06",
-     "valor": 64.5
-    },
-    {
-     "periodo": "2021-07",
-     "valor": 63.7
-    },
-    {
-     "periodo": "2021-08",
-     "valor": 64
-    },
-    {
-     "periodo": "2021-09",
-     "valor": 66.3
-    },
-    {
-     "periodo": "2021-10",
-     "valor": 64.3
-    },
-    {
-     "periodo": "2021-11",
-     "valor": 68.4
-    },
-    {
-     "periodo": "2021-12",
-     "valor": 64
-    },
-    {
-     "periodo": "2022-01",
-     "valor": 57.5
-    },
-    {
-     "periodo": "2022-02",
-     "valor": 64
-    },
-    {
-     "periodo": "2022-03",
-     "valor": 66.7
-    },
-    {
-     "periodo": "2022-04",
-     "valor": 67.1
-    },
-    {
-     "periodo": "2022-05",
-     "valor": 68
-    },
-    {
-     "periodo": "2022-06",
-     "valor": 69.5
-    },
-    {
-     "periodo": "2022-07",
-     "valor": 67.9
-    },
-    {
-     "periodo": "2022-08",
-     "valor": 69.6
-    },
-    {
-     "periodo": "2022-09",
-     "valor": 68.6
-    },
-    {
-     "periodo": "2022-10",
-     "valor": 66.7
-    },
-    {
-     "periodo": "2022-11",
-     "valor": 68.9
-    },
-    {
-     "periodo": "2022-12",
-     "valor": 63.8
-    },
-    {
-     "periodo": "2023-01",
-     "valor": 62
-    },
-    {
-     "periodo": "2023-02",
-     "valor": 65
-    },
-    {
-     "periodo": "2023-03",
-     "valor": 67.3
-    },
-    {
-     "periodo": "2023-04",
-     "valor": 68.9
-    },
-    {
-     "periodo": "2023-05",
-     "valor": 67.8
-    },
-    {
-     "periodo": "2023-06",
-     "valor": 68.6
-    },
-    {
-     "periodo": "2023-07",
-     "valor": 65
-    },
-    {
-     "periodo": "2023-08",
-     "valor": 67.9
-    },
-    {
-     "periodo": "2023-09",
-     "valor": 67.9
-    },
-    {
-     "periodo": "2023-10",
-     "valor": 65.3
-    },
-    {
-     "periodo": "2023-11",
-     "valor": 66.4
-    },
-    {
-     "periodo": "2023-12",
-     "valor": 54.9
-    },
-    {
-     "periodo": "2024-01",
-     "valor": 54.4
-    },
-    {
-     "periodo": "2024-02",
-     "valor": 57.4
-    },
-    {
-     "periodo": "2024-03",
-     "valor": 53.2
-    },
-    {
-     "periodo": "2024-04",
-     "valor": 56.5
-    },
-    {
-     "periodo": "2024-05",
-     "valor": 56.7
-    },
-    {
-     "periodo": "2024-06",
-     "valor": 54.3
-    },
-    {
-     "periodo": "2024-07",
-     "valor": 59.5
-    },
-    {
-     "periodo": "2024-08",
-     "valor": 61.2
-    },
-    {
-     "periodo": "2024-09",
-     "valor": 62.2
-    },
-    {
-     "periodo": "2024-10",
-     "valor": 63
-    },
-    {
-     "periodo": "2024-11",
-     "valor": 62.3
-    },
-    {
-     "periodo": "2024-12",
-     "valor": 56.7
-    },
-    {
-     "periodo": "2025-01",
-     "valor": 55
-    },
-    {
-     "periodo": "2025-02",
-     "valor": 58.6
-    },
-    {
-     "periodo": "2025-03",
-     "valor": 54.4
-    },
-    {
-     "periodo": "2025-04",
-     "valor": 58.6
-    },
-    {
-     "periodo": "2025-05",
-     "valor": 58.8
-    },
-    {
-     "periodo": "2025-06",
-     "valor": 58.9
-    },
-    {
-     "periodo": "2025-07",
-     "valor": 58.4
-    },
-    {
-     "periodo": "2025-08",
-     "valor": 59.6
-    },
-    {
-     "periodo": "2025-09",
-     "valor": 61.4
-    },
-    {
-     "periodo": "2025-10",
-     "valor": 60.9
-    },
-    {
-     "periodo": "2025-11",
-     "valor": 57.7
-    },
-    {
-     "periodo": "2025-12",
-     "valor": 53.8
-    },
-    {
-     "periodo": "2026-01",
-     "valor": 53.9
-    },
-    {
-     "periodo": "2026-02",
-     "valor": 54.6
-    },
-    {
-     "periodo": "2026-03",
-     "valor": 59.8
-    },
-    {
-     "periodo": "2026-04",
-     "valor": 59.9
-    },
-    {
-     "periodo": "2026-05",
-     "valor": 58.3
-    },
-    {
-     "periodo": "2026-06",
-     "valor": 59.1
-    },
-    {
-     "periodo": "2026-07",
-     "valor": 58.2
-    }
-   ]
-  },
-  {
-   "clave": "uci_metales",
-   "nombre": "Uso de la capacidad instalada · metales básicos",
-   "unidad": "%",
-   "mejor": "alto",
-   "fuente": "indec",
-   "codigo": "31.3_UIMB_2004_M_33",
-   "organismo": "INDEC · Utilización de la capacidad instalada",
-   "comparar_desde": "2023-11",
-   "url": "https://apis.datos.gob.ar/series/api/series/?ids=31.3_UIMB_2004_M_33&format=csv",
-   "historia": {
-    "desde": "2016-01",
-    "hasta": "2026-07",
-    "datos": 127,
-    "ultimo": 71.8,
-    "peor": {
-     "valor": 25.1,
-     "periodo": "2020-04"
-    },
-    "mejor": {
-     "valor": 89.6,
-     "periodo": "2022-10"
-    },
-    "esPeorHistorico": false,
-    "lugarEntreLosPeores": 59
-   },
-   "variacion": {
-    "desde": "2023-11",
-    "valorDesde": 79.4,
-    "hasta": "2026-07",
-    "valorHasta": 71.8,
-    "diferencia": -7.6,
-    "porcentaje": -9.57
-   },
-   "datos": [
-    {
-     "periodo": "2016-01",
-     "valor": 65.2
-    },
-    {
-     "periodo": "2016-02",
-     "valor": 70.7
-    },
-    {
-     "periodo": "2016-03",
-     "valor": 63.6
-    },
-    {
-     "periodo": "2016-04",
-     "valor": 65.2
-    },
-    {
-     "periodo": "2016-05",
-     "valor": 73.5
-    },
-    {
-     "periodo": "2016-06",
-     "valor": 73.3
-    },
-    {
-     "periodo": "2016-07",
-     "valor": 68.5
-    },
-    {
-     "periodo": "2016-08",
-     "valor": 66.6
-    },
-    {
-     "periodo": "2016-09",
-     "valor": 65.3
-    },
-    {
-     "periodo": "2016-10",
-     "valor": 72.8
-    },
-    {
-     "periodo": "2016-11",
-     "valor": 71.6
-    },
-    {
-     "periodo": "2016-12",
-     "valor": 62.8
-    },
-    {
-     "periodo": "2017-01",
-     "valor": 58.4
-    },
-    {
-     "periodo": "2017-02",
-     "valor": 65.7
-    },
-    {
-     "periodo": "2017-03",
-     "valor": 75.6
-    },
-    {
-     "periodo": "2017-04",
-     "valor": 73.6
-    },
-    {
-     "periodo": "2017-05",
-     "valor": 75.2
-    },
-    {
-     "periodo": "2017-06",
-     "valor": 73.7
-    },
-    {
-     "periodo": "2017-07",
-     "valor": 75.9
-    },
-    {
-     "periodo": "2017-08",
-     "valor": 79.5
-    },
-    {
-     "periodo": "2017-09",
-     "valor": 81
-    },
-    {
-     "periodo": "2017-10",
-     "valor": 82.9
-    },
-    {
-     "periodo": "2017-11",
-     "valor": 83.1
-    },
-    {
-     "periodo": "2017-12",
-     "valor": 73.3
-    },
-    {
-     "periodo": "2018-01",
-     "valor": 67.4
-    },
-    {
-     "periodo": "2018-02",
-     "valor": 86.2
-    },
-    {
-     "periodo": "2018-03",
-     "valor": 88
-    },
-    {
-     "periodo": "2018-04",
-     "valor": 88.6
-    },
-    {
-     "periodo": "2018-05",
-     "valor": 82
-    },
-    {
-     "periodo": "2018-06",
-     "valor": 80.5
-    },
-    {
-     "periodo": "2018-07",
-     "valor": 86.3
-    },
-    {
-     "periodo": "2018-08",
-     "valor": 85.2
-    },
-    {
-     "periodo": "2018-09",
-     "valor": 84.3
-    },
-    {
-     "periodo": "2018-10",
-     "valor": 83.9
-    },
-    {
-     "periodo": "2018-11",
-     "valor": 88
-    },
-    {
-     "periodo": "2018-12",
-     "valor": 69.4
-    },
-    {
-     "periodo": "2019-01",
-     "valor": 71.7
-    },
-    {
-     "periodo": "2019-02",
-     "valor": 68.7
-    },
-    {
-     "periodo": "2019-03",
-     "valor": 74.7
-    },
-    {
-     "periodo": "2019-04",
-     "valor": 82
-    },
-    {
-     "periodo": "2019-05",
-     "valor": 77.5
-    },
-    {
-     "periodo": "2019-06",
-     "valor": 80.2
-    },
-    {
-     "periodo": "2019-07",
-     "valor": 79.3
-    },
-    {
-     "periodo": "2019-08",
-     "valor": 81.8
-    },
-    {
-     "periodo": "2019-09",
-     "valor": 79.1
-    },
-    {
-     "periodo": "2019-10",
-     "valor": 73.1
-    },
-    {
-     "periodo": "2019-11",
-     "valor": 73.6
-    },
-    {
-     "periodo": "2019-12",
-     "valor": 66.1
-    },
-    {
-     "periodo": "2020-01",
-     "valor": 61.5
-    },
-    {
-     "periodo": "2020-02",
-     "valor": 72.9
-    },
-    {
-     "periodo": "2020-03",
-     "valor": 58.5
-    },
-    {
-     "periodo": "2020-04",
-     "valor": 25.1
-    },
-    {
-     "periodo": "2020-05",
-     "valor": 39
-    },
-    {
-     "periodo": "2020-06",
-     "valor": 48.4
-    },
-    {
-     "periodo": "2020-07",
-     "valor": 61
-    },
-    {
-     "periodo": "2020-08",
-     "valor": 62.9
-    },
-    {
-     "periodo": "2020-09",
-     "valor": 68.7
-    },
-    {
-     "periodo": "2020-10",
-     "valor": 71.3
-    },
-    {
-     "periodo": "2020-11",
-     "valor": 75
-    },
-    {
-     "periodo": "2020-12",
-     "valor": 73.5
-    },
-    {
-     "periodo": "2021-01",
-     "valor": 67.7
-    },
-    {
-     "periodo": "2021-02",
-     "valor": 67.1
-    },
-    {
-     "periodo": "2021-03",
-     "valor": 76.3
-    },
-    {
-     "periodo": "2021-04",
-     "valor": 66
-    },
-    {
-     "periodo": "2021-05",
-     "valor": 71.2
-    },
-    {
-     "periodo": "2021-06",
-     "valor": 74.8
-    },
-    {
-     "periodo": "2021-07",
-     "valor": 77.4
-    },
-    {
-     "periodo": "2021-08",
-     "valor": 76.6
-    },
-    {
-     "periodo": "2021-09",
-     "valor": 80.1
-    },
-    {
-     "periodo": "2021-10",
-     "valor": 80.2
-    },
-    {
-     "periodo": "2021-11",
-     "valor": 83.1
-    },
-    {
-     "periodo": "2021-12",
-     "valor": 77.3
-    },
-    {
-     "periodo": "2022-01",
-     "valor": 65.3
-    },
-    {
-     "periodo": "2022-02",
-     "valor": 65.6
-    },
-    {
-     "periodo": "2022-03",
-     "valor": 76.1
-    },
-    {
-     "periodo": "2022-04",
-     "valor": 68.7
-    },
-    {
-     "periodo": "2022-05",
-     "valor": 81.8
-    },
-    {
-     "periodo": "2022-06",
-     "valor": 87.2
-    },
-    {
-     "periodo": "2022-07",
-     "valor": 84.4
-    },
-    {
-     "periodo": "2022-08",
-     "valor": 83.3
-    },
-    {
-     "periodo": "2022-09",
-     "valor": 81.4
-    },
-    {
-     "periodo": "2022-10",
-     "valor": 89.6
-    },
-    {
-     "periodo": "2022-11",
-     "valor": 86.8
-    },
-    {
-     "periodo": "2022-12",
-     "valor": 81.3
-    },
-    {
-     "periodo": "2023-01",
-     "valor": 81.7
-    },
-    {
-     "periodo": "2023-02",
-     "valor": 74.5
-    },
-    {
-     "periodo": "2023-03",
-     "valor": 77.2
-    },
-    {
-     "periodo": "2023-04",
-     "valor": 82
-    },
-    {
-     "periodo": "2023-05",
-     "valor": 81.7
-    },
-    {
-     "periodo": "2023-06",
-     "valor": 81
-    },
-    {
-     "periodo": "2023-07",
-     "valor": 66.5
-    },
-    {
-     "periodo": "2023-08",
-     "valor": 78.7
-    },
-    {
-     "periodo": "2023-09",
-     "valor": 85
-    },
-    {
-     "periodo": "2023-10",
-     "valor": 84.5
-    },
-    {
-     "periodo": "2023-11",
-     "valor": 79.4
-    },
-    {
-     "periodo": "2023-12",
-     "valor": 64.5
-    },
-    {
-     "periodo": "2024-01",
-     "valor": 76.3
-    },
-    {
-     "periodo": "2024-02",
-     "valor": 66.5
-    },
-    {
-     "periodo": "2024-03",
-     "valor": 50
-    },
-    {
-     "periodo": "2024-04",
-     "valor": 63.7
-    },
-    {
-     "periodo": "2024-05",
-     "valor": 61.3
-    },
-    {
-     "periodo": "2024-06",
-     "valor": 56.6
-    },
-    {
-     "periodo": "2024-07",
-     "valor": 61.5
-    },
-    {
-     "periodo": "2024-08",
-     "valor": 66.8
-    },
-    {
-     "periodo": "2024-09",
-     "valor": 72.4
-    },
-    {
-     "periodo": "2024-10",
-     "valor": 68.9
-    },
-    {
-     "periodo": "2024-11",
-     "valor": 67.2
-    },
-    {
-     "periodo": "2024-12",
-     "valor": 52.4
-    },
-    {
-     "periodo": "2025-01",
-     "valor": 59.3
-    },
-    {
-     "periodo": "2025-02",
-     "valor": 67.3
-    },
-    {
-     "periodo": "2025-03",
-     "valor": 64.3
-    },
-    {
-     "periodo": "2025-04",
-     "valor": 63.9
-    },
-    {
-     "periodo": "2025-05",
-     "valor": 67.4
-    },
-    {
-     "periodo": "2025-06",
-     "valor": 64.3
-    },
-    {
-     "periodo": "2025-07",
-     "valor": 63.9
-    },
-    {
-     "periodo": "2025-08",
-     "valor": 70.4
-    },
-    {
-     "periodo": "2025-09",
-     "valor": 70.4
-    },
-    {
-     "periodo": "2025-10",
-     "valor": 71.1
-    },
-    {
-     "periodo": "2025-11",
-     "valor": 73.3
-    },
-    {
-     "periodo": "2025-12",
-     "valor": 57.5
-    },
-    {
-     "periodo": "2026-01",
-     "valor": 67.6
-    },
-    {
-     "periodo": "2026-02",
-     "valor": 59.7
-    },
-    {
-     "periodo": "2026-03",
-     "valor": 73.3
-    },
-    {
-     "periodo": "2026-04",
-     "valor": 73.4
-    },
-    {
-     "periodo": "2026-05",
-     "valor": 75.4
-    },
-    {
-     "periodo": "2026-06",
-     "valor": 68.7
-    },
-    {
-     "periodo": "2026-07",
-     "valor": 71.8
-    }
-   ]
-  },
-  {
-   "clave": "ipi_siderurgia",
-   "nombre": "Producción de la industria siderúrgica (IPI)",
-   "unidad": "índice",
-   "mejor": "alto",
-   "fuente": "indec",
-   "codigo": "453.2_INDUSTRIA_ICA_0_0_21_100",
-   "organismo": "INDEC · Índice de producción industrial manufacturero",
-   "comparar_desde": "2023-11",
-   "url": "https://apis.datos.gob.ar/series/api/series/?ids=453.2_INDUSTRIA_ICA_0_0_21_100&format=csv",
-   "historia": {
-    "desde": "2016-01",
-    "hasta": "2026-08",
-    "datos": 128,
-    "ultimo": 80.53,
-    "peor": {
-     "valor": 27.6,
-     "periodo": "2020-04"
-    },
-    "mejor": {
-     "valor": 104.4,
-     "periodo": "2018-08"
-    },
-    "esPeorHistorico": false,
-    "lugarEntreLosPeores": 50
-   },
-   "variacion": {
-    "desde": "2023-11",
-    "valorDesde": 82.34,
-    "hasta": "2026-08",
-    "valorHasta": 80.53,
-    "diferencia": -1.81,
-    "porcentaje": -2.2
-   },
-   "datos": [
-    {
-     "periodo": "2016-01",
-     "valor": 83.26
-    },
-    {
-     "periodo": "2016-02",
-     "valor": 61.61
-    },
-    {
-     "periodo": "2016-03",
-     "valor": 86.45
-    },
-    {
-     "periodo": "2016-04",
-     "valor": 88.8
-    },
-    {
-     "periodo": "2016-05",
-     "valor": 88.91
-    },
-    {
-     "periodo": "2016-06",
-     "valor": 81.23
-    },
-    {
-     "periodo": "2016-07",
-     "valor": 84.65
-    },
-    {
-     "periodo": "2016-08",
-     "valor": 55.66
-    },
-    {
-     "periodo": "2016-09",
-     "valor": 84.78
-    },
-    {
-     "periodo": "2016-10",
-     "valor": 86.86
-    },
-    {
-     "periodo": "2016-11",
-     "valor": 88.69
-    },
-    {
-     "periodo": "2016-12",
-     "valor": 80.76
-    },
-    {
-     "periodo": "2017-01",
-     "valor": 77.96
-    },
-    {
-     "periodo": "2017-02",
-     "valor": 67.05
-    },
-    {
-     "periodo": "2017-03",
-     "valor": 90.7
-    },
-    {
-     "periodo": "2017-04",
-     "valor": 91.05
-    },
-    {
-     "periodo": "2017-05",
-     "valor": 96.52
-    },
-    {
-     "periodo": "2017-06",
-     "valor": 92.4
-    },
-    {
-     "periodo": "2017-07",
-     "valor": 103.93
-    },
-    {
-     "periodo": "2017-08",
-     "valor": 99.75
-    },
-    {
-     "periodo": "2017-09",
-     "valor": 103.47
-    },
-    {
-     "periodo": "2017-10",
-     "valor": 73.17
-    },
-    {
-     "periodo": "2017-11",
-     "valor": 97.8
-    },
-    {
-     "periodo": "2017-12",
-     "valor": 102.35
-    },
-    {
-     "periodo": "2018-01",
-     "valor": 93.61
-    },
-    {
-     "periodo": "2018-02",
-     "valor": 94.86
-    },
-    {
-     "periodo": "2018-03",
-     "valor": 103.93
-    },
-    {
-     "periodo": "2018-04",
-     "valor": 100.79
-    },
-    {
-     "periodo": "2018-05",
-     "valor": 91.39
-    },
-    {
-     "periodo": "2018-06",
-     "valor": 88.65
-    },
-    {
-     "periodo": "2018-07",
-     "valor": 94.28
-    },
-    {
-     "periodo": "2018-08",
-     "valor": 104.4
-    },
-    {
-     "periodo": "2018-09",
-     "valor": 94.54
-    },
-    {
-     "periodo": "2018-10",
-     "valor": 90.56
-    },
-    {
-     "periodo": "2018-11",
-     "valor": 85.19
-    },
-    {
-     "periodo": "2018-12",
-     "valor": 69.81
-    },
-    {
-     "periodo": "2019-01",
-     "valor": 72.21
-    },
-    {
-     "periodo": "2019-02",
-     "valor": 46.82
-    },
-    {
-     "periodo": "2019-03",
-     "valor": 83.01
-    },
-    {
-     "periodo": "2019-04",
-     "valor": 92.03
-    },
-    {
-     "periodo": "2019-05",
-     "valor": 99.13
-    },
-    {
-     "periodo": "2019-06",
-     "valor": 87.17
-    },
-    {
-     "periodo": "2019-07",
-     "valor": 94.45
-    },
-    {
-     "periodo": "2019-08",
-     "valor": 95.6
-    },
-    {
-     "periodo": "2019-09",
-     "valor": 83.37
-    },
-    {
-     "periodo": "2019-10",
-     "valor": 96.1
-    },
-    {
-     "periodo": "2019-11",
-     "valor": 80.23
-    },
-    {
-     "periodo": "2019-12",
-     "valor": 73.52
-    },
-    {
-     "periodo": "2020-01",
-     "valor": 74.72
-    },
-    {
-     "periodo": "2020-02",
-     "valor": 63.32
-    },
-    {
-     "periodo": "2020-03",
-     "valor": 58.12
-    },
-    {
-     "periodo": "2020-04",
-     "valor": 27.6
-    },
-    {
-     "periodo": "2020-05",
-     "valor": 43.4
-    },
-    {
-     "periodo": "2020-06",
-     "valor": 57.05
-    },
-    {
-     "periodo": "2020-07",
-     "valor": 71.09
-    },
-    {
-     "periodo": "2020-08",
-     "valor": 76.19
-    },
-    {
-     "periodo": "2020-09",
-     "valor": 77.84
-    },
-    {
-     "periodo": "2020-10",
-     "valor": 96.46
-    },
-    {
-     "periodo": "2020-11",
-     "valor": 95.26
-    },
-    {
-     "periodo": "2020-12",
-     "valor": 95.13
-    },
-    {
-     "periodo": "2021-01",
-     "valor": 99.58
-    },
-    {
-     "periodo": "2021-02",
-     "valor": 85.73
-    },
-    {
-     "periodo": "2021-03",
-     "valor": 93.73
-    },
-    {
-     "periodo": "2021-04",
-     "valor": 91.09
-    },
-    {
-     "periodo": "2021-05",
-     "valor": 87.79
-    },
-    {
-     "periodo": "2021-06",
-     "valor": 92.99
-    },
-    {
-     "periodo": "2021-07",
-     "valor": 99.85
-    },
-    {
-     "periodo": "2021-08",
-     "valor": 96.91
-    },
-    {
-     "periodo": "2021-09",
-     "valor": 92.97
-    },
-    {
-     "periodo": "2021-10",
-     "valor": 99.54
-    },
-    {
-     "periodo": "2021-11",
-     "valor": 94.63
-    },
-    {
-     "periodo": "2021-12",
-     "valor": 98.47
-    },
-    {
-     "periodo": "2022-01",
-     "valor": 90.6
-    },
-    {
-     "periodo": "2022-02",
-     "valor": 84.13
-    },
-    {
-     "periodo": "2022-03",
-     "valor": 93.9
-    },
-    {
-     "periodo": "2022-04",
-     "valor": 58.17
-    },
-    {
-     "periodo": "2022-05",
-     "valor": 86.29
-    },
-    {
-     "periodo": "2022-06",
-     "valor": 98.05
-    },
-    {
-     "periodo": "2022-07",
-     "valor": 98.55
-    },
-    {
-     "periodo": "2022-08",
-     "valor": 99.12
-    },
-    {
-     "periodo": "2022-09",
-     "valor": 94.98
-    },
-    {
-     "periodo": "2022-10",
-     "valor": 97.95
-    },
-    {
-     "periodo": "2022-11",
-     "valor": 88.35
-    },
-    {
-     "periodo": "2022-12",
-     "valor": 91.04
-    },
-    {
-     "periodo": "2023-01",
-     "valor": 93.4
-    },
-    {
-     "periodo": "2023-02",
-     "valor": 78.99
-    },
-    {
-     "periodo": "2023-03",
-     "valor": 98.44
-    },
-    {
-     "periodo": "2023-04",
-     "valor": 96.05
-    },
-    {
-     "periodo": "2023-05",
-     "valor": 95.43
-    },
-    {
-     "periodo": "2023-06",
-     "valor": 98.15
-    },
-    {
-     "periodo": "2023-07",
-     "valor": 81.79
-    },
-    {
-     "periodo": "2023-08",
-     "valor": 88.32
-    },
-    {
-     "periodo": "2023-09",
-     "valor": 92.78
-    },
-    {
-     "periodo": "2023-10",
-     "valor": 93.51
-    },
-    {
-     "periodo": "2023-11",
-     "valor": 82.34
-    },
-    {
-     "periodo": "2023-12",
-     "valor": 61.38
-    },
-    {
-     "periodo": "2024-01",
-     "valor": 69.19
-    },
-    {
-     "periodo": "2024-02",
-     "valor": 47.67
-    },
-    {
-     "periodo": "2024-03",
-     "valor": 51.87
-    },
-    {
-     "periodo": "2024-04",
-     "valor": 70.3
-    },
-    {
-     "periodo": "2024-05",
-     "valor": 65.24
-    },
-    {
-     "periodo": "2024-06",
-     "valor": 62.24
-    },
-    {
-     "periodo": "2024-07",
-     "valor": 73.88
-    },
-    {
-     "periodo": "2024-08",
-     "valor": 79.61
-    },
-    {
-     "periodo": "2024-09",
-     "valor": 79.11
-    },
-    {
-     "periodo": "2024-10",
-     "valor": 82.05
-    },
-    {
-     "periodo": "2024-11",
-     "valor": 78.56
-    },
-    {
-     "periodo": "2024-12",
-     "valor": 61.53
-    },
-    {
-     "periodo": "2025-01",
-     "valor": 71.74
-    },
-    {
-     "periodo": "2025-02",
-     "valor": 39.76
-    },
-    {
-     "periodo": "2025-03",
-     "valor": 74.21
-    },
-    {
-     "periodo": "2025-04",
-     "valor": 82.57
-    },
-    {
-     "periodo": "2025-05",
-     "valor": 81.82
-    },
-    {
-     "periodo": "2025-06",
-     "valor": 67.53
-    },
-    {
-     "periodo": "2025-07",
-     "valor": 70.82
-    },
-    {
-     "periodo": "2025-08",
-     "valor": 74.78
-    },
-    {
-     "periodo": "2025-09",
-     "valor": 77.71
-    },
-    {
-     "periodo": "2025-10",
-     "valor": 85
-    },
-    {
-     "periodo": "2025-11",
-     "valor": 77.21
-    },
-    {
-     "periodo": "2025-12",
-     "valor": 74.39
-    },
-    {
-     "periodo": "2026-01",
-     "valor": 72.34
-    },
-    {
-     "periodo": "2026-02",
-     "valor": 34.58
-    },
-    {
-     "periodo": "2026-03",
-     "valor": 63.34
-    },
-    {
-     "periodo": "2026-04",
-     "valor": 66.63
-    },
-    {
-     "periodo": "2026-05",
-     "valor": 79.28
-    },
-    {
-     "periodo": "2026-06",
-     "valor": 78.54
-    },
-    {
-     "periodo": "2026-07",
-     "valor": 74.62
-    },
-    {
-     "periodo": "2026-08",
-     "valor": 80.53
-    }
-   ]
-  },
   {
    "clave": "sipa_industria",
    "nombre": "Asalariados registrados en la industria manufacturera",
@@ -52970,1501 +51362,6 @@
      "valor": 1103.026
     }
    ]
-  },
-  {
-   "clave": "ipi_general",
-   "nombre": "Producción industrial (IPI manufacturero, desestacionalizado)",
-   "unidad": "índice",
-   "mejor": "alto",
-   "fuente": "indec",
-   "codigo": "453.1_SERIE_DESEADA_0_0_24_58",
-   "comparar_desde": "2023-11",
-   "organismo": "INDEC · Índice de producción industrial manufacturero",
-   "url": "https://apis.datos.gob.ar/series/api/series/?ids=453.1_SERIE_DESEADA_0_0_24_58&format=csv",
-   "historia": {
-    "desde": "2016-01",
-    "hasta": "2026-08",
-    "datos": 128,
-    "ultimo": 114.29,
-    "peor": {
-     "valor": 78.53,
-     "periodo": "2020-04"
-    },
-    "mejor": {
-     "valor": 138.07,
-     "periodo": "2017-11"
-    },
-    "esPeorHistorico": false,
-    "lugarEntreLosPeores": 15
-   },
-   "variacion": {
-    "desde": "2023-11",
-    "valorDesde": 123.45,
-    "hasta": "2026-08",
-    "valorHasta": 114.29,
-    "diferencia": -9.16,
-    "porcentaje": -7.42
-   },
-   "datos": [
-    {
-     "periodo": "2016-01",
-     "valor": 134.74
-    },
-    {
-     "periodo": "2016-02",
-     "valor": 131.94
-    },
-    {
-     "periodo": "2016-03",
-     "valor": 130.53
-    },
-    {
-     "periodo": "2016-04",
-     "valor": 130.86
-    },
-    {
-     "periodo": "2016-05",
-     "valor": 128.75
-    },
-    {
-     "periodo": "2016-06",
-     "valor": 124.46
-    },
-    {
-     "periodo": "2016-07",
-     "valor": 126.92
-    },
-    {
-     "periodo": "2016-08",
-     "valor": 124.43
-    },
-    {
-     "periodo": "2016-09",
-     "valor": 128.24
-    },
-    {
-     "periodo": "2016-10",
-     "valor": 127.74
-    },
-    {
-     "periodo": "2016-11",
-     "valor": 131.02
-    },
-    {
-     "periodo": "2016-12",
-     "valor": 130.28
-    },
-    {
-     "periodo": "2017-01",
-     "valor": 129.31
-    },
-    {
-     "periodo": "2017-02",
-     "valor": 125.48
-    },
-    {
-     "periodo": "2017-03",
-     "valor": 129.31
-    },
-    {
-     "periodo": "2017-04",
-     "valor": 129.74
-    },
-    {
-     "periodo": "2017-05",
-     "valor": 131.55
-    },
-    {
-     "periodo": "2017-06",
-     "valor": 132.82
-    },
-    {
-     "periodo": "2017-07",
-     "valor": 135.04
-    },
-    {
-     "periodo": "2017-08",
-     "valor": 133.19
-    },
-    {
-     "periodo": "2017-09",
-     "valor": 136.1
-    },
-    {
-     "periodo": "2017-10",
-     "valor": 134.27
-    },
-    {
-     "periodo": "2017-11",
-     "valor": 138.07
-    },
-    {
-     "periodo": "2017-12",
-     "valor": 136.52
-    },
-    {
-     "periodo": "2018-01",
-     "valor": 131.75
-    },
-    {
-     "periodo": "2018-02",
-     "valor": 132.23
-    },
-    {
-     "periodo": "2018-03",
-     "valor": 134.02
-    },
-    {
-     "periodo": "2018-04",
-     "valor": 133.08
-    },
-    {
-     "periodo": "2018-05",
-     "valor": 130.51
-    },
-    {
-     "periodo": "2018-06",
-     "valor": 124.66
-    },
-    {
-     "periodo": "2018-07",
-     "valor": 123.08
-    },
-    {
-     "periodo": "2018-08",
-     "valor": 124.07
-    },
-    {
-     "periodo": "2018-09",
-     "valor": 122.34
-    },
-    {
-     "periodo": "2018-10",
-     "valor": 120.16
-    },
-    {
-     "periodo": "2018-11",
-     "valor": 117.53
-    },
-    {
-     "periodo": "2018-12",
-     "valor": 117.02
-    },
-    {
-     "periodo": "2019-01",
-     "valor": 117.99
-    },
-    {
-     "periodo": "2019-02",
-     "valor": 121.22
-    },
-    {
-     "periodo": "2019-03",
-     "valor": 118.46
-    },
-    {
-     "periodo": "2019-04",
-     "valor": 117.97
-    },
-    {
-     "periodo": "2019-05",
-     "valor": 121.01
-    },
-    {
-     "periodo": "2019-06",
-     "valor": 119.3
-    },
-    {
-     "periodo": "2019-07",
-     "valor": 118.12
-    },
-    {
-     "periodo": "2019-08",
-     "valor": 118.13
-    },
-    {
-     "periodo": "2019-09",
-     "valor": 113.97
-    },
-    {
-     "periodo": "2019-10",
-     "valor": 118.23
-    },
-    {
-     "periodo": "2019-11",
-     "valor": 114.93
-    },
-    {
-     "periodo": "2019-12",
-     "valor": 115.82
-    },
-    {
-     "periodo": "2020-01",
-     "valor": 117.38
-    },
-    {
-     "periodo": "2020-02",
-     "valor": 118.1
-    },
-    {
-     "periodo": "2020-03",
-     "valor": 95.7
-    },
-    {
-     "periodo": "2020-04",
-     "valor": 78.53
-    },
-    {
-     "periodo": "2020-05",
-     "valor": 94.5
-    },
-    {
-     "periodo": "2020-06",
-     "valor": 106.24
-    },
-    {
-     "periodo": "2020-07",
-     "valor": 109.55
-    },
-    {
-     "periodo": "2020-08",
-     "valor": 112.27
-    },
-    {
-     "periodo": "2020-09",
-     "valor": 114.61
-    },
-    {
-     "periodo": "2020-10",
-     "valor": 117.26
-    },
-    {
-     "periodo": "2020-11",
-     "valor": 121.4
-    },
-    {
-     "periodo": "2020-12",
-     "valor": 119.85
-    },
-    {
-     "periodo": "2021-01",
-     "valor": 128.62
-    },
-    {
-     "periodo": "2021-02",
-     "valor": 124.36
-    },
-    {
-     "periodo": "2021-03",
-     "valor": 125.66
-    },
-    {
-     "periodo": "2021-04",
-     "valor": 122.8
-    },
-    {
-     "periodo": "2021-05",
-     "valor": 122.68
-    },
-    {
-     "periodo": "2021-06",
-     "valor": 126.7
-    },
-    {
-     "periodo": "2021-07",
-     "valor": 126.47
-    },
-    {
-     "periodo": "2021-08",
-     "valor": 125.2
-    },
-    {
-     "periodo": "2021-09",
-     "valor": 126.6
-    },
-    {
-     "periodo": "2021-10",
-     "valor": 126.25
-    },
-    {
-     "periodo": "2021-11",
-     "valor": 129.68
-    },
-    {
-     "periodo": "2021-12",
-     "valor": 131.47
-    },
-    {
-     "periodo": "2022-01",
-     "valor": 126.78
-    },
-    {
-     "periodo": "2022-02",
-     "valor": 133.03
-    },
-    {
-     "periodo": "2022-03",
-     "valor": 130.49
-    },
-    {
-     "periodo": "2022-04",
-     "valor": 131.2
-    },
-    {
-     "periodo": "2022-05",
-     "valor": 133.96
-    },
-    {
-     "periodo": "2022-06",
-     "valor": 136.12
-    },
-    {
-     "periodo": "2022-07",
-     "valor": 136.78
-    },
-    {
-     "periodo": "2022-08",
-     "valor": 132.23
-    },
-    {
-     "periodo": "2022-09",
-     "valor": 130.63
-    },
-    {
-     "periodo": "2022-10",
-     "valor": 130
-    },
-    {
-     "periodo": "2022-11",
-     "valor": 129.6
-    },
-    {
-     "periodo": "2022-12",
-     "valor": 130.33
-    },
-    {
-     "periodo": "2023-01",
-     "valor": 130.63
-    },
-    {
-     "periodo": "2023-02",
-     "valor": 130.3
-    },
-    {
-     "periodo": "2023-03",
-     "valor": 134.69
-    },
-    {
-     "periodo": "2023-04",
-     "valor": 137.22
-    },
-    {
-     "periodo": "2023-05",
-     "valor": 132.62
-    },
-    {
-     "periodo": "2023-06",
-     "valor": 131.85
-    },
-    {
-     "periodo": "2023-07",
-     "valor": 131.04
-    },
-    {
-     "periodo": "2023-08",
-     "valor": 127.86
-    },
-    {
-     "periodo": "2023-09",
-     "valor": 128.94
-    },
-    {
-     "periodo": "2023-10",
-     "valor": 126.3
-    },
-    {
-     "periodo": "2023-11",
-     "valor": 123.45
-    },
-    {
-     "periodo": "2023-12",
-     "valor": 117.5
-    },
-    {
-     "periodo": "2024-01",
-     "valor": 113.23
-    },
-    {
-     "periodo": "2024-02",
-     "valor": 113.74
-    },
-    {
-     "periodo": "2024-03",
-     "valor": 110.71
-    },
-    {
-     "periodo": "2024-04",
-     "valor": 109.75
-    },
-    {
-     "periodo": "2024-05",
-     "valor": 111.54
-    },
-    {
-     "periodo": "2024-06",
-     "valor": 111.13
-    },
-    {
-     "periodo": "2024-07",
-     "valor": 118.61
-    },
-    {
-     "periodo": "2024-08",
-     "valor": 120.58
-    },
-    {
-     "periodo": "2024-09",
-     "valor": 121.99
-    },
-    {
-     "periodo": "2024-10",
-     "valor": 121.4
-    },
-    {
-     "periodo": "2024-11",
-     "valor": 123.27
-    },
-    {
-     "periodo": "2024-12",
-     "valor": 123.53
-    },
-    {
-     "periodo": "2025-01",
-     "valor": 120.76
-    },
-    {
-     "periodo": "2025-02",
-     "valor": 123.73
-    },
-    {
-     "periodo": "2025-03",
-     "valor": 116.53
-    },
-    {
-     "periodo": "2025-04",
-     "valor": 119.49
-    },
-    {
-     "periodo": "2025-05",
-     "valor": 121.17
-    },
-    {
-     "periodo": "2025-06",
-     "valor": 119.22
-    },
-    {
-     "periodo": "2025-07",
-     "valor": 118.18
-    },
-    {
-     "periodo": "2025-08",
-     "valor": 118.67
-    },
-    {
-     "periodo": "2025-09",
-     "valor": 118.15
-    },
-    {
-     "periodo": "2025-10",
-     "valor": 117.3
-    },
-    {
-     "periodo": "2025-11",
-     "valor": 116.11
-    },
-    {
-     "periodo": "2025-12",
-     "valor": 116.18
-    },
-    {
-     "periodo": "2026-01",
-     "valor": 118.82
-    },
-    {
-     "periodo": "2026-02",
-     "valor": 114.87
-    },
-    {
-     "periodo": "2026-03",
-     "valor": 119.41
-    },
-    {
-     "periodo": "2026-04",
-     "valor": 117.16
-    },
-    {
-     "periodo": "2026-05",
-     "valor": 117.31
-    },
-    {
-     "periodo": "2026-06",
-     "valor": 118.14
-    },
-    {
-     "periodo": "2026-07",
-     "valor": 112.12
-    },
-    {
-     "periodo": "2026-08",
-     "valor": 114.29
-    }
-   ]
-  },
-  {
-   "clave": "eph_desocupacion",
-   "nombre": "Desocupación (EPH)",
-   "unidad": "%",
-   "mejor": "bajo",
-   "fuente": "indec",
-   "codigo": "42.3_EPH_PUNTUATAL_0_M_30",
-   "organismo": "INDEC · Encuesta Permanente de Hogares",
-   "url": "https://apis.datos.gob.ar/series/api/series/?ids=42.3_EPH_PUNTUATAL_0_M_30&format=csv",
-   "historia": {
-    "desde": "2003-01",
-    "hasta": "2026-04",
-    "datos": 92,
-    "ultimo": 0.08,
-    "peor": {
-     "valor": 0.2,
-     "periodo": "2003-01"
-    },
-    "mejor": {
-     "valor": 0.06,
-     "periodo": "2013-10"
-    },
-    "esPeorHistorico": false,
-    "lugarEntreLosPeores": 58
-   },
-   "variacion": null,
-   "datos": [
-    {
-     "periodo": "2003-01",
-     "valor": 0.2
-    },
-    {
-     "periodo": "2003-04",
-     "valor": 0.18
-    },
-    {
-     "periodo": "2003-07",
-     "valor": 0.16
-    },
-    {
-     "periodo": "2003-10",
-     "valor": 0.14
-    },
-    {
-     "periodo": "2004-01",
-     "valor": 0.14
-    },
-    {
-     "periodo": "2004-04",
-     "valor": 0.15
-    },
-    {
-     "periodo": "2004-07",
-     "valor": 0.13
-    },
-    {
-     "periodo": "2004-10",
-     "valor": 0.12
-    },
-    {
-     "periodo": "2005-01",
-     "valor": 0.13
-    },
-    {
-     "periodo": "2005-04",
-     "valor": 0.12
-    },
-    {
-     "periodo": "2005-07",
-     "valor": 0.11
-    },
-    {
-     "periodo": "2005-10",
-     "valor": 0.1
-    },
-    {
-     "periodo": "2006-01",
-     "valor": 0.11
-    },
-    {
-     "periodo": "2006-04",
-     "valor": 0.1
-    },
-    {
-     "periodo": "2006-07",
-     "valor": 0.1
-    },
-    {
-     "periodo": "2006-10",
-     "valor": 0.09
-    },
-    {
-     "periodo": "2007-01",
-     "valor": 0.1
-    },
-    {
-     "periodo": "2007-04",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2007-07",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2007-10",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2008-01",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2008-04",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2008-07",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2008-10",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2009-01",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2009-04",
-     "valor": 0.09
-    },
-    {
-     "periodo": "2009-07",
-     "valor": 0.09
-    },
-    {
-     "periodo": "2009-10",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2010-01",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2010-04",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2010-07",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2010-10",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2011-01",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2011-04",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2011-07",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2011-10",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2012-01",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2012-04",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2012-07",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2012-10",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2013-01",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2013-04",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2013-07",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2013-10",
-     "valor": 0.06
-    },
-    {
-     "periodo": "2014-01",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2014-04",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2014-07",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2014-10",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2015-01",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2015-04",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2015-07",
-     "valor": 0.06
-    },
-    {
-     "periodo": "2016-04",
-     "valor": 0.09
-    },
-    {
-     "periodo": "2016-07",
-     "valor": 0.09
-    },
-    {
-     "periodo": "2016-10",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2017-01",
-     "valor": 0.09
-    },
-    {
-     "periodo": "2017-04",
-     "valor": 0.09
-    },
-    {
-     "periodo": "2017-07",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2017-10",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2018-01",
-     "valor": 0.09
-    },
-    {
-     "periodo": "2018-04",
-     "valor": 0.1
-    },
-    {
-     "periodo": "2018-07",
-     "valor": 0.09
-    },
-    {
-     "periodo": "2018-10",
-     "valor": 0.09
-    },
-    {
-     "periodo": "2019-01",
-     "valor": 0.1
-    },
-    {
-     "periodo": "2019-04",
-     "valor": 0.11
-    },
-    {
-     "periodo": "2019-07",
-     "valor": 0.1
-    },
-    {
-     "periodo": "2019-10",
-     "valor": 0.09
-    },
-    {
-     "periodo": "2020-01",
-     "valor": 0.1
-    },
-    {
-     "periodo": "2020-04",
-     "valor": 0.13
-    },
-    {
-     "periodo": "2020-07",
-     "valor": 0.12
-    },
-    {
-     "periodo": "2020-10",
-     "valor": 0.11
-    },
-    {
-     "periodo": "2021-01",
-     "valor": 0.1
-    },
-    {
-     "periodo": "2021-04",
-     "valor": 0.1
-    },
-    {
-     "periodo": "2021-07",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2021-10",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2022-01",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2022-04",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2022-07",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2022-10",
-     "valor": 0.06
-    },
-    {
-     "periodo": "2023-01",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2023-04",
-     "valor": 0.06
-    },
-    {
-     "periodo": "2023-07",
-     "valor": 0.06
-    },
-    {
-     "periodo": "2023-10",
-     "valor": 0.06
-    },
-    {
-     "periodo": "2024-01",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2024-04",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2024-07",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2024-10",
-     "valor": 0.06
-    },
-    {
-     "periodo": "2025-01",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2025-04",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2025-07",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2025-10",
-     "valor": 0.07
-    },
-    {
-     "periodo": "2026-01",
-     "valor": 0.08
-    },
-    {
-     "periodo": "2026-04",
-     "valor": 0.08
-    }
-   ]
-  },
-  {
-   "clave": "salarios_privados",
-   "nombre": "Salarios del sector privado registrado (índice)",
-   "unidad": "índice",
-   "mejor": "alto",
-   "fuente": "indec",
-   "codigo": "149.1_SOR_PRIADO_OCTU_0_25",
-   "organismo": "INDEC · Índice de salarios",
-   "url": "https://apis.datos.gob.ar/series/api/series/?ids=149.1_SOR_PRIADO_OCTU_0_25&format=csv",
-   "historia": {
-    "desde": "2015-10",
-    "hasta": "2026-07",
-    "datos": 130,
-    "ultimo": 9879.87,
-    "peor": {
-     "valor": 73.97,
-     "periodo": "2015-10"
-    },
-    "mejor": {
-     "valor": 9879.87,
-     "periodo": "2026-07"
-    },
-    "esPeorHistorico": false,
-    "lugarEntreLosPeores": 130
-   },
-   "variacion": null,
-   "datos": [
-    {
-     "periodo": "2015-10",
-     "valor": 73.97
-    },
-    {
-     "periodo": "2015-11",
-     "valor": 75.95
-    },
-    {
-     "periodo": "2015-12",
-     "valor": 77.36
-    },
-    {
-     "periodo": "2016-01",
-     "valor": 78.93
-    },
-    {
-     "periodo": "2016-02",
-     "valor": 80.04
-    },
-    {
-     "periodo": "2016-03",
-     "valor": 80.8
-    },
-    {
-     "periodo": "2016-04",
-     "valor": 85.92
-    },
-    {
-     "periodo": "2016-05",
-     "valor": 88.74
-    },
-    {
-     "periodo": "2016-06",
-     "valor": 90.15
-    },
-    {
-     "periodo": "2016-07",
-     "valor": 93.35
-    },
-    {
-     "periodo": "2016-08",
-     "valor": 95.05
-    },
-    {
-     "periodo": "2016-09",
-     "valor": 96.63
-    },
-    {
-     "periodo": "2016-10",
-     "valor": 100
-    },
-    {
-     "periodo": "2016-11",
-     "valor": 101.8
-    },
-    {
-     "periodo": "2016-12",
-     "valor": 102.89
-    },
-    {
-     "periodo": "2017-01",
-     "valor": 106.34
-    },
-    {
-     "periodo": "2017-02",
-     "valor": 107.69
-    },
-    {
-     "periodo": "2017-03",
-     "valor": 109.26
-    },
-    {
-     "periodo": "2017-04",
-     "valor": 112.93
-    },
-    {
-     "periodo": "2017-05",
-     "valor": 115.18
-    },
-    {
-     "periodo": "2017-06",
-     "valor": 117.23
-    },
-    {
-     "periodo": "2017-07",
-     "valor": 122.8
-    },
-    {
-     "periodo": "2017-08",
-     "valor": 124.55
-    },
-    {
-     "periodo": "2017-09",
-     "valor": 126
-    },
-    {
-     "periodo": "2017-10",
-     "valor": 128.23
-    },
-    {
-     "periodo": "2017-11",
-     "valor": 130.04
-    },
-    {
-     "periodo": "2017-12",
-     "valor": 131.01
-    },
-    {
-     "periodo": "2018-01",
-     "valor": 133.25
-    },
-    {
-     "periodo": "2018-02",
-     "valor": 134.31
-    },
-    {
-     "periodo": "2018-03",
-     "valor": 136.23
-    },
-    {
-     "periodo": "2018-04",
-     "valor": 141.01
-    },
-    {
-     "periodo": "2018-05",
-     "valor": 144.47
-    },
-    {
-     "periodo": "2018-06",
-     "valor": 146.47
-    },
-    {
-     "periodo": "2018-07",
-     "valor": 149.94
-    },
-    {
-     "periodo": "2018-08",
-     "valor": 154.2
-    },
-    {
-     "periodo": "2018-09",
-     "valor": 157.82
-    },
-    {
-     "periodo": "2018-10",
-     "valor": 163.86
-    },
-    {
-     "periodo": "2018-11",
-     "valor": 168.06
-    },
-    {
-     "periodo": "2018-12",
-     "valor": 170.85
-    },
-    {
-     "periodo": "2019-01",
-     "valor": 176.91
-    },
-    {
-     "periodo": "2019-02",
-     "valor": 181.76
-    },
-    {
-     "periodo": "2019-03",
-     "valor": 188.26
-    },
-    {
-     "periodo": "2019-04",
-     "valor": 193.47
-    },
-    {
-     "periodo": "2019-05",
-     "valor": 201.66
-    },
-    {
-     "periodo": "2019-06",
-     "valor": 206.99
-    },
-    {
-     "periodo": "2019-07",
-     "valor": 215.86
-    },
-    {
-     "periodo": "2019-08",
-     "valor": 221.87
-    },
-    {
-     "periodo": "2019-09",
-     "valor": 227.72
-    },
-    {
-     "periodo": "2019-10",
-     "valor": 236.31
-    },
-    {
-     "periodo": "2019-11",
-     "valor": 242.85
-    },
-    {
-     "periodo": "2019-12",
-     "valor": 246.54
-    },
-    {
-     "periodo": "2020-01",
-     "valor": 267.6
-    },
-    {
-     "periodo": "2020-02",
-     "valor": 279.97
-    },
-    {
-     "periodo": "2020-03",
-     "valor": 286.4
-    },
-    {
-     "periodo": "2020-04",
-     "valor": 285.74
-    },
-    {
-     "periodo": "2020-05",
-     "valor": 285.06
-    },
-    {
-     "periodo": "2020-06",
-     "valor": 285.44
-    },
-    {
-     "periodo": "2020-07",
-     "valor": 289.19
-    },
-    {
-     "periodo": "2020-08",
-     "valor": 295.13
-    },
-    {
-     "periodo": "2020-09",
-     "valor": 301.54
-    },
-    {
-     "periodo": "2020-10",
-     "valor": 317.66
-    },
-    {
-     "periodo": "2020-11",
-     "valor": 326.04
-    },
-    {
-     "periodo": "2020-12",
-     "valor": 331.26
-    },
-    {
-     "periodo": "2021-01",
-     "valor": 344.61
-    },
-    {
-     "periodo": "2021-02",
-     "valor": 362.33
-    },
-    {
-     "periodo": "2021-03",
-     "valor": 376.68
-    },
-    {
-     "periodo": "2021-04",
-     "valor": 394.54
-    },
-    {
-     "periodo": "2021-05",
-     "valor": 408.38
-    },
-    {
-     "periodo": "2021-06",
-     "valor": 415.55
-    },
-    {
-     "periodo": "2021-07",
-     "valor": 437
-    },
-    {
-     "periodo": "2021-08",
-     "valor": 451.64
-    },
-    {
-     "periodo": "2021-09",
-     "valor": 467.91
-    },
-    {
-     "periodo": "2021-10",
-     "valor": 485.29
-    },
-    {
-     "periodo": "2021-11",
-     "valor": 507
-    },
-    {
-     "periodo": "2021-12",
-     "valor": 514.34
-    },
-    {
-     "periodo": "2022-01",
-     "valor": 538.17
-    },
-    {
-     "periodo": "2022-02",
-     "valor": 559.01
-    },
-    {
-     "periodo": "2022-03",
-     "valor": 589.31
-    },
-    {
-     "periodo": "2022-04",
-     "valor": 622.29
-    },
-    {
-     "periodo": "2022-05",
-     "valor": 665.66
-    },
-    {
-     "periodo": "2022-06",
-     "valor": 699.36
-    },
-    {
-     "periodo": "2022-07",
-     "valor": 737.01
-    },
-    {
-     "periodo": "2022-08",
-     "valor": 797.04
-    },
-    {
-     "periodo": "2022-09",
-     "valor": 843.4
-    },
-    {
-     "periodo": "2022-10",
-     "valor": 888.1
-    },
-    {
-     "periodo": "2022-11",
-     "valor": 953.34
-    },
-    {
-     "periodo": "2022-12",
-     "valor": 996.62
-    },
-    {
-     "periodo": "2023-01",
-     "valor": 1042.37
-    },
-    {
-     "periodo": "2023-02",
-     "valor": 1114.31
-    },
-    {
-     "periodo": "2023-03",
-     "valor": 1202.08
-    },
-    {
-     "periodo": "2023-04",
-     "valor": 1284.57
-    },
-    {
-     "periodo": "2023-05",
-     "valor": 1389.24
-    },
-    {
-     "periodo": "2023-06",
-     "valor": 1468.48
-    },
-    {
-     "periodo": "2023-07",
-     "valor": 1626.81
-    },
-    {
-     "periodo": "2023-08",
-     "valor": 1762.46
-    },
-    {
-     "periodo": "2023-09",
-     "valor": 1995.58
-    },
-    {
-     "periodo": "2023-10",
-     "valor": 2169.81
-    },
-    {
-     "periodo": "2023-11",
-     "valor": 2385.55
-    },
-    {
-     "periodo": "2023-12",
-     "valor": 2648.87
-    },
-    {
-     "periodo": "2024-01",
-     "valor": 3178.28
-    },
-    {
-     "periodo": "2024-02",
-     "valor": 3625.42
-    },
-    {
-     "periodo": "2024-03",
-     "valor": 3987.49
-    },
-    {
-     "periodo": "2024-04",
-     "valor": 4464.6
-    },
-    {
-     "periodo": "2024-05",
-     "valor": 4807.34
-    },
-    {
-     "periodo": "2024-06",
-     "valor": 5129.04
-    },
-    {
-     "periodo": "2024-07",
-     "valor": 5450.78
-    },
-    {
-     "periodo": "2024-08",
-     "valor": 5725.38
-    },
-    {
-     "periodo": "2024-09",
-     "valor": 5941.03
-    },
-    {
-     "periodo": "2024-10",
-     "valor": 6175.77
-    },
-    {
-     "periodo": "2024-11",
-     "valor": 6378.33
-    },
-    {
-     "periodo": "2024-12",
-     "valor": 6556.47
-    },
-    {
-     "periodo": "2025-01",
-     "valor": 6707.3
-    },
-    {
-     "periodo": "2025-02",
-     "valor": 6862.13
-    },
-    {
-     "periodo": "2025-03",
-     "valor": 7010.54
-    },
-    {
-     "periodo": "2025-04",
-     "valor": 7187.95
-    },
-    {
-     "periodo": "2025-05",
-     "valor": 7329.99
-    },
-    {
-     "periodo": "2025-06",
-     "valor": 7457.02
-    },
-    {
-     "periodo": "2025-07",
-     "valor": 7619.01
-    },
-    {
-     "periodo": "2025-08",
-     "valor": 7789.94
-    },
-    {
-     "periodo": "2025-09",
-     "valor": 7896.9
-    },
-    {
-     "periodo": "2025-10",
-     "valor": 8061.11
-    },
-    {
-     "periodo": "2025-11",
-     "valor": 8232.68
-    },
-    {
-     "periodo": "2025-12",
-     "valor": 8441
-    },
-    {
-     "periodo": "2026-01",
-     "valor": 8620.98
-    },
-    {
-     "periodo": "2026-02",
-     "valor": 8755.26
-    },
-    {
-     "periodo": "2026-03",
-     "valor": 8935.48
-    },
-    {
-     "periodo": "2026-04",
-     "valor": 9292.93
-    },
-    {
-     "periodo": "2026-05",
-     "valor": 9478.8
-    },
-    {
-     "periodo": "2026-06",
-     "valor": 9662.3
-    },
-    {
-     "periodo": "2026-07",
-     "valor": 9879.87
-    }
-   ]
   }
  ],
  "informes": [
@@ -54559,6 +51456,30 @@
   {
    "indicador": "voz",
    "error": "menos de 40 países con dato en un mismo año"
+  },
+  {
+   "indicador": "uci_general",
+   "error": "HTTP 521 en https://apis.datos.gob.ar/series/api/series/?ids=31.3_UNG_2004_M_18&format=json&limit=5000"
+  },
+  {
+   "indicador": "uci_metales",
+   "error": "HTTP 521 en https://apis.datos.gob.ar/series/api/series/?ids=31.3_UIMB_2004_M_33&format=json&limit=5000"
+  },
+  {
+   "indicador": "ipi_siderurgia",
+   "error": "HTTP 521 en https://apis.datos.gob.ar/series/api/series/?ids=453.2_INDUSTRIA_ICA_0_0_21_100&format=json&limit=5000"
+  },
+  {
+   "indicador": "ipi_general",
+   "error": "HTTP 521 en https://apis.datos.gob.ar/series/api/series/?ids=453.1_SERIE_DESEADA_0_0_24_58&format=json&limit=5000"
+  },
+  {
+   "indicador": "eph_desocupacion",
+   "error": "HTTP 521 en https://apis.datos.gob.ar/series/api/series/?ids=42.3_EPH_PUNTUATAL_0_M_30&format=json&limit=5000"
+  },
+  {
+   "indicador": "salarios_privados",
+   "error": "HTTP 521 en https://apis.datos.gob.ar/series/api/series/?ids=149.1_SOR_PRIADO_OCTU_0_25&format=json&limit=5000"
   }
  ]
 }
