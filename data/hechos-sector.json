@@ -1,6 +1,28 @@
 {
  "hechos": [
   {
+   "id": "prensa-pRNWQzcGE_b2M9NQ",
+   "fecha": "2026-12-09",
+   "tipo": "cierre",
+   "cantidad": null,
+   "fuente": "Perspectiva Sur",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSDMwOEZqOUkwbUplNkdRWTBmemVkelJ6X3RZVmxSS2p5TzY1MmVnUnNiTDdLOWtVTTVfOGNSWGh2d1VoaEJzTGRpRWZSRnRfN09IQUtrdkUxeUhNY1hwVVJWczBORjRZNEUyN2xJQk1vUDVkVVhqRlh2ME5uTU5jSkRyX3Q4YU5VZ08teWtndUpZSEhlOEt5Sk5GdS13aHZxSVB3RUxNM3BvdTl1VnEzOVFEV2NvMER6UlB6VmJpSjQ5d3pa?oc=5",
+   "nota": "Cerró Escuelas Abiertas en Verano 2026 con una jornada recreativa en el predio de la UOM",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-RaRFl6T0E_b2M9NQ",
+   "fecha": "2026-12-09",
+   "tipo": "cierre",
+   "cantidad": null,
+   "fuente": "El diario de Tandil",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTWlTWDExbEcwQVlpM3VRNTlMM3dmM0QxY2RKZkFSSDRuaHVSeDIxRXNSU2tuOURVOEdsaHR2YmN5Q3pKTFBrbUxUb21JcjdxRlRta1Z3SXdQclh1VVE2OEFhNHFPZi1ncFBJZkJyWDJFLTB3cnBXSUktOGo0cnYtMG05VGYxdDgxYWdBdkxjVm5qTjlnTk0wbVUyU2VvbGNpX0I2cVFMNUFrT2RwcTNOLXNIemk1RlBNZzZDZDYzOA?oc=5",
+   "nota": "El Municipio le pidió a Renault que evalúe el cierre definitivo de Metalúrgica",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-Obmd3TFZFP29jPTU",
    "fecha": "2026-12-08",
    "tipo": "conflicto",
@@ -16,6 +38,17 @@
      "fecha": "2026-12-08"
     }
    ]
+  },
+  {
+   "id": "prensa-5sV2RFeGk_b2M9NQ",
+   "fecha": "2026-12-08",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "DeGremiales.com",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcmlPb1VleC04MGlaNjFkSGx3ZG80dm9tejhFMTExZnlPcE1WWkFjdkdQLXY4bXNQXzdpT21oNWVGUHhRbVJPTG40UzRxcEMxWTk3Y2lvOHdNdFpaTmVWb1hYd1FNQWRwbGROb3d4bWpoYkZpV0IzMmJQdWQwbHRJY1QxS2NabVY5VTdtMU5wVlp4TFpsWklpaGUzcFBhX0RzTmVzOU5EUjV6MHpoX05NT3BXUFU0al94OVR1MVl4bFlvbkMtdG5tWFBjMl9BbGhva3lVVV9MU1JELThCUzdMNlU2LVoyVFFyNEZDV09CYjJxTExfdVZoZzlHeE5HRUdvSnYtTDVkanlWdExi?oc=5",
+   "nota": "La intervención de la UOM presentó ante la Justicia un informe reservado con observaciones sobre contratos, pagos y posibles conflictos de intereses",
+   "origen": "prensa",
+   "otras": []
   },
   {
    "id": "prensa-UkdkblYxVT9vYz01",
@@ -429,11 +462,6 @@
     {
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
-     "fecha": "2026-11-23"
-    },
-    {
-     "fuente": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-11-24"
     },
     {
@@ -485,6 +513,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-07"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
+     "fecha": "2026-12-09"
     }
    ]
   },
@@ -703,6 +736,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }
