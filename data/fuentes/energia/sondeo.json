@@ -1,10 +1,16 @@
 {
- "fecha": "2026-12-09T00:07:24.381Z",
+ "fecha": "2026-12-10T03:45:15.605Z",
  "electricidad": {
   "recursos": []
  },
  "gas": {
-  "recursos": [],
+  "metadata_modified": "2026-07-27T19:55:31.355341",
+  "recursos": [
+   {
+    "nombre": "Datos Operativos de Gas Natural",
+    "url": "https://www.enargas.gob.ar/secciones/transporte-y-distribucion/datos-operativos.php"
+   }
+  ],
   "paginas": {
    "https://www.enargas.gob.ar/secciones/transporte-y-distribucion/datos-operativos.php": {
     "status": 200,
