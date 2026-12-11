@@ -1,6 +1,28 @@
 {
  "hechos": [
   {
+   "id": "prensa-oU1ZoaFFRP29jPTU",
+   "fecha": "2026-12-10",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Data Gremial",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQY01sX2d6RlBzeUt6UWpRb1BGNTZxWGhkaG5qUjRqX01XbklFLXNHRUxBMWw4SG5OYjZnOFpPa0hfSVRkejloNTFxejlmdEVBTUNCd3VYd3dLUlVtUVk3Z2RRRDFDdHJUOXFhUWJIMFZYY251bC1NcWJ2Zl9aamJXam5vSW9YeGIza1c5MzY1Y2lXMFBaRWV5OGFOUExTZHNLQzFhbHlERGFOYWpERGNYbnVuRlhhcjhZOEhsamVZTHlxc0NSTURPWVZSQXdMVG5MdHB2TjBfdDg2UzNGOHdXc3EyeGZJeFkyZmxWYlUycXhkbjhXYkQ3RHZKYy1hSllCY1M2Z1pyQXA3VnlfQllLZ09wUkRMZmwtOW9IRjMzZ0QyRE42dE16a0thSVhhQQ?oc=5",
+   "nota": "Cabello destacó el modelo político-sindical de la UOM La Matanza al encabezar la entrega de 1.500 certificados en el cierre de ciclo lectivo 2026",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-UVMxeGNVRT9vYz01",
+   "fecha": "2026-12-10",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY1V5dUpDcFRfWWdsazZCMTNvblo5d181c09BcndJYnlBTVJyQmh5UWQ3RDFhaEc3MlpmbFVsbElmdVNsZ0tHZklzSW90THl2WDd2VTJ5SURsY0o3cXQ5U1Y0azU0YmFIeFk1cGNfeGlsbURQd1d1NzFnOTNzMy14SHhvcXoxazdISmIxUjMwRnRsd2lRRGFVSHpyRUJobzlGTDdfOTJnbXJ3MjljQzlPOGloYjRDdWxJdHVXUWhsVGZWODd4QTBfZzU2Yk5CZXhOTDNqR3RFLTY5NXZtNjFka0pWZG5nMkRMbm9r0gGGAkFVX3lxTE5wbXhOZHVWbThzU2FiS2lTRkgwamx6cVgxY3pQSnpTVDRyZDg2S2x1RWxwMXVqTTNHWGVPSG1XNXFCM2k5dEZwU2ptcTlHS3JfWnNjYjJxNWpzdVcwcl95WUM4VWhfalI5eWxac1czb2hwemtXQ0RxUm5yY3NBM2lsQVFnSzYza3lHV0p1eGpRbmtOMjAtSlBNclF6UktybW5hdmxFQ1ZrbXZXR3l1TmpLV0lLZWo5ck5QVEZ2cVZXeTVjWERhTUw1X3lZTFI5c1NWN1UyQTJTcTVScUxZdHdiUFZJMDRiMXI5Y0VDRVZHaFJBQVVFTDhSamhaWDhVTkxaQS1xcUE?oc=5",
+   "nota": "UOM: Furlán presentó en la Justicia un informe favorable a su gestión en el sindicato y pidió su sobreseimiento",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-pRNWQzcGE_b2M9NQ",
    "fecha": "2026-12-09",
    "tipo": "cierre",
@@ -392,6 +414,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmJydDVuc3JuN19mVmZ2NVVMb0dLczJoZUVqNjlfTFhmbFBZbk1OQ0hnTHVFYmk3RTZpbEFNdU5LUm1ma1BGOTFCMkQ3YjRvQVpRZkFhZXBfQ1dpWm11eWxLQmdTNlBtZjhXY19URm5KVElBZlg4Sk50cE1EUm5LOVo1MEc1R2ZZVGp1RWFLZ1lFZGVJRkRfRGI1Z0xlRkhzMFdSVlp4d3U2RmxiYm4xaWpGWFY4WGctd0pyMEJkVHEyNDg?oc=5",
      "fecha": "2026-12-08"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmJydDVuc3JuN19mVmZ2NVVMb0dLczJoZUVqNjlfTFhmbFBZbk1OQ0hnTHVFYmk3RTZpbEFNdU5LUm1ma1BGOTFCMkQ3YjRvQVpRZkFhZXBfQ1dpWm11eWxLQmdTNlBtZjhXY19URm5KVElBZlg4Sk50cE1EUm5LOVo1MEc1R2ZZVGp1RWFLZ1lFZGVJRkRfRGI1Z0xlRkhzMFdSVlp4d3U2RmxiYm4xaWpGWFY4WGctd0pyMEJkVHEyNDg?oc=5",
+     "fecha": "2026-12-10"
     }
    ]
   },
@@ -462,11 +489,6 @@
     {
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
-     "fecha": "2026-11-24"
-    },
-    {
-     "fuente": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-11-26"
     },
     {
@@ -513,6 +535,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-07"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
+     "fecha": "2026-12-09"
     },
     {
      "fuente": "DeGremiales.com",
@@ -736,6 +763,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }
