@@ -1,6 +1,17 @@
 {
  "hechos": [
   {
+   "id": "prensa-NYRTRZWFU_b2M9NQ",
+   "fecha": "2026-12-13",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "DeGremiales.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUEx6V2dCeVZfYmJKNHA4bEg4X2JRUTVLQWcyREVVQ3dBcVYtdDRUZ3JmVjJWVkYzNUVRWnVSekpRYU5SLXItZ2FvSDZ2UGV2SjZIenNSU1ZBOC0tWjR2RWtkemI0TmF4Z1VtMnJtbnVtdEU3bnpVV3V6dWhkTDkwTXpKWTBRbWVvRVdZMGdIM3VXeFpNMGZSYWczZjBrVzBmUldKczFkclp4QzJMWm9oX3BlTjNZcXhacXBnNnQ5eURBeVhNNktranExa2pHT19xZ0dWSXE4YXU?oc=5",
+   "nota": "La UOM Córdoba rechaza el acuerdo nacional y exige reabrir la discusión salarial con las cámaras empresarias",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-VGaGxiSE0_b2M9NQ",
    "fecha": "2026-12-12",
    "tipo": "conflicto",
@@ -453,6 +464,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmJydDVuc3JuN19mVmZ2NVVMb0dLczJoZUVqNjlfTFhmbFBZbk1OQ0hnTHVFYmk3RTZpbEFNdU5LUm1ma1BGOTFCMkQ3YjRvQVpRZkFhZXBfQ1dpWm11eWxLQmdTNlBtZjhXY19URm5KVElBZlg4Sk50cE1EUm5LOVo1MEc1R2ZZVGp1RWFLZ1lFZGVJRkRfRGI1Z0xlRkhzMFdSVlp4d3U2RmxiYm4xaWpGWFY4WGctd0pyMEJkVHEyNDg?oc=5",
      "fecha": "2026-12-13"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmJydDVuc3JuN19mVmZ2NVVMb0dLczJoZUVqNjlfTFhmbFBZbk1OQ0hnTHVFYmk3RTZpbEFNdU5LUm1ma1BGOTFCMkQ3YjRvQVpRZkFhZXBfQ1dpWm11eWxLQmdTNlBtZjhXY19URm5KVElBZlg4Sk50cE1EUm5LOVo1MEc1R2ZZVGp1RWFLZ1lFZGVJRkRfRGI1Z0xlRkhzMFdSVlp4d3U2RmxiYm4xaWpGWFY4WGctd0pyMEJkVHEyNDg?oc=5",
+     "fecha": "2026-12-13"
     }
    ]
   },
@@ -533,11 +549,6 @@
     {
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
-     "fecha": "2026-11-30"
-    },
-    {
-     "fuente": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-02"
     },
     {
@@ -589,6 +600,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-11"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
+     "fecha": "2026-12-13"
     }
    ]
   },
@@ -807,6 +823,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }
