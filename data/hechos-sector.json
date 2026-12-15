@@ -1,6 +1,28 @@
 {
  "hechos": [
   {
+   "id": "prensa-sWlhkTE1BP29jPTU",
+   "fecha": "2026-12-14",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Lmneuquen.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZjJpRm0tMEtaa1h0RW5mQXk4aUM2TnFScjVYMGtMZG9IWWpXWVBRSFBrS2F5bGNkaWYzRXVmemZUdklhRUZ2MUtFSW52aFhsR05BSVdLN3dCNFBRZEpFRjljMmZ3ZWlyNWg5NnFJWTRRaUlUMVFrdjF0aDFiLU1xQkc3YXdrS2JubndJNmFWemlSVXNpOHJhMFZVLWJ1cU13ZHJiTk1ZeGx3WlZQa0dmNGN0NkVRTVhyUXAwa2I5M1B2aXctM2dkdmpjSEZPZDBiSHJ4MkZR0gHbAUFVX3lxTE5IbExoZTBrZmFEZ1lROTdzSHM3MGppZC02a3JBV2xhOURYM0V1ZG9LNTRRZWZCMjRYcEdUdHVEOVktYVZYWmdHbE5PQjRNeEdIMVJBTWdQT1JKcWtxbnJxZGszOXVwVGRDTmxaZThoV1pUQ2pCbzhlWkpuNmVCUW1fYTQ5enJRQVVObTlDa2lsa21QcXpfdHYwSFJWUUFfWGwyQ3dKeXZtcTdTNGFmVlVCZkRJYk81WldMZTZDNmUtTldCWTlaZ1puZ2hLYklUaUZUUGdDMG9lZXdLMA?oc=5",
+   "nota": "El sueldo mínimo que se cobra con la UOM: estas son las escalas salariales de los trabajadores metalúrgicos",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-JGRnRWbWM_b2M9NQ",
+   "fecha": "2026-12-14",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Expansión",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSldNNjk5T1FZZE51VXRjY0gzOEJsR3FQZzhHRVVPcWRJTEJpU0lWNWEzUUtTS3BLSnZ2WmZWTGpEQVhkSzZEaHJyTDRzLUZLZEFFbmtMMElqVDlWNVYtUEg4ZXlBWUlKejFTWDYtLTdPb0RnU0Nrb1ZSN2VnUEMyaHBvck5YN2JWVW5TYnFPTm10eEVtYnZLNlNyTGxRYTQ0S1VHdEQzQ0g2bW40MHpUNUMtNTdNZjI2aHlMWm5DY3lCZ2NYYTEzS3N0VGliRS1SRmxRbVZn0gHWAUFVX3lxTFBKV002OTlPUVlkTnVVdGNjSDM4QmxHcVBnOEdFVU9xZElMQmlTSVY1YTNRS1NLcEtKdnZaZlZMakRBWGRLNkRocnJMNHMtRktkQUVua0wwSWpUOVY1Vi1QSDhleUFZSUp6MVNYNi0tN09vRGdTQ2tvVlI3ZWdQQzJocG9yTlg3YlZVblNicU9ObXR4RW1idks2U3JMbFFhNDRLVUd0RDNDSDZtbjQwelQ1Qy01N01mMjZoeUxabkNjeUJnY1hhMTNLc3RUaWJFLVJGbFFtVmc?oc=5",
+   "nota": "La administración concursal de Tubos Reunidos pide el apoyo por escrito de los trabajadores ante la Comisión Europea",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-NYRTRZWFU_b2M9NQ",
    "fecha": "2026-12-13",
    "tipo": "conflicto",
@@ -166,7 +188,13 @@
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNzV2d285UWdjcGQwWXFTOVg2QWl6SFJzU2RIRzR1c25qUDd5b0R2WlJCaWJpcjg5SEVvUVUzc1JsUk9SUXJ0SG9NczdlbXBIdV9pRnd2NWN6Tlc5ZlJaajYwN01idXJTM3pkbzJqQWdkU0JvLW0weDBpcU9PNjZKUGdJQmVLOTMwQlNfcTUzU1FzWDA2UzMtSHdlcGZ5SVVSaU1vLVgtdk5aZ2RkZXBtdnB6VUlkdkVyMFhOXzdRcG5jT0c3anV0cGdzVjlGdkNST2VUYlZ6RkxHZ2tjLXA2cWZvVVQ0S2toZHBDbV93?oc=5",
    "nota": "Pablo González rechazó la paritaria siderúrgica de la UOM: “Firmar este acuerdo implica resignar hasta $800.000 de salario bruto”",
    "origen": "prensa",
-   "otras": []
+   "otras": [
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNzV2d285UWdjcGQwWXFTOVg2QWl6SFJzU2RIRzR1c25qUDd5b0R2WlJCaWJpcjg5SEVvUVUzc1JsUk9SUXJ0SG9NczdlbXBIdV9pRnd2NWN6Tlc5ZlJaajYwN01idXJTM3pkbzJqQWdkU0JvLW0weDBpcU9PNjZKUGdJQmVLOTMwQlNfcTUzU1FzWDA2UzMtSHdlcGZ5SVVSaU1vLVgtdk5aZ2RkZXBtdnB6VUlkdkVyMFhOXzdRcG5jT0c3anV0cGdzVjlGdkNST2VUYlZ6RkxHZ2tjLXA2cWZvVVQ0S2toZHBDbV93?oc=5",
+     "fecha": "2026-12-14"
+    }
+   ]
   },
   {
    "id": "prensa-ZEdOTmRHcz9vYz01",
@@ -533,6 +561,11 @@
      "fuente": "Notitdf",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHBMNmFUcV9TQkV6bW1rZWZkblFaRkhZZVQ0VDRUSDYwZ1BHNDY5SjNMa2g3S29BeE91VVN0RmU5Vm9WMGVpaUpPSmxmZ2JtZTVwcFloU2VKZnNjQ1N4WF84Y2NNWElzd2hIVFZ0aFA2eVFRU0tvRnZzSWFaTzZTb1hzTFhaT0ROLWY1aFVqbzlkVkdjeElCekhFMmZkSHBMekhqM3JwLXhIMG5MMmlEb1M0a3FnMkQ4VC03Q1lPb0NDSFRPU0pN?oc=5",
      "fecha": "2026-12-11"
+    },
+    {
+     "fuente": "Notitdf",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHBMNmFUcV9TQkV6bW1rZWZkblFaRkhZZVQ0VDRUSDYwZ1BHNDY5SjNMa2g3S29BeE91VVN0RmU5Vm9WMGVpaUpPSmxmZ2JtZTVwcFloU2VKZnNjQ1N4WF84Y2NNWElzd2hIVFZ0aFA2eVFRU0tvRnZzSWFaTzZTb1hzTFhaT0ROLWY1aFVqbzlkVkdjeElCekhFMmZkSHBMekhqM3JwLXhIMG5MMmlEb1M0a3FnMkQ4VC03Q1lPb0NDSFRPU0pN?oc=5",
+     "fecha": "2026-12-14"
     }
    ]
   },
@@ -546,11 +579,6 @@
    "nota": "BGH despidió a 24 trabajadores en Río Grande y la UOM alerta que otros 500 empleos podrían quedar comprometidos",
    "origen": "prensa",
    "otras": [
-    {
-     "fuente": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
-     "fecha": "2026-12-02"
-    },
     {
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
@@ -605,6 +633,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-13"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
+     "fecha": "2026-12-15"
     }
    ]
   },
@@ -823,6 +856,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }
