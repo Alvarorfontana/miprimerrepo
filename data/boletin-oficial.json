@@ -1,6 +1,50 @@
 {
  "acuerdos": [
   {
+   "fecha": "2026-12-15",
+   "norma": "Disposición 1094/2026",
+   "empresa": "SIAT SOCIEDAD ANONIMA",
+   "cuit": "",
+   "gremio": "ASIMRA",
+   "seccional": "",
+   "tipo": "acuerdo",
+   "enAnexo": false,
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351868/20261215"
+  },
+  {
+   "fecha": "2026-12-15",
+   "norma": "Disposición 1099/2026",
+   "empresa": "",
+   "cuit": "",
+   "gremio": "UOM",
+   "seccional": "",
+   "tipo": "acuerdo",
+   "enAnexo": true,
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351874/20261215"
+  },
+  {
+   "fecha": "2026-12-14",
+   "norma": "Disposición 1068/2026",
+   "empresa": "",
+   "cuit": "",
+   "gremio": "UOM",
+   "seccional": "",
+   "tipo": "acuerdo",
+   "enAnexo": true,
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351779/20261214"
+  },
+  {
+   "fecha": "2026-12-14",
+   "norma": "Disposición 1087/2026",
+   "empresa": "METALMECANICA SOCIEDAD ANONIMA",
+   "cuit": "",
+   "gremio": "ASIMRA",
+   "seccional": "",
+   "tipo": "acuerdo",
+   "enAnexo": false,
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351791/20261214"
+  },
+  {
    "fecha": "2026-12-02",
    "norma": "Disposición 991/2026",
    "empresa": "METALMECANICA SOCIEDAD ANONIMA",
@@ -134,7 +178,7 @@
   }
  ],
  "menciones": [],
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-15",
  "fuente": "Boletín Oficial de la República Argentina (primera y segunda sección)",
  "nota": "Acuerdos homologados por la Secretaría de Trabajo donde firma la UOM o ASIMRA, y avisos de la segunda sección que nombran empresas seguidas. Cuando la empresa figura solo en el anexo, se marca enAnexo."
 }
