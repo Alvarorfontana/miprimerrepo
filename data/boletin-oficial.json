@@ -1,6 +1,17 @@
 {
  "acuerdos": [
   {
+   "fecha": "2026-12-16",
+   "norma": "Disposición 1142/2026",
+   "empresa": "",
+   "cuit": "",
+   "gremio": "ASIMRA",
+   "seccional": "",
+   "tipo": "acuerdo",
+   "enAnexo": true,
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351925/20261216"
+  },
+  {
    "fecha": "2026-12-15",
    "norma": "Disposición 1094/2026",
    "empresa": "SIAT SOCIEDAD ANONIMA",
@@ -178,7 +189,7 @@
   }
  ],
  "menciones": [],
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-16",
  "fuente": "Boletín Oficial de la República Argentina (primera y segunda sección)",
  "nota": "Acuerdos homologados por la Secretaría de Trabajo donde firma la UOM o ASIMRA, y avisos de la segunda sección que nombran empresas seguidas. Cuando la empresa figura solo en el anexo, se marca enAnexo."
 }
