@@ -1,6 +1,17 @@
 {
  "acuerdos": [
   {
+   "fecha": "2026-12-17",
+   "norma": "Disposición 1163/2026",
+   "empresa": "SIAT SOCIEDAD ANÓNIMA",
+   "cuit": "",
+   "gremio": "UOM",
+   "seccional": "Villa Constitución",
+   "tipo": "suspensiones",
+   "enAnexo": false,
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352004/20261217"
+  },
+  {
    "fecha": "2026-12-16",
    "norma": "Disposición 1142/2026",
    "empresa": "",
@@ -189,7 +200,7 @@
   }
  ],
  "menciones": [],
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "fuente": "Boletín Oficial de la República Argentina (primera y segunda sección)",
  "nota": "Acuerdos homologados por la Secretaría de Trabajo donde firma la UOM o ASIMRA, y avisos de la segunda sección que nombran empresas seguidas. Cuando la empresa figura solo en el anexo, se marca enAnexo."
 }

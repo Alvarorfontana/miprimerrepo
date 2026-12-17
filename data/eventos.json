@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "eventos": [
+  {
+   "id": "bo-352004",
+   "plantaId": "tenaris-villa-constitucion",
+   "tipo": "suspensiones",
+   "fecha": "2026-12-17",
+   "cantidad": null,
+   "fuente": "Boletín Oficial",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352004/20261217",
+   "nota": "Disposición 1163/2026: Trabajo homologó un acuerdo de suspensiones (art. 223 bis) entre SIAT SOCIEDAD ANÓNIMA y UOM seccional Villa Constitución."
+  },
   {
    "id": "prensa-FwVFVFRTM_b2M9NQ",
    "plantaId": "acindar-villa-constitucion",
