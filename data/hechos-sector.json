@@ -1,6 +1,50 @@
 {
  "hechos": [
   {
+   "id": "prensa-zcFlaMFZuP29jPTU",
+   "fecha": "2026-12-17",
+   "tipo": "despidos",
+   "cantidad": null,
+   "fuente": "El Universal",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQVdTSVF1NExoZ0dMeEN4eU9jSGQ2NDh6YzJabmJNTDhLQVYyLWp3NmpKajNPeXRMLWtvMjBiZmRfWHhBNFlHSTlxNWFhWEh3RldDMkcwek56Z181T0xXSnh4NkE0cDR3cVN1RFdnTzNuUDN2V0kxNjZGU2gtRDRJTUpMZ3FIOE1sUE1fcUNieUdoTUV4bnlsZm9LSUpneHZ3XzFkcDhjS1E3QmdoWFNOMlB6Sk1LZ9IBygFBVV95cUxOeEhCa0NxN2tfOXdaRHBBcVpVOW5KX1dtZTBuWHVDRjU3VnZDa3lEaG5EN1FZalB4R0RtSVhIM256aWoybXdEeVBiX2tPWkxWXzJ6V3dCTFJLUU44UC1fMFpMMUxoZExpeWZaMHV3RVRxOWQwZlZqSHAzNFltZmRpQTIwVVg3c2UxX2xlRDMxeHVEcTdyZ3hlblNieEZqZTN3TXFveDJ6M3FoVG9ESnhlbHp5ZkwtUkpIRm51THRNTXEwNnNLX3pYZ0Vn?oc=5",
+   "nota": "Fabricantes de autopartes encabezan despidos; esto revela encuesta del Inegi",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-VVRodFMxVT9vYz01",
+   "fecha": "2026-12-17",
+   "tipo": "despidos",
+   "cantidad": null,
+   "fuente": "Pulso Diario San Luis",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU1d0M1ZZM214bzZtYXR1b0RLZjNXcko4bTN4VnVzZWh4VEc1cm9HQ2hvMTVZR042cGZOSHp0MnBmMnBLQ0NBa292RVBaaXp2RGVPNXNwbGNmdl9rUmVrb2VZMExLN09CaGNtdG5NNTNyNFlTaVRpbWdldUFLYTcyV2hmLWd3Qml2c1HSAY8BQVVfeXFMT3IwLWFIVHNITTY3bkhFUzRwQnc3bDJVYzZIVG5pX1RtYlhfLUpiY1hhRnEwLURJNjR5ZVU0Q2RTcS1QU2dNaFlNMGRZcVlkSVBVWkY5Q2pEYmhOUlJ2bEdZVno1dkZ5a09qOW82bVNXSkVBSDBselhBNUhEY213N0RySExGRm1iS1d5UThtS1U?oc=5",
+   "nota": "Fabricantes de autopartes, con más despidos",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-XR1IxTVdjP29jPTU",
+   "fecha": "2026-12-17",
+   "tipo": "despidos",
+   "cantidad": null,
+   "fuente": "Columna Digital",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWxqWlAzS3BDdXFscFhYUHQ2Rk1ZTy0zNUV4MzEtSjJkdjZHQ3hteWhfc2pLd3M5ZndwTkZHSTk2alZVUXFiSFVJV1lnYmZfWENuUmV2a2FhU2prZm9KYlpNQmRWcFk1ZjRUVTZwVWhTeFgzTG8xcTdHVnBtMXdLM1VuMVFxek5Db1pOUmNscTN0cVFJQmNWWGR1MWc?oc=5",
+   "nota": "Despidos en fabricantes de autopartes: 14 mil empleos menos en octubre y presión por aranceles de EE. UU.",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-pXNWpMVzg_b2M9NQ",
+   "fecha": "2026-12-17",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "TyC Sports",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYkhocXpBUzVBa0Nva3c2YXhidVpJVGU1VHBLbVRmbkgzaDVnVDRlYURaTUxpdkF0ZzUtZ1BEMjhPcWx6cEd4ckhwZDJPakJrSEJqalBpOEdRNkpZVTV5T1NxTXZqMWFPZVJsMW1vVloxdE1aV1dSM01qeXhnZlNELXpqVVlUcFRTWTc1SVdvV1h1Rk9HWmRBY01GRk1oNmExX3RiVTlwUVc0Zno3VmVFczd3b2hRR0YxWTg1R0YzQ0hPVFFJalJTNHZEUU96cXZYMXpMd3g2QWtYRjdWbXIwUDEwVm1xNjg5NWlFQlRzZW5jLW8?oc=5",
+   "nota": "Es el club de la siderúrgica más grande de Rumania, fue acusado de plagio por Barcelona y resurgió de la quiebra",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-tsSlExTTA_b2M9NQ",
    "fecha": "2026-12-16",
    "tipo": "conflicto",
@@ -14,8 +58,24 @@
      "fuente": "Diario El Atlántico",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVEFvTDdtQ3hvY3Q1YUJYMXlucXEwMGdIakZwM3hzRHlKLThJSU1rVFRZQm9Yb0J1eXNmLU9tc1ZTYXJ0bG9aSUllRnZ1UGlQSXJpZGQ4cmt4czJIQnZtQ3o1UmRTakhVNFNkX0VoN3RLYlZmYXJYMHpfZEhfVzI1UmpON1RlcGVqWndDc2RRVmVrVklJQ1M0?oc=5",
      "fecha": "2026-12-16"
+    },
+    {
+     "fuente": "Diario El Atlántico",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVEFvTDdtQ3hvY3Q1YUJYMXlucXEwMGdIakZwM3hzRHlKLThJSU1rVFRZQm9Yb0J1eXNmLU9tc1ZTYXJ0bG9aSUllRnZ1UGlQSXJpZGQ4cmt4czJIQnZtQ3o1UmRTakhVNFNkX0VoN3RLYlZmYXJYMHpfZEhfVzI1UmpON1RlcGVqWndDc2RRVmVrVklJQ1M0?oc=5",
+     "fecha": "2026-12-16"
     }
    ]
+  },
+  {
+   "id": "prensa-reHFXR2xSP29jPTU",
+   "fecha": "2026-12-16",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Data Gremial",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSDJBRmF5RWEzQTEwUG5ZMER4LUtyMUlDUXVSYmF2QU5MU1BoREgxTkt4Ym9kelFsdmFSdjkwQ3huQUlBSkI2U2kzNXJDT1doVko3Vy1mM1pZZWVwdmF3SWZEOHRtSjZqYWZDdHBLOXRKSFE3VGhNQXhBeXBhUGxTX0t5X1dsQVhxZ1ZWZHI1QVBCbVJlNDQ0bWhxbnYxU01CeEpRNzhmTDlJWEloTjhkYmJSNDNiU2NKQ1drWXZhbS05U0xWQ2s5UnhwMzZNbUczQ3A0bVN5SXJucUxqQ1gwSmpLOVNObi1wOVNYZHlZVTRSbWVqTHdCZkZzaGVOUXp2ekxqWGlR?oc=5",
+   "nota": "Adrián Pérez entregó certificados a 700 alumnos que concluyeron los cursos de formación laboral de la UOM Quilmes",
+   "origen": "prensa",
+   "otras": []
   },
   {
    "id": "prensa-sWlhkTE1BP29jPTU",
@@ -636,11 +696,6 @@
     {
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
-     "fecha": "2026-12-05"
-    },
-    {
-     "fuente": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-07"
     },
     {
@@ -682,6 +737,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-15"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
+     "fecha": "2026-12-16"
     },
     {
      "fuente": "DeGremiales.com",
@@ -905,6 +965,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }

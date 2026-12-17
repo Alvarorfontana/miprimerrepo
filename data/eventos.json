@@ -12,6 +12,18 @@
    "nota": "Disposición 1163/2026: Trabajo homologó un acuerdo de suspensiones (art. 223 bis) entre SIAT SOCIEDAD ANÓNIMA y UOM seccional Villa Constitución."
   },
   {
+   "id": "prensa-1WV3hPV1E_b2M9NQ",
+   "plantaId": "metalfor-marcos-juarez",
+   "fecha": "2026-12-17",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Consejo Profesional de Ciencias Económicas de Córdoba",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOenhoRmV2WEdvX0d5bTB5a0M1bEhael9CWlI2Q2JVNE1ZX2VrSHg4MHBTa1BXdmw1UnVEN1B5a05YUUp6by0ybHN4UmJOQ0RNSnpheW9WSTlGUF9nX2hhMGV6UnZacHFObUFFa0RlSlY4OUdYNC1XM05BYWRRLS1QdkFicmttX3BId1hVcTNHWE5TcnBsUmlhV3dDdnI2RzQ3ZEdhVDZNRjFFU3pLajZUSzFMWllwSVJIV0RMVWxOWQ?oc=5",
+   "nota": "Concurso de METALFOR S.A.: el Consejo solicitó la intervención del Tribunal Superior de Justicia",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-FwVFVFRTM_b2M9NQ",
    "plantaId": "acindar-villa-constitucion",
    "fecha": "2026-12-05",
@@ -446,6 +458,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlZoTUk1MkhfbUpwNFlZbG42bmpINVNhZTJ1Ny0tR25jMDd6elJVNjA4NmZCTXRLeXRFZTI1YjZUNEFpaXV5eDhqMHMwNkVaNWRiSDAyM1h1SzFJN2FrRlhUZW8wV3l6WVBCVk4yU0NPcVFnWmxNNUptZkp2N0hpemx2U2tDT0FEc2hQUHNGMEFfZHBQMmtWVmFDVDRZWjNidGxqZ3lvTFNKSTJXRVAtWG1za0RaMzNQb2gtdzRvOGRqUE1MeHhLSg?oc=5",
      "fecha": "2026-12-15"
+    },
+    {
+     "fuente": "FM Identidad",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTk1wVy0zUGlJR2Rib1NtMXlfcXByd2RLUkRfSlBUcFRveWZ3Mmg3WGV4VzlqckdSMnNzamNCeGZDYzFaTGV1Qk82ZFVuS0tIMVB6TU9td2N4Nmo2eUhxN2hMTmxTU0lMZ2JLaWxnZ2Y0eXRwdFZRRWRBbTJWLUJZVg?oc=5",
+     "fecha": "2026-12-15"
     }
    ]
   },
@@ -459,11 +476,6 @@
    "url": "https://www.infobae.com/economia/2026/08/10/mirgor-desvinculo-a-300-empleados-por-paros-gremiales-y-el-gobierno-de-tierra-del-fuego-dispuso-la-conciliacion-obligatoria/",
    "nota": "Desvinculaciones en IATEC, FAMAR, Brightstar y Mirgor (Letra P habla de 296). Tierra del Fuego dictó conciliación obligatoria por 15 días.",
    "otras": [
-    {
-     "fuente": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORm9oQTU3UnpoY05hdHhHWFBzb2Fnb3RuVkFwU3BWbXNHN3ZWbUFHamZNUHhvcHBERGRXRlZRdFJTYmttYUlMU0F0S0tZb2p3NFl4b0p0WUI5eTlyb3pJVzVRd1N6bXktQzVrdEhaTnU5UkJja0hiMGhScVpSaHl1eU80QThYMkI1dnBFQy1VU2JNTXB4ZXlfdENpaXM4YmpJMEJOeHFXamphOEVDTGYwTnBBeEoycERwTXVxcjNTUXNudDRrOUVIUjI4RVdBMmlEUFE?oc=5",
-     "fecha": "2026-12-02"
-    },
     {
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORm9oQTU3UnpoY05hdHhHWFBzb2Fnb3RuVkFwU3BWbXNHN3ZWbUFHamZNUHhvcHBERGRXRlZRdFJTYmttYUlMU0F0S0tZb2p3NFl4b0p0WUI5eTlyb3pJVzVRd1N6bXktQzVrdEhaTnU5UkJja0hiMGhScVpSaHl1eU80QThYMkI1dnBFQy1VU2JNTXB4ZXlfdENpaXM4YmpJMEJOeHFXamphOEVDTGYwTnBBeEoycERwTXVxcjNTUXNudDRrOUVIUjI4RVdBMmlEUFE?oc=5",
@@ -518,6 +530,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORm9oQTU3UnpoY05hdHhHWFBzb2Fnb3RuVkFwU3BWbXNHN3ZWbUFHamZNUHhvcHBERGRXRlZRdFJTYmttYUlMU0F0S0tZb2p3NFl4b0p0WUI5eTlyb3pJVzVRd1N6bXktQzVrdEhaTnU5UkJja0hiMGhScVpSaHl1eU80QThYMkI1dnBFQy1VU2JNTXB4ZXlfdENpaXM4YmpJMEJOeHFXamphOEVDTGYwTnBBeEoycERwTXVxcjNTUXNudDRrOUVIUjI4RVdBMmlEUFE?oc=5",
      "fecha": "2026-12-15"
+    },
+    {
+     "fuente": "Notitdf",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVlBubmRfNVJ3ZzdFOVQ3VXJPcWw1dElOMEpiNVl4dmtYdlg5ZUxvYUdiVzRMQ0lWYjI0dS11TUhjWENjZEY4bGdwbWIwdlVrQjdYdW1ueUtCVUdLMG5vYmdqZ0xzUDVTQ3FN?oc=5",
+     "fecha": "2026-12-17"
     }
    ]
   },

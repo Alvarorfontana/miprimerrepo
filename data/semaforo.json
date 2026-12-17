@@ -1,8 +1,9 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "sector": "metalúrgico",
  "nota": "Rojo: 50 puntos o más. Amarillo: 20 a 49. Verde: menos de 20. Fuentes: oficiales, Boletín Oficial, Banco Central y prensa. Pesos: cierre 60, despidos 30, suspensiones 20, retiros y conflictos 15 (hechos de los últimos 120 días); quiebra 60 y concurso 35 en el Boletín Oficial; atrasos en el Banco Central 30, cheques sin pagar 25.",
  "suspensionesHomologadasPorMes": {
+  "2026-12": 1,
   "2026-09": 1
  },
  "plantas": [
@@ -40,9 +41,10 @@
    "planta": "Metalfor · Marcos Juárez",
    "provincia": "Córdoba",
    "rama": "Maquinaria agrícola",
-   "puntos": 45,
-   "color": "amarillo",
+   "puntos": 60,
+   "color": "rojo",
    "motivos": [
+    "2026-12-17 · conflicto · Consejo Profesional de Ciencias Económicas de Córdoba",
     "2026-12-01 · despidos · Rosario3",
     "2026-11-18 · conflicto · iProfesional"
    ]
@@ -57,6 +59,17 @@
    "motivos": [
     "2026-12-05 · suspensiones · DeGremiales.com",
     "2026-11-15 · conflicto · DeGremiales.com"
+   ]
+  },
+  {
+   "plantaId": "tenaris-villa-constitucion",
+   "planta": "Tenaris · Villa Constitución",
+   "provincia": "Santa Fe",
+   "rama": "Tubos",
+   "puntos": 20,
+   "color": "amarillo",
+   "motivos": [
+    "2026-12-17 · suspensiones · Boletín Oficial"
    ]
   },
   {
@@ -205,15 +218,6 @@
    "planta": "Ternium · Florencio Varela",
    "provincia": "Buenos Aires",
    "rama": "Siderurgia",
-   "puntos": 0,
-   "color": "verde",
-   "motivos": []
-  },
-  {
-   "plantaId": "tenaris-villa-constitucion",
-   "planta": "Tenaris · Villa Constitución",
-   "provincia": "Santa Fe",
-   "rama": "Tubos",
    "puntos": 0,
    "color": "verde",
    "motivos": []
