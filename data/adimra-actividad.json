@@ -77,14 +77,6 @@
   "baja": 39.1
  },
  "bienes_capital_meses_seguidos_de_caida": 19,
- "industria_total": {
-  "fuente": "INDEC, IPI manufacturero",
-  "periodo": "2026-10",
-  "interanual": -2.7,
-  "acumulado": -2.6,
-  "metal_interanual": -2.1,
-  "metal_acumulado": -5.0
- },
  "urls": [
   "https://www.adimra.org.ar/estudios/informes/actividad-2026-11",
   "https://www.ambito.com/economia/la-industria-metalurgica-volvio-caer-noviembre-y-acumula-un-desplome-del-47-2026-n6357278",
