@@ -51,10 +51,36 @@
    "provincia": "Mendoza",
    "periodo": "2026-09",
    "valor": -1.1
+  },
+  {
+   "provincia": "Buenos Aires",
+   "periodo": "2026-10",
+   "valor": -1.7
+  },
+  {
+   "provincia": "Santa Fe",
+   "periodo": "2026-10",
+   "valor": -5.6
+  },
+  {
+   "provincia": "Córdoba",
+   "periodo": "2026-10",
+   "valor": -1.0
+  },
+  {
+   "provincia": "Entre Ríos",
+   "periodo": "2026-10",
+   "valor": -3.7
+  },
+  {
+   "provincia": "Mendoza",
+   "periodo": "2026-10",
+   "valor": -0.4
   }
  ],
  "urls": [
   "https://www.iprofesional.com/negocios/457441-la-actividad-metalurgica-volvio-a-caer-y-las-fabricas-operan-a-menos-del-40",
-  "https://www.perfil.com/noticias/economia/actividad-metalurgica-cayo-33-internaual-septiembre-acumulo-una-baja-53-todo-2026-a40.phtml"
+  "https://www.perfil.com/noticias/economia/actividad-metalurgica-cayo-33-internaual-septiembre-acumulo-una-baja-53-todo-2026-a40.phtml",
+  "https://www.conclusion.com.ar/politica/economia/la-actividad-metalurgica-volvio-registrar-un-derrumbe-en-octubre-y-santa-fe-arrojo-los-peores-datos/11/2026/"
  ]
 }

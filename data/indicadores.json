@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-20",
+ "actualizado": "2026-12-18",
  "series": [
   {
    "clave": "adimra-actividad",
@@ -49,6 +49,12 @@
      "valor": -3.3,
      "fuente": "La Capital",
      "url": "https://www.lacapital.com.ar/economia/la-actividad-metalurgica-cayo-33-septiembre-n10287526.html"
+    },
+    {
+     "periodo": "2026-10",
+     "valor": -2.1,
+     "fuente": "Perfil",
+     "url": "https://perfil.com/economia/crisis-metalurgica-con-una-caida-acumulada-del-5-y-casi-el-60-de-las-fabricas-sin-utilizar-a40-awVSR6q7kE9I"
     }
    ]
   },
@@ -82,6 +88,12 @@
      "valor": 40.2,
      "fuente": "Perfil",
      "url": "https://www.perfil.com/noticias/economia/actividad-metalurgica-cayo-33-internaual-septiembre-acumulo-una-baja-53-todo-2026-a40.phtml"
+    },
+    {
+     "periodo": "2026-10",
+     "valor": 41.8,
+     "fuente": "Perfil",
+     "url": "https://perfil.com/economia/crisis-metalurgica-con-una-caida-acumulada-del-5-y-casi-el-60-de-las-fabricas-sin-utilizar-a40-awVSR6q7kE9I"
     }
    ]
   },
@@ -115,6 +127,12 @@
      "valor": 35.9,
      "fuente": "El Economista",
      "url": "https://eleconomista.com.ar/energia/un-dato-expone-grieta-industrial-refinerias-rozan-techo-metalmecanica-apenas-llega-36-n98929"
+    },
+    {
+     "periodo": "2026-10",
+     "valor": 43.6,
+     "fuente": "El Litoral",
+     "url": "https://www.ellitoral.com/economia/indec-capacidadinstalada-industriaargentina-actividad-fabril-ahora-hoy-argentina_0_1HLAoTV2Cp.html"
     }
    ]
   },
@@ -229,6 +247,12 @@
      "valor": -1.9,
      "fuente": "Perfil",
      "url": "https://www.perfil.com/noticias/economia/actividad-metalurgica-cayo-33-internaual-septiembre-acumulo-una-baja-53-todo-2026-a40.phtml"
+    },
+    {
+     "periodo": "2026-10",
+     "valor": -1.1,
+     "fuente": "Perfil",
+     "url": "https://perfil.com/economia/crisis-metalurgica-con-una-caida-acumulada-del-5-y-casi-el-60-de-las-fabricas-sin-utilizar-a40-awVSR6q7kE9I"
     }
    ]
   }

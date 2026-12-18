@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Actividad metalúrgica · MIDTM</title>
+<meta name="description" content="Producción, capacidad instalada, empleo y ramas de la industria metalúrgica argentina, con datos de ADIMRA y el INDEC y la fuente de cada número.">
+<meta name="theme-color" content="#0e2a4f">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+.act{--pos:#2370cd;--neg:#d6404a;--cat2:#e76624;max-width:1180px;margin:0 auto;padding-block:24px 56px}
+.act *{box-sizing:border-box}
+.act header{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;margin-bottom:16px}
+.act h1{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(34px,5vw,56px);line-height:.95;margin:0;color:var(--ink)}
+.act .sub{color:var(--muted)}
+.act .right{margin-left:auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.act .period{color:var(--muted);font-style:italic;margin-right:6px}
+.act .abtn{background:transparent;color:var(--ink);border:1px solid var(--pos);border-radius:8px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.act .abtn:hover{background:var(--soft)}
+.act .abtn.s{padding:3px 9px;font-size:12px;border-color:var(--line);color:var(--muted)}
+.act .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:12px}
+.act .kpi,.act .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;min-width:0}
+.act .kpi .l{color:var(--muted);font-size:13px}
+.act .kpi .v{font-size:36px;font-weight:700;letter-spacing:-.5px;margin-top:4px;font-variant-numeric:tabular-nums}
+.act .v.neg,.act .big.neg{color:var(--neg)} .act .v.pos{color:var(--pos)}
+.act .kpi .n{color:var(--muted);font-size:12px;margin-top:2px}
+.act .grid{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;margin-bottom:12px}
+.act .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:12px}
+@media(max-width:860px){.act .grid,.act .grid3{grid-template-columns:1fr}}
+.act .card{padding:16px}
+.act .card h2{font-size:15px;margin:0 0 2px;font-family:var(--body);text-transform:none;letter-spacing:0}
+.act .card .d{color:var(--muted);font-size:12px;margin-bottom:10px}
+.act .head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.act .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.act .tabs button{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font:inherit;font-size:12px;cursor:pointer}
+.act .tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--pos)}
+.act .chart{width:100%}
+.act .note{color:var(--muted);font-size:12px;margin-top:10px}
+.act .story{min-height:40px;font-size:13px;margin-top:8px;border-left:2px solid var(--pos);padding-left:10px}
+.act .cap{display:flex;gap:2px;height:22px;margin:10px 0 6px}
+.act .cap i{display:block;border-radius:4px;width:0;transition:width 1s ease}
+.act .cap .u{background:var(--pos)} .act .cap .o{background:var(--soft)} .act .cap .r{background:var(--neg)}
+.act .caplab{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted)}
+.act .big{font-size:28px;font-weight:700;margin-top:2px}
+.act details{margin-top:10px;color:var(--muted);font-size:12px}
+.act table{border-collapse:collapse;width:100%;margin-top:6px}
+.act td,.act th{padding:3px 6px;border-bottom:1px solid var(--line);text-align:left}
+.act .foot{color:var(--muted);font-size:11px;margin-top:16px}
+@media (prefers-reduced-motion: reduce){.act .cap i{transition:none}}
+</style>
+</head>
+<body>
+<nav class="nav gut" aria-label="Secciones">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="MIDTM, inicio">
+      <img src="img/midtm-icono.svg" alt="" width="32" height="32">
+      <span>MIDTM<small>Actividad metalúrgica</small></span>
+    </a>
+    <ul>
+      <li><a href="./">Inicio</a></li>
+      <li><a href="mundo">Argentina y el mundo</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="gut"><div class="act">
+  <header>
+    <h1>Actividad metalúrgica</h1>
+    <span class="sub">Producción y evolución del sector</span>
+    <span class="right">
+      <span class="period" id="period"></span>
+      <button class="abtn" id="csv">Descargar datos (CSV)</button>
+      <button class="abtn" id="fs">Pantalla completa</button>
+    </span>
+  </header>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="grid3">
+    <div class="card">
+      <h2>Capacidad instalada</h2>
+      <div class="d" id="capPer"></div>
+      <div class="cap"><i class="u" id="capU"></i><i class="o" id="capO"></i></div>
+      <div class="caplab"><span id="capUl"></span><span id="capOl"></span></div>
+      <div class="note" id="capNote"></div>
+    </div>
+    <div class="card">
+      <h2>Empleo y expectativas</h2>
+      <div class="d" id="empPer"></div>
+      <div class="big neg" id="emp"></div>
+      <div class="note" style="margin-top:0">Empleo del sector, interanual. Sin cambios frente al mes anterior.</div>
+      <div class="cap"><i class="u" id="e1"></i><i class="r" id="e2"></i></div>
+      <div class="caplab"><span id="e1l"></span><span id="e2l"></span></div>
+      <div class="note">Proyección de las empresas para el próximo trimestre: mantener la producción o nueva baja. El resto no está detallado en el informe.</div>
+    </div>
+    <div class="card">
+      <div class="head"><div><h2>Metalúrgica frente a la industria total</h2>
+      <div class="d">Variación de la producción (%)</div></div><button class="abtn s" data-png="comp">PNG</button></div>
+      <div class="chart" id="comp" style="height:230px"></div>
+      <div class="note" id="compNote"></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <div class="head"><div><h2>Variación interanual de la producción metalúrgica</h2>
+      <div class="d" id="serieDesc"></div></div><button class="abtn s" data-png="line">PNG</button></div>
+      <div class="chart" id="line" style="height:300px"></div>
+      <div class="note" id="serieNote"></div>
+      <details><summary>Ver como tabla</summary><div id="serieTabla"></div></details>
+    </div>
+
+    <div class="card">
+      <div class="head"><div><h2>Variación interanual</h2>
+      <div class="d" id="barDesc"></div></div><button class="abtn s" data-png="bars">PNG</button></div>
+      <div class="tabs" id="tabs">
+        <button data-k="ramas" aria-pressed="true">Ramas</button>
+        <button data-k="cadenas" aria-pressed="false">Sectores compradores</button>
+        <button data-k="provincias" aria-pressed="false">Provincias</button>
+        <button id="play" class="abtn s" style="margin-left:auto">▶ Recorrido paso a paso</button>
+      </div>
+      <div class="chart" id="bars" style="height:340px"></div>
+      <div class="story" id="story"></div>
+    </div>
+  </section>
+
+  <p class="foot" id="fuente"></p>
+  <p class="foot">ADIMRA: Asociación de Industriales Metalúrgicos de la República Argentina. INDEC: Instituto Nacional de Estadística y Censos. Interanual: comparación con el mismo mes del año anterior. Capacidad instalada: qué parte de las máquinas de las fábricas se usa.</p>
+</div></main>
+
+<script>
+const $ = s => document.querySelector(s);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const fmt = (n,d=1)=>n.toLocaleString("es-AR",{minimumFractionDigits:d,maximumFractionDigits:d});
+const sg = v => (v>0?"+":"")+fmt(v)+" %";
+const MES=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+const mesTxt=p=>{const [y,m]=p.split("-");return MES[+m-1]+" de "+y;};
+const mesCorto=p=>{const [y,m]=p.split("-");return MES[+m-1].slice(0,3)+" "+y;};
+const css=getComputedStyle(document.documentElement);
+const v=n=>css.getPropertyValue(n).trim();
+const C={pos:"#338ced",neg:"#eb6263",cat2:"#e76624",tx:v("--ink")||"#111",tx2:v("--muted")||"#666",grid:v("--line")||"#ddd",surf:v("--panel")||"#fff"};
+const FONT="Inter, system-ui, sans-serif";
+const charts={};
+function onVisible(el,fn){ if(!("IntersectionObserver" in window)){fn();return;} const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){io.disconnect();fn();}},{threshold:.25}); io.observe(el); }
+function mk(id,opt){ const c=echarts.init($("#"+id),null,{renderer:"svg"}); c.setOption(Object.assign({animation:!reduce,textStyle:{fontFamily:FONT}},opt)); charts[id]=c; return c; }
+addEventListener("resize",()=>Object.values(charts).forEach(c=>c.resize()));
+const tipStyle={backgroundColor:"#000",borderColor:"#333",textStyle:{color:"#efefef",fontSize:12}};
+new MutationObserver(()=>location.reload()).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+const get=(u)=>fetch(u).then(r=>r.ok?r.json():Promise.reject(u));
+
+Promise.all([get("data/adimra-actividad.json"),get("data/indicadores.json"),get("data/adimra-provincias.json")]).then(([A,IND,PROV])=>{
+  const R=A.resumen, per=mesTxt(A.periodo), ym=A.periodo.split("-")[0];
+  const prevYear=(+ym-1);
+  $("#period").textContent=per;
+  $("#fuente").textContent="Fuente: Observatorio MIDTM. Datos originales: ADIMRA (Departamento de Estudios Económicos, informe publicado el "+A.publicado.split("-").reverse().join("/")+") e INDEC. Período: "+per+" y acumulado enero-"+MES[+A.periodo.split("-")[1]-1]+" de "+ym+".";
+
+  /* KPIs */
+  const kp=[
+    {l:"Var. interanual",v:R.interanual,f:"pct",n:"vs. "+MES[+A.periodo.split("-")[1]-1]+" de "+prevYear},
+    {l:"Var. mensual",v:R.mensual,f:"pct",n:"vs. el mes anterior"},
+    {l:"Var. acumulada",v:R.acumulado,f:"pct",n:"enero-"+MES[+A.periodo.split("-")[1]-1]+" de "+ym},
+    {l:"Uso de la capacidad instalada",v:R.capacidad,f:"cap",n:fmt(Math.abs(R.capacidad_dif_pp))+" puntos "+(R.capacidad_dif_pp<0?"menos":"más")+" que en "+MES[+A.periodo.split("-")[1]-1]+" de "+prevYear}
+  ];
+  $("#kpis").innerHTML=kp.map((k,i)=>`<div class="kpi"><div class="l">${k.l}</div><div class="v ${k.f==="cap"?"":(k.v<0?"neg":"pos")}" data-i="${i}">0</div><div class="n">${k.n}</div></div>`).join("");
+  document.querySelectorAll(".kpi .v").forEach(el=>{
+    const k=kp[+el.dataset.i];
+    const show=x=>el.textContent=(k.f==="cap"?fmt(x):(x>0?"+":"")+fmt(x))+" %";
+    onVisible(el,()=>{ if(reduce){show(k.v);return;} const t0=performance.now(); (function f(t){const p=Math.min(1,(t-t0)/1000),e=1-Math.pow(1-p,3);show(k.v*e);if(p<1)requestAnimationFrame(f);else show(k.v);})(t0); });
+  });
+
+  /* Capacidad, empleo, expectativas */
+  const cu=R.capacidad, co=+(100-cu).toFixed(1);
+  $("#capPer").textContent=per;
+  $("#capUl").textContent="En uso: "+fmt(cu)+" %"; $("#capOl").textContent="Sin usar: "+fmt(co)+" %";
+  $("#capNote").textContent="Es el nivel más bajo para un mes de octubre desde 2016 ("+fmt(R.capacidad_dif_pp)+" puntos frente a octubre de "+prevYear+").";
+  $("#empPer").textContent="Empleo: "+per+" · Expectativas: próximo trimestre";
+  $("#emp").textContent=fmt(R.empleo_interanual)+" %";
+  $("#e1l").textContent="Mantener: "+fmt(A.expectativas.mantener)+" %"; $("#e2l").textContent="Nueva baja: "+fmt(A.expectativas.baja)+" %";
+  onVisible($("#capU"),()=>{$("#capU").style.width=cu+"%";$("#capO").style.width=co+"%";});
+  onVisible($("#e1"),()=>{$("#e1").style.width=A.expectativas.mantener+"%";$("#e2").style.width=A.expectativas.baja+"%";});
+
+  /* Comparación con la industria total */
+  const IT=A.industria_total;
+  $("#compNote").textContent="Industria total según el INDEC ("+IT.fuente+").";
+  onVisible($("#comp"),()=>{
+    mk("comp",{
+      grid:{left:8,right:8,top:34,bottom:8,containLabel:true},
+      legend:{top:0,textStyle:{color:C.tx2},icon:"roundRect"},
+      tooltip:Object.assign({trigger:"axis",valueFormatter:x=>sg(x)},tipStyle),
+      xAxis:{type:"category",data:["Interanual (octubre)","Acumulado (ene-oct)"],position:"bottom",axisLine:{onZero:false,lineStyle:{color:C.grid}},axisTick:{show:false},axisLabel:{color:C.tx2,fontSize:11}},
+      yAxis:{type:"value",axisLabel:{show:false},splitLine:{lineStyle:{color:C.grid}},max:0,min:x=>Math.floor(x.min*1.35)},
+      series:[
+        {name:"Metalúrgica",type:"bar",data:[R.interanual,R.acumulado],itemStyle:{color:C.pos,borderRadius:[0,0,4,4]},barMaxWidth:28,label:{show:true,position:"bottom",color:C.tx,formatter:p=>fmt(p.value)+" %"}},
+        {name:"Industria total",type:"bar",data:[IT.interanual,IT.acumulado],itemStyle:{color:C.cat2,borderRadius:[0,0,4,4]},barMaxWidth:28,label:{show:true,position:"bottom",color:C.tx,formatter:p=>fmt(p.value)+" %"}}
+      ]
+    });
+  });
+
+  /* Línea: toda la serie mensual cargada en el repo (los meses sin dato quedan como hueco) */
+  const ser=(IND.series.find(s=>s.clave==="adimra-actividad")||{datos:[]}).datos.slice().sort((a,b)=>a.periodo<b.periodo?-1:1);
+  const meses=[]; if(ser.length){ let [y,m]=ser[0].periodo.split("-").map(Number); const [ye,me]=ser[ser.length-1].periodo.split("-").map(Number); while(y<ye||(y===ye&&m<=me)){meses.push(y+"-"+String(m).padStart(2,"0")); m++; if(m>12){m=1;y++;}} }
+  const byP=Object.fromEntries(ser.map(s=>[s.periodo,s.valor]));
+  const pts=meses.map(p=>({p:mesCorto(p),v:byP[p]??null}));
+  const faltan=meses.filter(p=>byP[p]==null).map(mesTxt.bind(null)).map(t=>t.split(" de ")[0]);
+  $("#serieDesc").textContent="Variación interanual (%), "+mesTxt(meses[0])+" a "+mesTxt(meses[meses.length-1]);
+  $("#serieNote").textContent=faltan.length?"Meses sin dato cargado en el observatorio: "+faltan.join(", ")+".":"";
+  $("#serieTabla").innerHTML=`<table><tr><th>Período</th><th>Variación interanual</th></tr>${pts.map(p=>`<tr><td>${p.p}</td><td>${p.v==null?"s/d":fmt(p.v)+" %"}</td></tr>`).join("")}</table>`;
+  onVisible($("#line"),()=>{
+    mk("line",{
+      grid:{left:8,right:52,top:24,bottom:8,containLabel:true},
+      tooltip:Object.assign({trigger:"axis",axisPointer:{lineStyle:{color:"#777"}},valueFormatter:x=>x==null?"s/d":fmt(x)+" %"},tipStyle),
+      xAxis:{type:"category",data:pts.map(p=>p.p),boundaryGap:false,axisLine:{lineStyle:{color:C.grid}},axisLabel:{color:C.tx2,hideOverlap:true}},
+      yAxis:{type:"value",scale:true,max:0,axisLabel:{color:C.tx2,formatter:x=>fmt(x,0)},splitLine:{lineStyle:{color:C.grid}}},
+      series:[{type:"line",data:pts.map(p=>p.v),connectNulls:false,showSymbol:true,symbolSize:9,
+        lineStyle:{width:2,color:C.pos},itemStyle:{color:C.pos,borderColor:C.surf,borderWidth:2},
+        endLabel:{show:true,formatter:p=>fmt(p.value)+" %",color:C.tx,fontWeight:600},
+        markLine:{silent:true,symbol:"none",data:[{yAxis:0}],lineStyle:{color:"#888",type:"solid"},label:{show:false}},animationDuration:1400}]
+    });
+  });
+
+  /* Barras: ramas, sectores compradores, provincias */
+  const provs=PROV.datos.filter(d=>d.periodo===A.periodo).map(d=>[d.provincia,d.valor]).sort((a,b)=>b[1]-a[1]);
+  const D={ramas:A.ramas,cadenas:A.cadenas,provincias:provs};
+  $("#barDesc").textContent=per[0].toUpperCase()+per.slice(1)+" frente a "+MES[+A.periodo.split("-")[1]-1]+" de "+prevYear+" (%)";
+  const pos=a=>a.filter(r=>r[1]>0).map(r=>r[0].toLowerCase()), worst=a=>a.slice().sort((x,y)=>x[1]-y[1])[0];
+  const wr=worst(A.ramas), wc=worst(A.cadenas), wp=worst(provs);
+  const bb=A.base_baja_octubre_2025;
+  const pasos={
+    ramas:`Paso 1 de 3 · Por rama: solo ${pos(A.ramas).join(" y ")} crecieron, y sobre una base muy baja (habían caído ${Object.values(bb).map(x=>fmt(Math.abs(x))+"%").join(" y ")} el año anterior). ${wr[0]} cayó ${fmt(Math.abs(wr[1]))}% y suma ${A.bienes_capital_meses_seguidos_de_caida} meses seguidos de baja.`,
+    cadenas:`Paso 2 de 3 · Por quién compra: ${wc[0].toLowerCase()} (${fmt(wc[1])}%) es el sector comprador que más cayó. Solo ${pos(A.cadenas).join(" y ")} subieron.`,
+    provincias:`Paso 3 de 3 · Por provincia: las ${provs.length} principales provincias metalúrgicas cayeron. ${wp[0]} fue la más afectada (${fmt(wp[1])}%).`
+  };
+  function barsOpt(rows){
+    const vals=rows.map(r=>r[1]),mn=Math.min(...vals),mx=Math.max(...vals);
+    const lo=mn<0?mn*1.7:0,hi=mx>0?mx*2.1:Math.abs(mn)*0.12;
+    return {
+      grid:{left:8,right:8,top:8,bottom:8,containLabel:true},
+      tooltip:Object.assign({trigger:"item",formatter:p=>`<b>${p.name}</b><br>${sg(p.value)} interanual`},tipStyle),
+      xAxis:{type:"value",min:lo,max:hi,axisLabel:{show:false},splitLine:{show:false}},
+      yAxis:{type:"category",inverse:true,data:rows.map(r=>r[0]),axisLine:{show:false},axisTick:{show:false},axisLabel:{color:C.tx,fontSize:12,width:130,overflow:"break",margin:12}},
+      series:[{type:"bar",barWidth:16,data:vals.map(x=>({value:x,itemStyle:{color:x<0?C.neg:C.pos,borderRadius:x<0?[4,0,0,4]:[0,4,4,0]},label:{position:x<0?"left":"right"}})),
+        label:{show:true,color:C.tx2,formatter:p=>sg(p.value)},
+        markLine:{silent:true,symbol:"none",data:[{xAxis:0}],lineStyle:{color:"#888",type:"solid"},label:{show:false}},
+        animationDuration:900,animationDurationUpdate:700,animationEasingUpdate:"cubicInOut"}]
+    };
+  }
+  let timer=null;
+  function setView(k){
+    const rows=D[k];
+    document.querySelectorAll("#tabs [data-k]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k));
+    $("#bars").style.height=(rows.length*38+30)+"px";
+    charts.bars.resize(); charts.bars.setOption(barsOpt(rows));
+    $("#story").textContent=pasos[k];
+  }
+  onVisible($("#bars"),()=>{ $("#bars").style.height=(D.ramas.length*38+30)+"px"; mk("bars",barsOpt(D.ramas)); $("#story").textContent=pasos.ramas; });
+  function stop(){clearInterval(timer);timer=null;$("#play").textContent="▶ Recorrido paso a paso";}
+  $("#tabs").addEventListener("click",e=>{const k=e.target.dataset.k; if(k&&charts.bars){stop();setView(k);}});
+  $("#play").onclick=()=>{
+    if(!charts.bars) return;
+    if(timer){stop();return;}
+    const order=["ramas","cadenas","provincias"]; let i=0; setView(order[0]); $("#play").textContent="■ Detener";
+    timer=setInterval(()=>{i++; if(i>=order.length){stop();return;} setView(order[i]);},5500);
+  };
+
+  /* Botones */
+  $("#fs").onclick=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();};
+  document.querySelectorAll("[data-png]").forEach(b=>b.onclick=()=>{
+    const c=charts[b.dataset.png]; if(!c) return;
+    const a=document.createElement("a"); a.href=c.getDataURL({type:"png",pixelRatio:2,backgroundColor:C.surf});
+    a.download="midtm-"+b.dataset.png+"-"+A.periodo+".png"; a.click();
+  });
+  $("#csv").onclick=()=>{
+    let c="grupo;nombre;variacion_pct;periodo\n";
+    for(const g of ["ramas","cadenas","provincias"]) D[g].forEach(r=>{c+=g+";"+r[0]+";"+String(r[1]).replace(".",",")+";"+A.periodo+"\n";});
+    const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob(["\ufeff"+c],{type:"text/csv"}));
+    a.download="actividad-metalurgica-"+A.periodo+".csv"; a.click();
+  };
+}).catch(e=>{ $(".act").insertAdjacentHTML("beforeend",'<p class="note">No se pudieron cargar los datos del tablero.</p>'); console.error(e); });
+</script>
+</body>
+</html>

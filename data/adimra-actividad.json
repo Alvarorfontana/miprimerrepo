@@ -1,0 +1,45 @@
+{
+ "fuente": "ADIMRA, Departamento de Estudios Económicos, informe de actividad metalúrgica (vía prensa)",
+ "periodo": "2026-10",
+ "publicado": "2026-11-23",
+ "resumen": {
+  "interanual": -2.1,
+  "mensual": 0.8,
+  "acumulado": -5.0,
+  "capacidad": 41.8,
+  "capacidad_dif_pp": -2.5,
+  "empleo_interanual": -1.1
+ },
+ "ramas": [
+  ["Fundición", 4.6],
+  ["Equipos y aparatos eléctricos", 4.2],
+  ["Otros productos de metal", -1.4],
+  ["Autopartes", -2.3],
+  ["Carrocerías y remolques", -2.4],
+  ["Equipamiento médico", -4.5],
+  ["Maquinaria agrícola", -4.5],
+  ["Bienes de capital", -9.2]
+ ],
+ "cadenas": [
+  ["Alimentos y bebidas", 3.2],
+  ["Energía eléctrica", 2.8],
+  ["Consumo final", -1.1],
+  ["Automotriz", -1.5],
+  ["Petróleo y gas", -3.5],
+  ["Agroindustria", -3.6],
+  ["Minería", -4.1],
+  ["Construcción", -4.3]
+ ],
+ "expectativas": { "mantener": 46.0, "baja": 28.7 },
+ "base_baja_octubre_2025": { "Fundición": -12.7, "Equipos y aparatos eléctricos": -8.6 },
+ "bienes_capital_meses_seguidos_de_caida": 18,
+ "industria_total": { "fuente": "INDEC, IPI manufacturero", "interanual": -2.7, "acumulado": -2.6 },
+ "uci_metalmecanica_indec": { "octubre_2026": 43.6, "octubre_2025": 48.2 },
+ "urls": [
+  "https://perfil.com/economia/crisis-metalurgica-con-una-caida-acumulada-del-5-y-casi-el-60-de-las-fabricas-sin-utilizar-a40-awVSR6q7kE9I",
+  "https://www.diariopanorama.com/noticia/573915/industria-metalurgica-acumula-caida-5porciento-ano-sigue-sin-recuperarse",
+  "https://www.conclusion.com.ar/politica/economia/la-actividad-metalurgica-volvio-registrar-un-derrumbe-en-octubre-y-santa-fe-arrojo-los-peores-datos/11/2026/",
+  "https://mdzol.com/economia/2026/12/9/la-industria-cayo-27-en-octubre-y-acumulo-una-baja-de-26-en-el-ano-2001080.html",
+  "https://www.ellitoral.com/economia/indec-capacidadinstalada-industriaargentina-actividad-fabril-ahora-hoy-argentina_0_1HLAoTV2Cp.html"
+ ]
+}
