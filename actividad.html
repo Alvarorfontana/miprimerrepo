@@ -154,7 +154,7 @@ Promise.all([get("data/adimra-actividad.json"),get("data/indicadores.json"),get(
   const R=A.resumen, per=mesTxt(A.periodo), ym=A.periodo.split("-")[0];
   const prevYear=(+ym-1);
   $("#period").textContent=per;
-  $("#fuente").textContent="Fuente: Observatorio MIDTM. Datos originales: ADIMRA (Departamento de Estudios Económicos, informe publicado el "+A.publicado.split("-").reverse().join("/")+"). Período: "+per+" y acumulado enero-"+MES[+A.periodo.split("-")[1]-1]+" de "+ym+".";
+  $("#fuente").innerHTML="Fuente: <a href=\"https://uomproyect.vercel.app/actividad\">Observatorio MIDTM</a>. Datos originales: <a href=\""+A.urls[0]+"\" target=\"_blank\" rel=\"noopener\">ADIMRA</a> (Departamento de Estudios Económicos, informe publicado el "+A.publicado.split("-").reverse().join("/")+"). Período: "+per+" y acumulado enero-"+MES[+A.periodo.split("-")[1]-1]+" de "+ym+".";
 
   /* KPIs */
   const kp=[
