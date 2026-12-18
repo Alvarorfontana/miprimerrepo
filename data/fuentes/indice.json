@@ -7,6 +7,26 @@
    "pagina": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales",
    "archivos": [
     {
+     "archivo": "data/fuentes/oede-provincial/provinciales_serie_empleo_trimestral_2dig_8.xlsx",
+     "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_2dig_8.xlsx",
+     "mb": 1.86
+    },
+    {
+     "archivo": "data/fuentes/oede-provincial/provinciales_serie_empleo_trimestral_4dig_9.xlsx",
+     "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_4dig_9.xlsx",
+     "mb": 4.47
+    },
+    {
+     "archivo": "data/fuentes/oede-provincial/provinciales_serie_remuneraciones_mensual_4dig_9.xlsx",
+     "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_remuneraciones_mensual_4dig_9.xlsx",
+     "mb": 25.49
+    },
+    {
+     "archivo": "data/fuentes/oede-provincial/provinciales_serie_empresas3_2.xlsx",
+     "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empresas3_2.xlsx",
+     "mb": 1.2
+    },
+    {
      "archivo": "data/fuentes/oede-provincial/provinciales_serie_empresas2_2.xlsx",
      "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empresas2_2.xlsx",
      "mb": 0.57

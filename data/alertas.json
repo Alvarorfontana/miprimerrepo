@@ -75,6 +75,19 @@
   },
   {
    "fecha": "2026-12-18",
+   "provincia": "Córdoba",
+   "nivel": "alta",
+   "tema": "Índice de riesgo",
+   "ambito": "Córdoba",
+   "variable": "Índice ponderado",
+   "periodo": "2026T1",
+   "valor": 63,
+   "titulo": "Córdoba: índice de riesgo 63/100",
+   "detalle": "Pesa sobre todo: despidos, suspensiones y cierres en planta y peso de ramas cuya producción cae.",
+   "fuente": "MIDTM (ponderado)"
+  },
+  {
+   "fecha": "2026-12-18",
    "provincia": "Misiones",
    "nivel": "alta",
    "tema": "Índice de riesgo",
@@ -166,14 +179,14 @@
   },
   {
    "fecha": "2026-12-18",
-   "provincia": "Santa Fe",
+   "provincia": "Córdoba",
    "nivel": "alta",
    "tema": "Producción",
-   "ambito": "Santa Fe",
+   "ambito": "Córdoba",
    "variable": "Actividad ADIMRA provincial",
-   "periodo": "2026-10",
-   "valor": -5.6,
-   "titulo": "Santa Fe: la actividad metalúrgica cae 5,6% interanual",
+   "periodo": "2026-11",
+   "valor": -6.5,
+   "titulo": "Córdoba: la actividad metalúrgica cae 6,5% interanual",
    "detalle": "",
    "fuente": "ADIMRA"
   },
@@ -1017,27 +1030,14 @@
   },
   {
    "fecha": "2026-12-18",
-   "provincia": "Córdoba",
-   "nivel": "media",
-   "tema": "Índice de riesgo",
-   "ambito": "Córdoba",
-   "variable": "Índice ponderado",
-   "periodo": "2026T1",
-   "valor": 57,
-   "titulo": "Córdoba: índice de riesgo 57/100",
-   "detalle": "Pesa sobre todo: despidos, suspensiones y cierres en planta y peso de ramas cuya producción cae.",
-   "fuente": "MIDTM (ponderado)"
-  },
-  {
-   "fecha": "2026-12-18",
    "provincia": "Buenos Aires",
    "nivel": "media",
    "tema": "Índice de riesgo",
    "ambito": "Partidos del GBA",
    "variable": "Índice ponderado",
    "periodo": "2026T1",
-   "valor": 52,
-   "titulo": "Partidos del GBA: índice de riesgo 52/100",
+   "valor": 53,
+   "titulo": "Partidos del GBA: índice de riesgo 53/100",
    "detalle": "Pesa sobre todo: caída del empleo en el último año y trimestres seguidos en baja.",
    "fuente": "MIDTM (ponderado)"
   },
@@ -1049,8 +1049,8 @@
    "ambito": "Resto de Buenos Aires",
    "variable": "Índice ponderado",
    "periodo": "2026T1",
-   "valor": 50,
-   "titulo": "Resto de Buenos Aires: índice de riesgo 50/100",
+   "valor": 51,
+   "titulo": "Resto de Buenos Aires: índice de riesgo 51/100",
    "detalle": "Pesa sobre todo: caída del empleo en el último año y trimestres seguidos en baja.",
    "fuente": "MIDTM (ponderado)"
   },
@@ -1121,6 +1121,19 @@
   },
   {
    "fecha": "2026-12-18",
+   "provincia": "Entre Ríos",
+   "nivel": "media",
+   "tema": "Producción",
+   "ambito": "Entre Ríos",
+   "variable": "Actividad ADIMRA provincial",
+   "periodo": "2026-11",
+   "valor": -4.3,
+   "titulo": "Entre Ríos: la actividad metalúrgica cae 4,3% interanual",
+   "detalle": "",
+   "fuente": "ADIMRA"
+  },
+  {
+   "fecha": "2026-12-18",
    "provincia": null,
    "nivel": "media",
    "tema": "Producción",
@@ -1131,19 +1144,6 @@
    "titulo": "Productos de metal: la producción cae 4,0% interanual",
    "detalle": "Lleva 3 meses seguidos por debajo del año anterior.",
    "fuente": "INDEC"
-  },
-  {
-   "fecha": "2026-12-18",
-   "provincia": "Entre Ríos",
-   "nivel": "media",
-   "tema": "Producción",
-   "ambito": "Entre Ríos",
-   "variable": "Actividad ADIMRA provincial",
-   "periodo": "2026-10",
-   "valor": -3.7,
-   "titulo": "Entre Ríos: la actividad metalúrgica cae 3,7% interanual",
-   "detalle": "",
-   "fuente": "ADIMRA"
   },
   {
    "fecha": "2026-12-18",
@@ -1217,9 +1217,9 @@
    "tema": "Capacidad instalada",
    "ambito": "Nacional",
    "variable": "Capacidad Metalúrgica (ADIMRA)",
-   "periodo": "2026-10",
-   "valor": 41.8,
-   "titulo": "Metalúrgica (ADIMRA): 41,8% de la capacidad en uso",
+   "periodo": "2026-11",
+   "valor": 42.4,
+   "titulo": "Metalúrgica (ADIMRA): 42,4% de la capacidad en uso",
    "detalle": "",
    "fuente": "ADIMRA"
   },
@@ -2286,6 +2286,43 @@
    }
   },
   {
+   "area": "Córdoba",
+   "provincia": "Córdoba",
+   "puntaje": 63,
+   "nivel": "alta",
+   "empleo": 33130,
+   "componentes": {
+    "empleo_interanual": {
+     "valor": -2.3,
+     "puntos": 36
+    },
+    "empleo_acumulado": {
+     "valor": -7.9,
+     "puntos": 58
+    },
+    "tendencia": {
+     "valor": 2,
+     "puntos": 50
+    },
+    "exposicion_ramas": {
+     "valor": 10.9,
+     "puntos": 73
+    },
+    "hechos_planta": {
+     "valor": 12,
+     "puntos": 100
+    },
+    "actividad_adimra": {
+     "valor": -6.5,
+     "puntos": 85
+    },
+    "cierre_empresas": {
+     "valor": -2.8,
+     "puntos": 54
+    }
+   }
+  },
+  {
    "area": "Misiones",
    "provincia": "Misiones",
    "puntaje": 61,
@@ -2399,7 +2436,7 @@
   {
    "area": "Partidos del GBA",
    "provincia": "Buenos Aires",
-   "puntaje": 52,
+   "puntaje": 53,
    "nivel": "media",
    "empleo": 87913,
    "componentes": {
@@ -2424,8 +2461,8 @@
      "puntos": 13
     },
     "actividad_adimra": {
-     "valor": -1.7,
-     "puntos": 37
+     "valor": -2.5,
+     "puntos": 45
     },
     "cierre_empresas": {
      "valor": -1.8,
@@ -2436,7 +2473,7 @@
   {
    "area": "Resto de Buenos Aires",
    "provincia": "Buenos Aires",
-   "puntaje": 50,
+   "puntaje": 51,
    "nivel": "media",
    "empleo": 43983,
    "componentes": {
@@ -2461,8 +2498,8 @@
      "puntos": 26
     },
     "actividad_adimra": {
-     "valor": -1.7,
-     "puntos": 37
+     "valor": -2.5,
+     "puntos": 45
     },
     "cierre_empresas": {
      "valor": -2.1,
@@ -2683,8 +2720,8 @@
      "puntos": 0
     },
     "actividad_adimra": {
-     "valor": -0.4,
-     "puntos": 24
+     "valor": 0.5,
+     "puntos": 15
     },
     "cierre_empresas": {
      "valor": -1.2,
@@ -2695,7 +2732,7 @@
   {
    "area": "Santa Fe",
    "provincia": "Santa Fe",
-   "puntaje": 36,
+   "puntaje": 32,
    "nivel": "baja",
    "empleo": 50770,
    "componentes": {
@@ -2720,8 +2757,8 @@
      "puntos": 0
     },
     "actividad_adimra": {
-     "valor": -5.6,
-     "puntos": 76
+     "valor": -1.3,
+     "puntos": 33
     },
     "cierre_empresas": {
      "valor": -2.3,
@@ -2794,8 +2831,8 @@
      "puntos": 0
     },
     "actividad_adimra": {
-     "valor": -3.7,
-     "puntos": 57
+     "valor": -4.3,
+     "puntos": 63
     },
     "cierre_empresas": {
      "valor": -1,

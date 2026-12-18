@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-18T15:11:57.160Z",
+ "fecha": "2026-12-18T15:18:10.709Z",
  "comex_home": {
   "status": 200
  },
@@ -50,11 +50,11 @@
  ],
  "adimra": {
   "status": 403,
-  "muestra": "Forbidden\n\nForbidden\ncle1::whfct-1797606724552-2e3f784f0c94"
+  "muestra": "Forbidden\n\nForbidden\nsfo1::6f9xx-1797607101569-2c34d16419bf"
  },
  "adimra2": {
   "status": 403,
-  "muestra": "Forbidden\n\nForbidden\ncle1::9clk2-1797606724981-976af289ec16"
+  "muestra": "Forbidden\n\nForbidden\nsfo1::2ztnv-1797607102371-3974f47f8a3f"
  },
  "adimra_home_pdfs": [],
  "adimra_home_links": [
