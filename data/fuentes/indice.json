@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-18",
  "fuentes": [
   {
    "clave": "oede-provincial",
@@ -7,59 +7,40 @@
    "pagina": "https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales",
    "archivos": [
     {
-     "archivo": "data/fuentes/oede-provincial/provinciales_serie_empleo_trimestral_2dig_7.xlsx",
-     "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_2dig_7.xlsx",
-     "mb": 1.54
-    },
-    {
-     "archivo": "data/fuentes/oede-provincial/provinciales_serie_empleo_trimestral_4dig_8.xlsx",
-     "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_4dig_8.xlsx",
-     "mb": 4.44
-    },
-    {
-     "archivo": "data/fuentes/oede-provincial/provinciales_serie_remuneraciones_mensual_4dig_8.xlsx",
-     "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_remuneraciones_mensual_4dig_8.xlsx",
-     "mb": 25.28
-    },
-    {
-     "archivo": "data/fuentes/oede-provincial/provinciales_serie_empresas3_2.xlsx",
-     "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empresas3_2.xlsx",
-     "mb": 1.2
-    },
-    {
      "archivo": "data/fuentes/oede-provincial/provinciales_serie_empresas2_2.xlsx",
      "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empresas2_2.xlsx",
      "mb": 0.57
-    },
-    {
-     "archivo": "data/fuentes/oede-provincial/departamento_series_empleo_y_salarios_mensual_sector_2.csv",
-     "url": "https://www.argentina.gob.ar/sites/default/files/departamento_series_empleo_y_salarios_mensual_sector_2.csv",
-     "mb": 22.33
     }
    ],
-   "errores": []
+   "errores": [
+    "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_2dig_8.xlsx: HTTP 503",
+    "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_4dig_9.xlsx: HTTP 503",
+    "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_remuneraciones_mensual_4dig_9.xlsx: HTTP 503",
+    "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empresas3_2.xlsx: HTTP 503",
+    "https://www.argentina.gob.ar/sites/default/files/departamento_series_empleo_y_salarios_mensual_sector_2.csv: HTTP 503"
+   ]
   },
   {
    "clave": "conflictividad",
    "nombre": "Ministerio de Capital Humano · Evolución mensual de la conflictividad laboral",
    "pagina": "https://www.argentina.gob.ar/node/142148",
-   "archivos": [
-    {
-     "archivo": "data/fuentes/conflictividad/evolucion_mensual_de_la_conflictividad_laboral._datos_a_marzo_2026_0.xlsx",
-     "url": "https://www.argentina.gob.ar/sites/default/files/evolucion_mensual_de_la_conflictividad_laboral._datos_a_marzo_2026_0.xlsx",
-     "mb": 1.06
-    }
-   ],
-   "errores": []
+   "archivos": [],
+   "errores": [
+    "No se encontraron archivos que coincidan en la página"
+   ]
   },
   {
    "clave": "eil",
    "nombre": "Encuesta de Indicadores Laborales (EIL) · altas, bajas y expectativas por rama",
    "pagina": "https://www.argentina.gob.ar/trabajo/estadisticas/encuesta-de-indicadores-laborales",
-   "archivos": [],
-   "errores": [
-    "https://back.argentina.gob.ar/sites/default/files/eil_2609_estadisticas.xlsx: HTTP 403"
-   ]
+   "archivos": [
+    {
+     "archivo": "data/fuentes/eil/eil_2610_estadisticas.xlsx",
+     "url": "https://www.argentina.gob.ar/sites/default/files/eil_2610_estadisticas.xlsx",
+     "mb": 13.98
+    }
+   ],
+   "errores": []
   },
   {
    "clave": "sipa",
@@ -67,9 +48,9 @@
    "pagina": "https://www.argentina.gob.ar/trabajo/estadisticas/situacion-y-evolucion-del-trabajo-registrado",
    "archivos": [
     {
-     "archivo": "data/fuentes/sipa/trabajoregistrado_2608_estadisticas.xlsx",
-     "url": "https://www.argentina.gob.ar/sites/default/files/trabajoregistrado_2608_estadisticas.xlsx",
-     "mb": 29.43
+     "archivo": "data/fuentes/sipa/trabajoregistrado_2609_estadisticas.xlsx",
+     "url": "https://www.argentina.gob.ar/sites/default/files/trabajoregistrado_2609_estadisticas.xlsx",
+     "mb": 29.52
     }
    ],
    "errores": []
@@ -80,8 +61,8 @@
    "pagina": "https://www.indec.gob.ar/Nivel4/Tema/3/6/15",
    "archivos": [
     {
-     "archivo": "data/fuentes/indec-capacidad/sh_capacidad_11_26.xls",
-     "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_capacidad_11_26.xls",
+     "archivo": "data/fuentes/indec-capacidad/sh_capacidad_12_26.xls",
+     "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_capacidad_12_26.xls",
      "mb": 0.06
     }
    ],
@@ -95,7 +76,7 @@
     {
      "archivo": "data/fuentes/indec-ipi/sh_ipi_manufacturero_2026.xls",
      "url": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_ipi_manufacturero_2026.xls",
-     "mb": 1.01
+     "mb": 1.11
     }
    ],
    "errores": []

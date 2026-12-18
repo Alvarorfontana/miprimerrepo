@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-05T20:36:03.130Z",
+ "fecha": "2026-12-18T15:11:57.160Z",
  "comex_home": {
   "status": 200
  },
@@ -50,22 +50,24 @@
  ],
  "adimra": {
   "status": 403,
-  "muestra": "Forbidden\n\nForbidden\nsfo1::rg6sw-1796502974256-f44a5438d522"
+  "muestra": "Forbidden\n\nForbidden\ncle1::whfct-1797606724552-2e3f784f0c94"
  },
  "adimra2": {
   "status": 403,
-  "muestra": "Forbidden\n\nForbidden\nsfo1::49snk-1796502974953-1d6612a7eea5"
+  "muestra": "Forbidden\n\nForbidden\ncle1::9clk2-1797606724981-976af289ec16"
  },
  "adimra_home_pdfs": [],
  "adimra_home_links": [
-  "href=\"/informes-y-comunicados\""
+  "href=\"/informes-y-comunicados\"",
+  "href=\"/estudios\"",
+  "href=\"/estudios/tableros\""
  ],
  "badata": {
   "industria": [
    {
     "id": "inspectores-trabajo-industria-comercio",
     "titulo": "Inspectores de Trabajo, Industria y Comercio",
-    "actualizado": "2026-11-25T18:59:49.122690",
+    "actualizado": "2026-12-17T14:06:44.836295",
     "recursos": [
      {
       "nombre": "Inspectores de desarrollo económico",
@@ -82,7 +84,7 @@
    {
     "id": "empresas-audiovisuales",
     "titulo": "Empresas Audiovisuales",
-    "actualizado": "2026-11-25T18:54:34.019171",
+    "actualizado": "2026-12-18T12:35:45.442714",
     "recursos": [
      {
       "nombre": "Empresas Audiovisuales (SHP)",
@@ -106,7 +108,7 @@
    {
     "id": "habilitaciones-aprobadas",
     "titulo": "Habilitaciones Aprobadas.",
-    "actualizado": "2026-11-25T18:59:34.487992",
+    "actualizado": "2026-12-17T14:49:47.012829",
     "recursos": [
      {
       "nombre": "Habilitaciones 2024 (XLSX)",
@@ -143,7 +145,7 @@
    {
     "id": "empresas-seguridad-privada-habilitadas",
     "titulo": "Empresas de Seguridad Privada Habilitadas",
-    "actualizado": "2026-11-25T19:01:12.083159",
+    "actualizado": "2026-12-09T18:36:21.088430",
     "recursos": [
      {
       "nombre": "Empresas de Seguridad Privada Habilitadas (CSV)",
@@ -160,7 +162,7 @@
    {
     "id": "empresas-limpieza-tanques-agua",
     "titulo": "Empresas de limpieza de tanques de agua.",
-    "actualizado": "2026-11-25T19:01:24.469376",
+    "actualizado": "2026-12-09T18:36:18.767339",
     "recursos": [
      {
       "nombre": "Empresas habilitadas (CSV)",
@@ -204,7 +206,7 @@
    {
     "id": "inspectores-verificadores-agc",
     "titulo": "Inspectores de la AGC",
-    "actualizado": "2026-11-25T18:59:24.282915",
+    "actualizado": "2026-12-17T14:05:38.592988",
     "recursos": [
      {
       "nombre": "Inspectores y Verificadores AGC (CSV)",
@@ -219,26 +221,9 @@
     ]
    },
    {
-    "id": "productoras-eventos-masivos",
-    "titulo": "Productoras de Eventos Masivos",
-    "actualizado": "2026-11-25T18:59:38.816674",
-    "recursos": [
-     {
-      "nombre": "Productoras de Eventos Masivos (XLSX)",
-      "formato": "XLSX",
-      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/agencia-gubernamental-de-control/productoras-eventos-masivos/productoras-de-eventos-masivos.xlsx"
-     },
-     {
-      "nombre": "Productoras de Eventos Masivos (CSV)",
-      "formato": "CSV",
-      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/agencia-gubernamental-de-control/productoras-eventos-masivos/productoras-de-eventos-masivos.csv"
-     }
-    ]
-   },
-   {
     "id": "inspectores-verificadores-ambiente-espacio-publico",
     "titulo": "Inspectores y verificadores de Espacio Público e Higiene Urbana",
-    "actualizado": "2026-11-25T18:55:58.652651",
+    "actualizado": "2026-12-09T18:36:55.810017",
     "recursos": [
      {
       "nombre": "Inspectores y verificadores de Espacio Público e Higiene Urbana",
@@ -253,9 +238,26 @@
     ]
    },
    {
+    "id": "productoras-eventos-masivos",
+    "titulo": "Productoras de Eventos Masivos",
+    "actualizado": "2026-12-17T14:06:32.546395",
+    "recursos": [
+     {
+      "nombre": "Productoras de Eventos Masivos (XLSX)",
+      "formato": "XLSX",
+      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/agencia-gubernamental-de-control/productoras-eventos-masivos/productoras-de-eventos-masivos.xlsx"
+     },
+     {
+      "nombre": "Productoras de Eventos Masivos (CSV)",
+      "formato": "CSV",
+      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/agencia-gubernamental-de-control/productoras-eventos-masivos/productoras-de-eventos-masivos.csv"
+     }
+    ]
+   },
+   {
     "id": "registro-fabricantes-reparadores-recargadores-extintores",
     "titulo": "Registro de Fabricantes, Reparadores y Recargadores de Extintores.",
-    "actualizado": "2026-12-04T13:56:35.861470",
+    "actualizado": "2026-12-17T13:57:16.231855",
     "recursos": [
      {
       "nombre": "Registro de Fabricantes, Reparadores y Recargadores de Extintores (XLSX)",
@@ -272,7 +274,7 @@
    {
     "id": "fabric-rep-instal-mant-inst-fijas-contra-incendios",
     "titulo": "Fabricantes, Reparadores, Instaladores y Mantenedores de Instalaciones Fijas contra Incendios.",
-    "actualizado": "2026-12-04T13:55:33.634030",
+    "actualizado": "2026-12-17T13:57:13.503082",
     "recursos": [
      {
       "nombre": "Fabricantes, reparadores, mantenedores e instaladores - Instalaciones Fijas Contra Incendios (XLSX)",
@@ -289,7 +291,7 @@
    {
     "id": "licencias-conducir",
     "titulo": "Licencias de conducir",
-    "actualizado": "2026-11-25T18:53:25.169117",
+    "actualizado": "2026-12-17T14:06:37.235479",
     "recursos": [
      {
       "nombre": "Licencias de conducir",
@@ -351,7 +353,7 @@
    {
     "id": "establecimientos-educativos",
     "titulo": "Establecimientos Educativos",
-    "actualizado": "2026-12-02T17:40:15.735611",
+    "actualizado": "2026-12-17T13:59:36.748459",
     "recursos": [
      {
       "nombre": "Establecimientos Educativos (XLSX)",
@@ -388,7 +390,7 @@
    {
     "id": "oferta-establecimientos-gastronomicos",
     "titulo": "Oferta y Establecimientos gastronómicos",
-    "actualizado": "2026-11-25T18:54:38.317356",
+    "actualizado": "2026-12-09T18:37:10.863509",
     "recursos": [
      {
       "nombre": "Oferta gastronómica (XLSX)",
@@ -425,7 +427,7 @@
    {
     "id": "habilitaciones-aprobadas",
     "titulo": "Habilitaciones Aprobadas.",
-    "actualizado": "2026-11-25T18:59:34.487992",
+    "actualizado": "2026-12-17T14:49:47.012829",
     "recursos": [
      {
       "nombre": "Habilitaciones 2024 (XLSX)",
@@ -462,7 +464,7 @@
    {
     "id": "elecciones-2015",
     "titulo": "Elecciones 2015",
-    "actualizado": "2026-11-25T18:59:54.536068",
+    "actualizado": "2026-12-09T18:36:23.853829",
     "recursos": [
      {
       "nombre": "Circuitos Electorales (SHP)",
@@ -499,7 +501,7 @@
    {
     "id": "elecciones-2021",
     "titulo": "Elecciones 2021",
-    "actualizado": "2026-11-25T18:59:58.718722",
+    "actualizado": "2026-12-09T18:36:22.694951",
     "recursos": [
      {
       "nombre": "Establecimientos 2021 (XLSX)",
@@ -536,7 +538,7 @@
    {
     "id": "colonias-de-verano",
     "titulo": "Colonias de Verano",
-    "actualizado": "2026-04-21T18:28:09.086086",
+    "actualizado": "2026-12-09T18:37:43.827777",
     "recursos": [
      {
       "nombre": "Colonias de Verano (CSV)",
@@ -563,7 +565,7 @@
    {
     "id": "asistencia-escolar",
     "titulo": "Asistencia escolar.",
-    "actualizado": "2026-11-25T18:40:18.558387",
+    "actualizado": "2026-12-09T18:37:37.618757",
     "recursos": [
      {
       "nombre": "Condición de asistencia escolar de 3 a 24 años (CSV)",
@@ -600,7 +602,7 @@
    {
     "id": "elecciones-2013",
     "titulo": "Elecciones 2013",
-    "actualizado": "2026-11-25T18:59:53.146026",
+    "actualizado": "2026-12-09T18:36:24.713241",
     "recursos": [
      {
       "nombre": "2013 Código Elecciones (CSV)",
@@ -637,7 +639,7 @@
    {
     "id": "elecciones-2023",
     "titulo": "Elecciones 2023",
-    "actualizado": "2026-11-25T19:00:00.122556",
+    "actualizado": "2026-12-09T18:36:22.698957",
     "recursos": [
      {
       "nombre": "Establecimientos elecciones 2023 (XLSX)",
@@ -674,7 +676,7 @@
    {
     "id": "centros-de-accion-familiar",
     "titulo": "Centros de Acción Familiar",
-    "actualizado": "2026-12-01T13:52:41.446668",
+    "actualizado": "2026-12-17T14:02:04.910371",
     "recursos": [
      {
       "nombre": "Centros de acción familiar (CSV)",
@@ -701,7 +703,7 @@
    {
     "id": "casas-ninas-ninos-adolescentes",
     "titulo": "Casas de Niñas, Niños y Adolescentes.",
-    "actualizado": "2026-11-25T18:55:19.527269",
+    "actualizado": "2026-12-09T18:37:00.690254",
     "recursos": [
      {
       "nombre": "Casas de Niñas, Niños y Adolescentes (SHP)",
@@ -728,7 +730,7 @@
    {
     "id": "hogares-paradores",
     "titulo": "Hogares y Paradores",
-    "actualizado": "2026-11-25T18:55:37.373300",
+    "actualizado": "2026-12-17T14:06:44.322656",
     "recursos": [
      {
       "nombre": "Personas alojadas en hogares y paradores (XLSX)",
@@ -765,7 +767,7 @@
    {
     "id": "nacimientos",
     "titulo": "Nacimientos.",
-    "actualizado": "2026-11-25T18:51:36.276318",
+    "actualizado": "2026-12-17T14:06:13.045449",
     "recursos": [
      {
       "nombre": "Nacidos vivos según situación de convivencia (XLSX)",
@@ -802,7 +804,7 @@
    {
     "id": "educacion-sexual-integral",
     "titulo": "Educación Sexual Integral (ESI)",
-    "actualizado": "2026-11-25T18:55:48.611898",
+    "actualizado": "2026-12-09T18:36:58.011081",
     "recursos": [
      {
       "nombre": "",
@@ -837,29 +839,39 @@
     ]
    },
    {
-    "id": "permisos-uso-espacio-publico-area-gastronomica",
-    "titulo": "Permisos Uso Espacio Público - Área gastronómica.",
-    "actualizado": "2026-12-04T18:38:39.377928",
+    "id": "estructura-demografica",
+    "titulo": "Estructura demográfica",
+    "actualizado": "2026-12-09T18:37:33.971408",
     "recursos": [
      {
-      "nombre": "Permisos de Uso del Espacio Público -Histórico (XLSX)",
-      "formato": "XLSX",
-      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/permisos-uso-espacio-publico-area-gastronomica/permisos-uso-espacio-publico-gastronomicos.xlsx"
-     },
-     {
-      "nombre": "Permisos de Uso del Espacio Público - Histórico (CSV)",
+      "nombre": "Estructura demográfica según asistencia a establecimientos educativos",
       "formato": "CSV",
-      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/permisos-uso-espacio-publico-area-gastronomica/permisos-uso-espacio-publico-gastronomicos.csv"
+      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/estructura-demografica/est_cond_asis_edad__annio__sexo_asis_limpio.csv"
      },
      {
-      "nombre": "Permisos de uso de espacio público y decks (XLSX)",
-      "formato": "XLSX",
-      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/permisos-uso-espacio-publico-area-gastronomica/areas_gastronomicas_decks.xlsx"
-     },
-     {
-      "nombre": "Permisos de uso de espacio público y decks (CSV)",
+      "nombre": "Indice de feminidad",
       "formato": "CSV",
-      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/atencion-ciudadana/permisos-uso-espacio-publico-area-gastronomica/areas_gastronomicas_decks.csv"
+      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/estructura-demografica/ind_fem_annio__l_nac__g_edad_limpio.csv"
+     },
+     {
+      "nombre": "Indice de masculinidad",
+      "formato": "CSV",
+      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/estructura-demografica/ind_masc_annio__l_nac__g_edad_limpio.csv"
+     },
+     {
+      "nombre": "Estructura poblacional según grandes grupos de edad",
+      "formato": "CSV",
+      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/direccion-general-de-estadisticas-y-censos/estructura-demografica/est_pob_sexo__annio__g_edad_limpio.csv"
+     },
+     {
+      "nombre": "Cantidad de población según barrio",
+      "formato": "CSV",
+      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/barrios/caba_pob_barrios_2010.csv"
+     },
+     {
+      "nombre": "Cantidad de Población por Comuna",
+      "formato": "CSV",
+      "url": "https://cdn.buenosaires.gob.ar/datosabiertos/datasets/comunas/gcba_pob_comunas_17.csv"
      }
     ]
    }
