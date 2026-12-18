@@ -90,7 +90,7 @@
       <h2>Empleo y expectativas</h2>
       <div class="d" id="empPer"></div>
       <div class="big neg" id="emp"></div>
-      <div class="note" style="margin-top:0">Empleo del sector, interanual. Sin cambios frente al mes anterior.</div>
+      <div class="note" style="margin-top:0" id="empNote">Empleo del sector, interanual.</div>
       <div class="cap"><i class="u" id="e1"></i><i class="r" id="e2"></i></div>
       <div class="caplab"><span id="e1l"></span><span id="e2l"></span></div>
       <div class="note">Proyección de las empresas para el próximo trimestre: mantener la producción o nueva baja. El resto no está detallado en el informe.</div>
@@ -174,25 +174,29 @@ Promise.all([get("data/adimra-actividad.json"),get("data/indicadores.json"),get(
   const cu=R.capacidad, co=+(100-cu).toFixed(1);
   $("#capPer").textContent=per;
   $("#capUl").textContent="En uso: "+fmt(cu)+" %"; $("#capOl").textContent="Sin usar: "+fmt(co)+" %";
-  $("#capNote").textContent="Es el nivel más bajo para un mes de octubre desde 2016 ("+fmt(R.capacidad_dif_pp)+" puntos frente a octubre de "+prevYear+").";
+  const mN=MES[+A.periodo.split("-")[1]-1];
+  $("#capNote").textContent=(R.capacidad_record_desde?"Es el nivel más bajo para un mes de "+mN+" desde "+R.capacidad_record_desde+" (":"(")+fmt(R.capacidad_dif_pp)+" puntos frente a "+mN+" de "+prevYear+").";
+  if(R.empleo_mensual!=null) $("#empNote").textContent="Empleo del sector, interanual. Frente al mes anterior: "+sg(R.empleo_mensual)+".";
   $("#empPer").textContent="Empleo: "+per+" · Expectativas: próximo trimestre";
   $("#emp").textContent=fmt(R.empleo_interanual)+" %";
-  $("#e1l").textContent="Mantener: "+fmt(A.expectativas.mantener)+" %"; $("#e2l").textContent="Nueva baja: "+fmt(A.expectativas.baja)+" %";
+  const EX=A.expectativas, exM=EX.mantener==null?0:EX.mantener;
+  $("#e1l").textContent=EX.mantener==null?"":"Mantener: "+fmt(EX.mantener)+" %"; $("#e2l").textContent="Nueva baja: "+fmt(EX.baja)+" %";
   onVisible($("#capU"),()=>{$("#capU").style.width=cu+"%";$("#capO").style.width=co+"%";});
-  onVisible($("#e1"),()=>{$("#e1").style.width=A.expectativas.mantener+"%";$("#e2").style.width=A.expectativas.baja+"%";});
+  onVisible($("#e1"),()=>{$("#e1").style.width=exM+"%";$("#e2").style.width=EX.baja+"%";});
 
   /* Comparación con la industria total */
-  const IT=A.industria_total;
-  $("#compNote").textContent="Industria total según el INDEC ("+IT.fuente+").";
+  const IT=A.industria_total, mI=IT.periodo?MES[+IT.periodo.split("-")[1]-1]:mN, mIc=mI.slice(0,3);
+  const mtI=IT.metal_interanual??R.interanual, mtA=IT.metal_acumulado??R.acumulado;
+  $("#compNote").textContent="Industria total según el INDEC ("+IT.fuente+"), "+mI+" de "+(IT.periodo||A.periodo).split("-")[0]+"."+(IT.periodo&&IT.periodo!==A.periodo?" El INDEC todavía no publicó "+mN+"; la metalúrgica se muestra con el dato de ADIMRA de "+mI+".":"");
   onVisible($("#comp"),()=>{
     mk("comp",{
       grid:{left:8,right:8,top:34,bottom:8,containLabel:true},
       legend:{top:0,textStyle:{color:C.tx2},icon:"roundRect"},
       tooltip:Object.assign({trigger:"axis",valueFormatter:x=>sg(x)},tipStyle),
-      xAxis:{type:"category",data:["Interanual (octubre)","Acumulado (ene-oct)"],position:"bottom",axisLine:{onZero:false,lineStyle:{color:C.grid}},axisTick:{show:false},axisLabel:{color:C.tx2,fontSize:11}},
+      xAxis:{type:"category",data:["Interanual ("+mI+")","Acumulado (ene-"+mIc+")"],position:"bottom",axisLine:{onZero:false,lineStyle:{color:C.grid}},axisTick:{show:false},axisLabel:{color:C.tx2,fontSize:11}},
       yAxis:{type:"value",axisLabel:{show:false},splitLine:{lineStyle:{color:C.grid}},max:0,min:x=>Math.floor(x.min*1.35)},
       series:[
-        {name:"Metalúrgica",type:"bar",data:[R.interanual,R.acumulado],itemStyle:{color:C.pos,borderRadius:[0,0,4,4]},barMaxWidth:28,label:{show:true,position:"bottom",color:C.tx,formatter:p=>fmt(p.value)+" %"}},
+        {name:"Metalúrgica",type:"bar",data:[mtI,mtA],itemStyle:{color:C.pos,borderRadius:[0,0,4,4]},barMaxWidth:28,label:{show:true,position:"bottom",color:C.tx,formatter:p=>fmt(p.value)+" %"}},
         {name:"Industria total",type:"bar",data:[IT.interanual,IT.acumulado],itemStyle:{color:C.cat2,borderRadius:[0,0,4,4]},barMaxWidth:28,label:{show:true,position:"bottom",color:C.tx,formatter:p=>fmt(p.value)+" %"}}
       ]
     });
@@ -226,11 +230,11 @@ Promise.all([get("data/adimra-actividad.json"),get("data/indicadores.json"),get(
   $("#barDesc").textContent=per[0].toUpperCase()+per.slice(1)+" frente a "+MES[+A.periodo.split("-")[1]-1]+" de "+prevYear+" (%)";
   const pos=a=>a.filter(r=>r[1]>0).map(r=>r[0].toLowerCase()), worst=a=>a.slice().sort((x,y)=>x[1]-y[1])[0];
   const wr=worst(A.ramas), wc=worst(A.cadenas), wp=worst(provs);
-  const bb=A.base_baja_octubre_2025;
+  const bb=A.base_baja||{}, nP=pos(A.ramas).length, nC=pos(A.cadenas).length, cap=A.ramas.find(r=>r[0]==="Bienes de capital");
   const pasos={
-    ramas:`Paso 1 de 3 · Por rama: solo ${pos(A.ramas).join(" y ")} crecieron, y sobre una base muy baja (habían caído ${Object.values(bb).map(x=>fmt(Math.abs(x))+"%").join(" y ")} el año anterior). ${wr[0]} cayó ${fmt(Math.abs(wr[1]))}% y suma ${A.bienes_capital_meses_seguidos_de_caida} meses seguidos de baja.`,
-    cadenas:`Paso 2 de 3 · Por quién compra: ${wc[0].toLowerCase()} (${fmt(wc[1])}%) es el sector comprador que más cayó. Solo ${pos(A.cadenas).join(" y ")} subieron.`,
-    provincias:`Paso 3 de 3 · Por provincia: las ${provs.length} principales provincias metalúrgicas cayeron. ${wp[0]} fue la más afectada (${fmt(wp[1])}%).`
+    ramas:`Paso 1 de 3 · Por rama: ${nP?(nP===1?"solo ":"solo ")+pos(A.ramas).join(" y ")+(nP===1?" creció":" crecieron")+", y sobre una base muy baja (había"+(nP===1?"":"n")+" caído "+Object.values(bb).map(x=>fmt(Math.abs(x))+"%").join(" y ")+" el año anterior). ":"ninguna creció. "}${wr[0]} fue la que más cayó (${fmt(wr[1])}%).${cap?" Bienes de capital suma "+A.bienes_capital_meses_seguidos_de_caida+" meses seguidos de baja.":""}`,
+    cadenas:`Paso 2 de 3 · Por quién compra: ${wc[0].toLowerCase()} (${fmt(wc[1])}%) es el sector comprador que más cayó. ${nC?"Solo "+pos(A.cadenas).join(" y ")+(nC===1?" subió.":" subieron."):"Ninguno subió."}`,
+    provincias:`Paso 3 de 3 · Por provincia: ${provs.filter(p=>p[1]<0).length} de las ${provs.length} principales provincias metalúrgicas cayeron. ${wp[0]} fue la más afectada (${fmt(wp[1])}%).`
   };
   function barsOpt(rows){
     const vals=rows.map(r=>r[1]),mn=Math.min(...vals),mx=Math.max(...vals);

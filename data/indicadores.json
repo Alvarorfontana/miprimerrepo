@@ -55,6 +55,12 @@
      "valor": -2.1,
      "fuente": "Perfil",
      "url": "https://perfil.com/economia/crisis-metalurgica-con-una-caida-acumulada-del-5-y-casi-el-60-de-las-fabricas-sin-utilizar-a40-awVSR6q7kE9I"
+    },
+    {
+     "periodo": "2026-11",
+     "valor": -1.9,
+     "fuente": "Ámbito",
+     "url": "https://www.ambito.com/economia/la-industria-metalurgica-volvio-caer-noviembre-y-acumula-un-desplome-del-47-2026-n6357278"
     }
    ]
   },
@@ -94,6 +100,12 @@
      "valor": 41.8,
      "fuente": "Perfil",
      "url": "https://perfil.com/economia/crisis-metalurgica-con-una-caida-acumulada-del-5-y-casi-el-60-de-las-fabricas-sin-utilizar-a40-awVSR6q7kE9I"
+    },
+    {
+     "periodo": "2026-11",
+     "valor": 42.4,
+     "fuente": "Perfil",
+     "url": "https://www.perfil.com/economia/la-industria-metalurgica-volvio-a-caer-en-noviembre-y-registro-su-peor-nivel-de-capacidad-instalada-en-una-decada-aTv102j1FFQM"
     }
    ]
   },
@@ -253,6 +265,12 @@
      "valor": -1.1,
      "fuente": "Perfil",
      "url": "https://perfil.com/economia/crisis-metalurgica-con-una-caida-acumulada-del-5-y-casi-el-60-de-las-fabricas-sin-utilizar-a40-awVSR6q7kE9I"
+    },
+    {
+     "periodo": "2026-11",
+     "valor": -1.4,
+     "fuente": "MDZ",
+     "url": "https://www.mdzol.com/economia/2026/12/18/la-industria-metalurgica-no-repunta-cayo-19-interanual-en-noviembre-2003071.html"
     }
    ]
   }

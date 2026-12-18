@@ -76,11 +76,37 @@
    "provincia": "Mendoza",
    "periodo": "2026-10",
    "valor": -0.4
+  },
+  {
+   "provincia": "Buenos Aires",
+   "periodo": "2026-11",
+   "valor": -2.5
+  },
+  {
+   "provincia": "Santa Fe",
+   "periodo": "2026-11",
+   "valor": -1.3
+  },
+  {
+   "provincia": "Córdoba",
+   "periodo": "2026-11",
+   "valor": -6.5
+  },
+  {
+   "provincia": "Entre Ríos",
+   "periodo": "2026-11",
+   "valor": -4.3
+  },
+  {
+   "provincia": "Mendoza",
+   "periodo": "2026-11",
+   "valor": 0.5
   }
  ],
  "urls": [
   "https://www.iprofesional.com/negocios/457441-la-actividad-metalurgica-volvio-a-caer-y-las-fabricas-operan-a-menos-del-40",
   "https://www.perfil.com/noticias/economia/actividad-metalurgica-cayo-33-internaual-septiembre-acumulo-una-baja-53-todo-2026-a40.phtml",
-  "https://www.conclusion.com.ar/politica/economia/la-actividad-metalurgica-volvio-registrar-un-derrumbe-en-octubre-y-santa-fe-arrojo-los-peores-datos/11/2026/"
+  "https://www.conclusion.com.ar/politica/economia/la-actividad-metalurgica-volvio-registrar-un-derrumbe-en-octubre-y-santa-fe-arrojo-los-peores-datos/11/2026/",
+  "https://www.perfil.com/economia/la-industria-metalurgica-volvio-a-caer-en-noviembre-y-registro-su-peor-nivel-de-capacidad-instalada-en-una-decada-aTv102j1FFQM"
  ]
 }
