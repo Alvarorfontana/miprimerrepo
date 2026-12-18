@@ -1,6 +1,17 @@
 {
  "hechos": [
   {
+   "id": "prensa-SbEp3TVZrP29jPTU",
+   "fecha": "2026-12-18",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Dato Posta",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWVfMWJ4Wnd5bF81SEJ4elg5SUJXa0pPQWpkbVJMUFcwWl84T1Nxb3RYSDhpQ3dzUFByTFJqaE81Q21zVTNjREFQQVRpdUNidURsZDBIUlBaNlJ4ZGZtb291UXM2aXlrYzNKcHhmc2J1Yk5wR25KQVNhdHI3UXVKZUFldkxCRGdSOElCVU1TRlJwMVk?oc=5",
+   "nota": "LA UOM SECCIONAL MERCEDES ADHIERE AL PARO DE LA CGT ESTE LUNES",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-zcFlaMFZuP29jPTU",
    "fecha": "2026-12-17",
    "tipo": "despidos",
@@ -42,7 +53,13 @@
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYkhocXpBUzVBa0Nva3c2YXhidVpJVGU1VHBLbVRmbkgzaDVnVDRlYURaTUxpdkF0ZzUtZ1BEMjhPcWx6cEd4ckhwZDJPakJrSEJqalBpOEdRNkpZVTV5T1NxTXZqMWFPZVJsMW1vVloxdE1aV1dSM01qeXhnZlNELXpqVVlUcFRTWTc1SVdvV1h1Rk9HWmRBY01GRk1oNmExX3RiVTlwUVc0Zno3VmVFczd3b2hRR0YxWTg1R0YzQ0hPVFFJalJTNHZEUU96cXZYMXpMd3g2QWtYRjdWbXIwUDEwVm1xNjg5NWlFQlRzZW5jLW8?oc=5",
    "nota": "Es el club de la siderúrgica más grande de Rumania, fue acusado de plagio por Barcelona y resurgió de la quiebra",
    "origen": "prensa",
-   "otras": []
+   "otras": [
+    {
+     "fuente": "TyC Sports",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYkhocXpBUzVBa0Nva3c2YXhidVpJVGU1VHBLbVRmbkgzaDVnVDRlYURaTUxpdkF0ZzUtZ1BEMjhPcWx6cEd4ckhwZDJPakJrSEJqalBpOEdRNkpZVTV5T1NxTXZqMWFPZVJsMW1vVloxdE1aV1dSM01qeXhnZlNELXpqVVlUcFRTWTc1SVdvV1h1Rk9HWmRBY01GRk1oNmExX3RiVTlwUVc0Zno3VmVFczd3b2hRR0YxWTg1R0YzQ0hPVFFJalJTNHZEUU96cXZYMXpMd3g2QWtYRjdWbXIwUDEwVm1xNjg5NWlFQlRzZW5jLW8?oc=5",
+     "fecha": "2026-12-17"
+    }
+   ]
   },
   {
    "id": "prensa-tsSlExTTA_b2M9NQ",
@@ -691,11 +708,6 @@
     {
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
-     "fecha": "2026-12-05"
-    },
-    {
-     "fuente": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-07"
     },
     {
@@ -747,6 +759,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-16"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
+     "fecha": "2026-12-18"
     }
    ]
   },
@@ -965,6 +982,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }

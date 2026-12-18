@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "eventos": [
   {
    "id": "bo-352004",
@@ -20,6 +20,24 @@
    "fuente": "Consejo Profesional de Ciencias Económicas de Córdoba",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOenhoRmV2WEdvX0d5bTB5a0M1bEhael9CWlI2Q2JVNE1ZX2VrSHg4MHBTa1BXdmw1UnVEN1B5a05YUUp6by0ybHN4UmJOQ0RNSnpheW9WSTlGUF9nX2hhMGV6UnZacHFObUFFa0RlSlY4OUdYNC1XM05BYWRRLS1QdkFicmttX3BId1hVcTNHWE5TcnBsUmlhV3dDdnI2RzQ3ZEdhVDZNRjFFU3pLajZUSzFMWllwSVJIV0RMVWxOWQ?oc=5",
    "nota": "Concurso de METALFOR S.A.: el Consejo solicitó la intervención del Tribunal Superior de Justicia",
+   "origen": "prensa",
+   "otras": [
+    {
+     "fuente": "El diario ciudad.",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Y2xKejRicWZ4azVSYkdGVkZaZXAyNFNaR0tTeHhYR1Z3OVBzeXE2VFRfVEVnWTktb19Td1lUYVdrbURaLWNlbXhYWTduYjJURnJSRzc4TFRuUQ?oc=5",
+     "fecha": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "prensa-VWRFE0YXc_b2M9NQ",
+   "plantaId": "mirgor-rio-grande",
+   "fecha": "2026-12-17",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Notitdf",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjNzV21Ca05URFQyT1RxbGZPZ1B4Sjc5NEdILXpvanpzUUtPTGZmNnhnYzA3S2ZTV2Y1SzdlT0M5azJxVzlVaFBYdGVPcVhNZFRVZm05Sml4UDBLVnZiM2x6VXdWTmhlNENGU0RLMnhJbllWWXk1S1MxNDQzNWFBVE44Sld0cndqWWRBejk0WF9WRUpUWWo5VDQ4aw?oc=5",
+   "nota": "Vuoto a Mirgor: “Esto no es reestructurar, es castigar a los trabajadores”",
    "origen": "prensa",
    "otras": []
   },
@@ -463,6 +481,11 @@
      "fuente": "FM Identidad",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTk1wVy0zUGlJR2Rib1NtMXlfcXByd2RLUkRfSlBUcFRveWZ3Mmg3WGV4VzlqckdSMnNzamNCeGZDYzFaTGV1Qk82ZFVuS0tIMVB6TU9td2N4Nmo2eUhxN2hMTmxTU0lMZ2JLaWxnZ2Y0eXRwdFZRRWRBbTJWLUJZVg?oc=5",
      "fecha": "2026-12-15"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlZoTUk1MkhfbUpwNFlZbG42bmpINVNhZTJ1Ny0tR25jMDd6elJVNjA4NmZCTXRLeXRFZTI1YjZUNEFpaXV5eDhqMHMwNkVaNWRiSDAyM1h1SzFJN2FrRlhUZW8wV3l6WVBCVk4yU0NPcVFnWmxNNUptZkp2N0hpemx2U2tDT0FEc2hQUHNGMEFfZHBQMmtWVmFDVDRZWjNidGxqZ3lvTFNKSTJXRVAtWG1za0RaMzNQb2gtdzRvOGRqUE1MeHhLSg?oc=5",
+     "fecha": "2026-12-18"
     }
    ]
   },
@@ -476,11 +499,6 @@
    "url": "https://www.infobae.com/economia/2026/08/10/mirgor-desvinculo-a-300-empleados-por-paros-gremiales-y-el-gobierno-de-tierra-del-fuego-dispuso-la-conciliacion-obligatoria/",
    "nota": "Desvinculaciones en IATEC, FAMAR, Brightstar y Mirgor (Letra P habla de 296). Tierra del Fuego dictó conciliación obligatoria por 15 días.",
    "otras": [
-    {
-     "fuente": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORm9oQTU3UnpoY05hdHhHWFBzb2Fnb3RuVkFwU3BWbXNHN3ZWbUFHamZNUHhvcHBERGRXRlZRdFJTYmttYUlMU0F0S0tZb2p3NFl4b0p0WUI5eTlyb3pJVzVRd1N6bXktQzVrdEhaTnU5UkJja0hiMGhScVpSaHl1eU80QThYMkI1dnBFQy1VU2JNTXB4ZXlfdENpaXM4YmpJMEJOeHFXamphOEVDTGYwTnBBeEoycERwTXVxcjNTUXNudDRrOUVIUjI4RVdBMmlEUFE?oc=5",
-     "fecha": "2026-12-04"
-    },
     {
      "fuente": "Minuto Fueguino",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFeXc0LUhmY1gwaWptRmdXR0dqY1RPSXFmUGhVT0hzQ1kyc0VBQlp5R1Nqc0xzQ1NkbC0zam4yRXd5RmxzeHl6Sm4wUTJfb3dsbUlFSlRIenNCYlVFbjJZTlB3cWJMV3BCUEtfMmtTZk53Mi1wRld3SlIybXdHWmc?oc=5",
@@ -530,6 +548,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORm9oQTU3UnpoY05hdHhHWFBzb2Fnb3RuVkFwU3BWbXNHN3ZWbUFHamZNUHhvcHBERGRXRlZRdFJTYmttYUlMU0F0S0tZb2p3NFl4b0p0WUI5eTlyb3pJVzVRd1N6bXktQzVrdEhaTnU5UkJja0hiMGhScVpSaHl1eU80QThYMkI1dnBFQy1VU2JNTXB4ZXlfdENpaXM4YmpJMEJOeHFXamphOEVDTGYwTnBBeEoycERwTXVxcjNTUXNudDRrOUVIUjI4RVdBMmlEUFE?oc=5",
      "fecha": "2026-12-15"
+    },
+    {
+     "fuente": "Notitdf",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wVlBubmRfNVJ3ZzdFOVQ3VXJPcWw1dElOMEpiNVl4dmtYdlg5ZUxvYUdiVzRMQ0lWYjI0dS11TUhjWENjZEY4bGdwbWIwdlVrQjdYdW1ueUtCVUdLMG5vYmdqZ0xzUDVTQ3FN?oc=5",
+     "fecha": "2026-12-17"
     },
     {
      "fuente": "Notitdf",
