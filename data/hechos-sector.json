@@ -1,6 +1,28 @@
 {
  "hechos": [
   {
+   "id": "prensa-xNM0pyWnc_b2M9NQ",
+   "fecha": "2026-12-19",
+   "tipo": "despidos",
+   "cantidad": null,
+   "fuente": "El Porvenir",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSUN2NDJudUdXOEpwa0tJODU3eGs5V3Q4LWNBQUpsSWhDRW5TSGZCOWhNRmk3dWdOcUFkVExyQXd5YjlOTUFsZkltYmdNTUtwV29BeDRIQ2YxeXJ4R1JSRUxmT0F5U2ZjQ291cVdqN3ZKZUFOdjJaamtacE5lTWM3SlNCLUpZcENEem1GUNIBkgFBVV95cUxOMmlNUExMcDFaYnQ4ZG5lTi1MbWhTdi1sSzg4dDBkZHd5YklaQU9PZ09CTzdMeFhTX1hEUUpDTXBiVVFBUERJd0lsX2FxNW9tbVlKbWZkYVVqNFY0TGNVamJXY2tiX3VZdDJWZkxKZE9BYVZBY1ZWUWhJQ3Rqb2FtYUFTZ2JybmtYYW51bjBlM3JrZw?oc=5",
+   "nota": "Fabricantes de autopartes encabezan despidos",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-Sa2Q2TVhjP29jPTU",
+   "fecha": "2026-12-19",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFhvcGVFcngyWnlOekFibXV6dkNKZFFMQi1ZU05BaGZiUHAxNFlXLTFJd2JKTmMzREZWck1RTXBSUDZpRDN5V185WkZLRlpqaVRKU0NGRXlKcVM0WEROSWw2SkwxOTFzbkpTWW1OX2NvZzhhT3lBektDYTNndXQ1dU9pTUQ5Rkd6MXc?oc=5",
+   "nota": "Una empresa siderúrgica valorada en más de 10 billones de VND ha recibido la orden de iniciar un proceso de quiebra.",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-SbEp3TVZrP29jPTU",
    "fecha": "2026-12-18",
    "tipo": "conflicto",
@@ -9,7 +31,13 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWVfMWJ4Wnd5bF81SEJ4elg5SUJXa0pPQWpkbVJMUFcwWl84T1Nxb3RYSDhpQ3dzUFByTFJqaE81Q21zVTNjREFQQVRpdUNidURsZDBIUlBaNlJ4ZGZtb291UXM2aXlrYzNKcHhmc2J1Yk5wR25KQVNhdHI3UXVKZUFldkxCRGdSOElCVU1TRlJwMVk?oc=5",
    "nota": "LA UOM SECCIONAL MERCEDES ADHIERE AL PARO DE LA CGT ESTE LUNES",
    "origen": "prensa",
-   "otras": []
+   "otras": [
+    {
+     "fuente": "Dato Posta",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWVfMWJ4Wnd5bF81SEJ4elg5SUJXa0pPQWpkbVJMUFcwWl84T1Nxb3RYSDhpQ3dzUFByTFJqaE81Q21zVTNjREFQQVRpdUNidURsZDBIUlBaNlJ4ZGZtb291UXM2aXlrYzNKcHhmc2J1Yk5wR25KQVNhdHI3UXVKZUFldkxCRGdSOElCVU1TRlJwMVk?oc=5",
+     "fecha": "2026-12-18"
+    }
+   ]
   },
   {
    "id": "prensa-zcFlaMFZuP29jPTU",
@@ -982,6 +1010,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }
