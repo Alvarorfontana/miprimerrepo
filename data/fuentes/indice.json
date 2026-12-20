@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-20",
  "fuentes": [
   {
    "clave": "oede-provincial",
@@ -30,24 +30,27 @@
      "archivo": "data/fuentes/oede-provincial/provinciales_serie_empresas2_2.xlsx",
      "url": "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empresas2_2.xlsx",
      "mb": 0.57
+    },
+    {
+     "archivo": "data/fuentes/oede-provincial/departamento_series_empleo_y_salarios_mensual_sector_2.csv",
+     "url": "https://www.argentina.gob.ar/sites/default/files/departamento_series_empleo_y_salarios_mensual_sector_2.csv",
+     "mb": 22.33
     }
    ],
-   "errores": [
-    "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_2dig_8.xlsx: HTTP 503",
-    "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empleo_trimestral_4dig_9.xlsx: HTTP 503",
-    "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_remuneraciones_mensual_4dig_9.xlsx: HTTP 503",
-    "https://www.argentina.gob.ar/sites/default/files/provinciales_serie_empresas3_2.xlsx: HTTP 503",
-    "https://www.argentina.gob.ar/sites/default/files/departamento_series_empleo_y_salarios_mensual_sector_2.csv: HTTP 503"
-   ]
+   "errores": []
   },
   {
    "clave": "conflictividad",
    "nombre": "Ministerio de Capital Humano · Evolución mensual de la conflictividad laboral",
    "pagina": "https://www.argentina.gob.ar/node/142148",
-   "archivos": [],
-   "errores": [
-    "No se encontraron archivos que coincidan en la página"
-   ]
+   "archivos": [
+    {
+     "archivo": "data/fuentes/conflictividad/evolucion_mensual_de_la_conflictividad_laboral._datos_a_marzo_2026_0.xlsx",
+     "url": "https://www.argentina.gob.ar/sites/default/files/evolucion_mensual_de_la_conflictividad_laboral._datos_a_marzo_2026_0.xlsx",
+     "mb": 1.06
+    }
+   ],
+   "errores": []
   },
   {
    "clave": "eil",

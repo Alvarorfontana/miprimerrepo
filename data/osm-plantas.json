@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-20",
  "fuente": "OpenStreetMap (ODbL), vía Overpass",
- "servidor": "https://overpass-api.de/api/interpreter, https://overpass.private.coffee/api/interpreter",
+ "servidor": "https://overpass-api.de/api/interpreter",
  "nota": "Candidatas detectadas por nombre o etiqueta industrial. Hay que confirmar cuáles son plantas metalúrgicas activas y si están representadas por la UOM.",
  "plantas": [
   {
@@ -255,554 +255,384 @@
    "url": "https://www.openstreetmap.org/relation/8828331"
   },
   {
-   "id": "osm-w146638964",
-   "nombre": "Acindar Villa Constitucion",
+   "id": "osm-n4616869928",
+   "nombre": "Siwo - Metalurgica Guadalupe",
    "operador": "",
-   "tipo": "factory",
+   "tipo": "metal",
    "localidad": "",
-   "lat": -33.25738,
-   "lon": -60.29198,
-   "url": "https://www.openstreetmap.org/way/146638964"
+   "lat": -34.5393,
+   "lon": -58.55764,
+   "url": "https://www.openstreetmap.org/node/4616869928"
   },
   {
-   "id": "osm-w146819284",
-   "nombre": "Ternium Siderar",
+   "id": "osm-n4958546137",
+   "nombre": "Gerdau",
    "operador": "",
-   "tipo": "industrial",
+   "tipo": "steel",
    "localidad": "",
-   "lat": -33.37105,
-   "lon": -60.14656,
-   "url": "https://www.openstreetmap.org/way/146819284"
+   "lat": -33.00543,
+   "lon": -60.81821,
+   "url": "https://www.openstreetmap.org/node/4958546137"
   },
   {
-   "id": "osm-w172429736",
-   "nombre": "Acindar Tablada",
+   "id": "osm-n5012965807",
+   "nombre": "AADEE",
    "operador": "",
-   "tipo": "industrial",
+   "tipo": "machinery",
+   "localidad": "Ciudad Autónoma de Buenos Aires",
+   "lat": -34.57847,
+   "lon": -58.47761,
+   "url": "https://www.openstreetmap.org/node/5012965807"
+  },
+  {
+   "id": "osm-n6868853842",
+   "nombre": "Fábrica de Caños",
+   "operador": "",
+   "tipo": "pipes",
    "localidad": "",
-   "lat": -34.68871,
-   "lon": -58.53974,
-   "url": "https://www.openstreetmap.org/way/172429736"
+   "lat": -34.75076,
+   "lon": -58.61534,
+   "url": "https://www.openstreetmap.org/node/6868853842"
   },
   {
-   "id": "osm-w187148795",
-   "nombre": "Planta Sipar - Gerdau",
+   "id": "osm-n9283627172",
+   "nombre": "Contrapesos Solmi",
    "operador": "",
-   "tipo": "works",
+   "tipo": "metal;machinery",
    "localidad": "",
-   "lat": -32.99261,
-   "lon": -60.75535,
-   "url": "https://www.openstreetmap.org/way/187148795"
+   "lat": -33.92674,
+   "lon": -60.37595,
+   "url": "https://www.openstreetmap.org/node/9283627172"
   },
   {
-   "id": "osm-w188478261",
-   "nombre": "Metalsur Carrocerías",
+   "id": "osm-n9998400672",
+   "nombre": "Androetto Estructuras Metálicas SRL",
    "operador": "",
-   "tipo": "industrial",
+   "tipo": "steel_products",
+   "localidad": "Zenón Pereyra",
+   "lat": -31.55782,
+   "lon": -61.89417,
+   "url": "https://www.openstreetmap.org/node/9998400672"
+  },
+  {
+   "id": "osm-n10600305013",
+   "nombre": "Sanchez & Piccioni S. A.",
+   "operador": "",
+   "tipo": "steel_products;fundition",
    "localidad": "",
-   "lat": -33.03379,
-   "lon": -60.61456,
-   "url": "https://www.openstreetmap.org/way/188478261"
+   "lat": -32.33068,
+   "lon": -64.29073,
+   "url": "https://www.openstreetmap.org/node/10600305013"
   },
   {
-   "id": "osm-w188480143",
-   "nombre": "Troyano Carrocerias",
+   "id": "osm-n10789197997",
+   "nombre": "Abersan",
    "operador": "",
-   "tipo": "industrial",
+   "tipo": "metal;steel_products",
    "localidad": "",
-   "lat": -33.03039,
-   "lon": -60.62272,
-   "url": "https://www.openstreetmap.org/way/188480143"
+   "lat": -36.50577,
+   "lon": -56.7154,
+   "url": "https://www.openstreetmap.org/node/10789197997"
   },
   {
-   "id": "osm-w208247782",
-   "nombre": "Aluar División Elaborados",
+   "id": "osm-n10946103655",
+   "nombre": "Besora Hnos. S.R.L.",
    "operador": "",
-   "tipo": "industrial",
+   "tipo": "plastic;steel_products",
+   "localidad": "Rio Tercero",
+   "lat": -32.17082,
+   "lon": -64.10065,
+   "url": "https://www.openstreetmap.org/node/10946103655"
+  },
+  {
+   "id": "osm-n12222272747",
+   "nombre": "Euro SA",
+   "operador": "",
+   "tipo": "metal",
+   "localidad": "Villa del Rosario",
+   "lat": -31.56495,
+   "lon": -63.53362,
+   "url": "https://www.openstreetmap.org/node/12222272747"
+  },
+  {
+   "id": "osm-n12606991105",
+   "nombre": "Galaxie SA - Secado Spray",
+   "operador": "",
+   "tipo": "machinery",
+   "localidad": "Sarandí",
+   "lat": -34.686,
+   "lon": -58.34536,
+   "url": "https://www.openstreetmap.org/node/12606991105"
+  },
+  {
+   "id": "osm-n12720344832",
+   "nombre": "Argental",
+   "operador": "Argental S.A.I.C.",
+   "tipo": "machinery",
    "localidad": "",
-   "lat": -34.99959,
-   "lon": -58.12433,
-   "url": "https://www.openstreetmap.org/way/208247782"
+   "lat": -32.95462,
+   "lon": -60.77544,
+   "url": "https://www.openstreetmap.org/node/12720344832"
   },
   {
-   "id": "osm-w276294367",
-   "nombre": "Metales Demarco",
+   "id": "osm-n13305168325",
+   "nombre": "Nostor S.A.",
    "operador": "",
-   "tipo": "industrial",
+   "tipo": "steel",
    "localidad": "",
-   "lat": -34.58407,
-   "lon": -59.106,
-   "url": "https://www.openstreetmap.org/way/276294367"
+   "lat": -34.90259,
+   "lon": -58.0203,
+   "url": "https://www.openstreetmap.org/node/13305168325"
   },
   {
-   "id": "osm-w282795513",
-   "nombre": "Taller Metalúrgico TSM",
+   "id": "osm-n13388579241",
+   "nombre": "Estanterias Rodel S.A.",
    "operador": "",
-   "tipo": "industrial",
+   "tipo": "metal",
+   "localidad": "Morón",
+   "lat": -34.66188,
+   "lon": -58.60938,
+   "url": "https://www.openstreetmap.org/node/13388579241"
+  },
+  {
+   "id": "osm-w378403195",
+   "nombre": "Honda Motor de Argentina",
+   "operador": "",
+   "tipo": "automotive;motorcycle",
+   "localidad": "Campana",
+   "lat": -34.2235,
+   "lon": -58.94924,
+   "url": "https://www.openstreetmap.org/way/378403195"
+  },
+  {
+   "id": "osm-w482899655",
+   "nombre": "Milicic",
+   "operador": "",
+   "tipo": "machinery",
    "localidad": "",
-   "lat": -41.94438,
-   "lon": -71.53679,
-   "url": "https://www.openstreetmap.org/way/282795513"
+   "lat": -32.97611,
+   "lon": -60.72961,
+   "url": "https://www.openstreetmap.org/way/482899655"
   },
   {
-   "id": "osm-w289947553",
-   "nombre": "Industrias Metalmecánicas Especiales SACI",
+   "id": "osm-w491809218",
+   "nombre": "PWA Poliuretanos Woodbridge Argentina",
    "operador": "",
-   "tipo": "industrial",
+   "tipo": "auto_parts",
+   "localidad": "Fátima",
+   "lat": -34.39269,
+   "lon": -58.98204,
+   "url": "https://www.openstreetmap.org/way/491809218"
+  },
+  {
+   "id": "osm-w491983137",
+   "nombre": "Inesa Argentina",
+   "operador": "",
+   "tipo": "Metal_containers",
+   "localidad": "Fátima",
+   "lat": -34.4191,
+   "lon": -58.9608,
+   "url": "https://www.openstreetmap.org/way/491983137"
+  },
+  {
+   "id": "osm-w493373935",
+   "nombre": "Exal Argentina S.A.",
+   "operador": "",
+   "tipo": "aluminum",
+   "localidad": "Fátima",
+   "lat": -34.41643,
+   "lon": -58.96394,
+   "url": "https://www.openstreetmap.org/way/493373935"
+  },
+  {
+   "id": "osm-w494884214",
+   "nombre": "Tigre Argentina S.A.",
+   "operador": "",
+   "tipo": "pipelines",
+   "localidad": "Fátima",
+   "lat": -34.40895,
+   "lon": -58.97248,
+   "url": "https://www.openstreetmap.org/way/494884214"
+  },
+  {
+   "id": "osm-w494884217",
+   "nombre": "Industrias Saladillo S.A.",
+   "operador": "",
+   "tipo": "pipelines;tuberías",
+   "localidad": "Fátima",
+   "lat": -34.4075,
+   "lon": -58.97367,
+   "url": "https://www.openstreetmap.org/way/494884217"
+  },
+  {
+   "id": "osm-w495037363",
+   "nombre": "Tubaplas S.A.",
+   "operador": "",
+   "tipo": "Aluminum_collapsible_tubes",
+   "localidad": "Fátima",
+   "lat": -34.40359,
+   "lon": -58.97896,
+   "url": "https://www.openstreetmap.org/way/495037363"
+  },
+  {
+   "id": "osm-w495472109",
+   "nombre": "Konvekta SA",
+   "operador": "",
+   "tipo": "Auto_parts",
+   "localidad": "Fátima",
+   "lat": -34.39374,
+   "lon": -58.98083,
+   "url": "https://www.openstreetmap.org/way/495472109"
+  },
+  {
+   "id": "osm-w496240408",
+   "nombre": "Baterías Argentinas S.A.",
+   "operador": "",
+   "tipo": "Accumulators;Auto_parts",
+   "localidad": "Fátima",
+   "lat": -34.41876,
+   "lon": -58.98213,
+   "url": "https://www.openstreetmap.org/way/496240408"
+  },
+  {
+   "id": "osm-w533448993",
+   "nombre": "Parke SRL",
+   "operador": "",
+   "tipo": "machinery",
    "localidad": "",
-   "lat": -32.93233,
-   "lon": -68.82259,
-   "url": "https://www.openstreetmap.org/way/289947553"
+   "lat": -32.85872,
+   "lon": -60.88222,
+   "url": "https://www.openstreetmap.org/way/533448993"
   },
   {
-   "id": "osm-w299030370",
-   "nombre": "DE BLASI - Maquinaria Agroindustrial",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "Luzuriaga - Maipú",
-   "lat": -32.9324,
-   "lon": -68.80137,
-   "url": "https://www.openstreetmap.org/way/299030370"
+   "id": "osm-w889081505",
+   "nombre": "Black & Decker",
+   "operador": "Black & Decker Argentina S.A.",
+   "tipo": "machinery",
+   "localidad": "Justo Daract",
+   "lat": -33.8461,
+   "lon": -65.16463,
+   "url": "https://www.openstreetmap.org/way/889081505"
   },
   {
-   "id": "osm-w316471838",
-   "nombre": "Industrias Metalúrgicas Pescarmona S.A. (IMPSA)",
+   "id": "osm-w978829884",
+   "nombre": "Senor",
    "operador": "",
-   "tipo": "industrial",
-   "localidad": "Godoy Cruz",
-   "lat": -32.93203,
-   "lon": -68.81354,
-   "url": "https://www.openstreetmap.org/way/316471838"
-  },
-  {
-   "id": "osm-w335399454",
-   "nombre": "Metalagro Hidráulica",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "Villa Elisa",
-   "lat": -32.14809,
-   "lon": -58.41716,
-   "url": "https://www.openstreetmap.org/way/335399454"
-  },
-  {
-   "id": "osm-w359373271",
-   "nombre": "Ternium Siderar Ensenada",
-   "operador": "",
-   "tipo": "industrial",
+   "tipo": "machinery",
    "localidad": "",
-   "lat": -34.85577,
-   "lon": -57.94051,
-   "url": "https://www.openstreetmap.org/way/359373271"
+   "lat": -32.85604,
+   "lon": -60.88575,
+   "url": "https://www.openstreetmap.org/way/978829884"
   },
   {
-   "id": "osm-w367481811",
-   "nombre": "TEC MEN - Fabrica de Vigas y Correas Laminadas",
+   "id": "osm-w1014064178",
+   "nombre": "Rava",
    "operador": "",
-   "tipo": "industrial",
-   "localidad": "Gutierrez",
-   "lat": -32.93479,
-   "lon": -68.78357,
-   "url": "https://www.openstreetmap.org/way/367481811"
+   "tipo": "machinery",
+   "localidad": "Rufino",
+   "lat": -34.26,
+   "lon": -62.70473,
+   "url": "https://www.openstreetmap.org/way/1014064178"
   },
   {
-   "id": "osm-w369946722",
-   "nombre": "Ternium Argentina S.A",
+   "id": "osm-w1018536482",
+   "nombre": "Guggia hnos",
    "operador": "",
-   "tipo": "works",
-   "localidad": "",
-   "lat": -32.92686,
-   "lon": -60.71498,
-   "url": "https://www.openstreetmap.org/way/369946722"
+   "tipo": "machinery",
+   "localidad": "Rufino",
+   "lat": -34.26104,
+   "lon": -62.69806,
+   "url": "https://www.openstreetmap.org/way/1018536482"
   },
   {
-   "id": "osm-w413976535",
-   "nombre": "Metalúrgica El Trébol",
+   "id": "osm-w1180906652",
+   "nombre": "Companía Panamericana de Aceros S.A.",
    "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -40.84109,
-   "lon": -62.96675,
-   "url": "https://www.openstreetmap.org/way/413976535"
+   "tipo": "metal",
+   "localidad": "Billinghurst",
+   "lat": -34.56351,
+   "lon": -58.57935,
+   "url": "https://www.openstreetmap.org/way/1180906652"
   },
   {
-   "id": "osm-w413976539",
-   "nombre": "Daluar",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -40.83686,
-   "lon": -62.9633,
-   "url": "https://www.openstreetmap.org/way/413976539"
-  },
-  {
-   "id": "osm-w413976543",
-   "nombre": "Verificación y Grabado de Autopartes",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -40.83044,
-   "lon": -62.96757,
-   "url": "https://www.openstreetmap.org/way/413976543"
-  },
-  {
-   "id": "osm-w415823402",
-   "nombre": "GERDAU",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -33.00666,
-   "lon": -60.8155,
-   "url": "https://www.openstreetmap.org/way/415823402"
-  },
-  {
-   "id": "osm-w426967100",
-   "nombre": "Industrias Cormetal",
-   "operador": "",
-   "tipo": "works",
-   "localidad": "",
-   "lat": -32.4221,
-   "lon": -63.2218,
-   "url": "https://www.openstreetmap.org/way/426967100"
-  },
-  {
-   "id": "osm-w431478273",
-   "nombre": "Ex Fundición Martin Münster",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -24.175,
-   "lon": -65.40737,
-   "url": "https://www.openstreetmap.org/way/431478273"
-  },
-  {
-   "id": "osm-w440508743",
-   "nombre": "Ternium Siderar Planta Canning",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -34.87755,
-   "lon": -58.5116,
-   "url": "https://www.openstreetmap.org/way/440508743"
-  },
-  {
-   "id": "osm-w473999034",
-   "nombre": "Red Acindar",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -32.97051,
-   "lon": -60.72137,
-   "url": "https://www.openstreetmap.org/way/473999034"
-  },
-  {
-   "id": "osm-w523509853",
-   "nombre": "Fundición",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -34.88165,
-   "lon": -58.5108,
-   "url": "https://www.openstreetmap.org/way/523509853"
-  },
-  {
-   "id": "osm-w547742878",
-   "nombre": "Plastiferro Tubos",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "9 de Abril",
-   "lat": -34.7436,
-   "lon": -58.4892,
-   "url": "https://www.openstreetmap.org/way/547742878"
-  },
-  {
-   "id": "osm-w567197765",
-   "nombre": "Whirlpool Argentina",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -34.68932,
-   "lon": -58.52255,
-   "url": "https://www.openstreetmap.org/way/567197765"
-  },
-  {
-   "id": "osm-w620143275",
-   "nombre": "Alumetal Acerias de Cuyo",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -31.57973,
-   "lon": -68.51968,
-   "url": "https://www.openstreetmap.org/way/620143275"
-  },
-  {
-   "id": "osm-w620943601",
-   "nombre": "Metalsol",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "Pergamino",
-   "lat": -33.90333,
-   "lon": -60.52138,
-   "url": "https://www.openstreetmap.org/way/620943601"
-  },
-  {
-   "id": "osm-w622497806",
-   "nombre": "Alumetal",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -31.56965,
-   "lon": -68.51474,
-   "url": "https://www.openstreetmap.org/way/622497806"
-  },
-  {
-   "id": "osm-w626682636",
-   "nombre": "Sidersa",
-   "operador": "",
-   "tipo": "factory",
-   "localidad": "",
-   "lat": -33.38895,
-   "lon": -60.21474,
-   "url": "https://www.openstreetmap.org/way/626682636"
-  },
-  {
-   "id": "osm-w628057481",
-   "nombre": "Acindar San Nicolás (Perfiles Livianos)",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -33.34673,
-   "lon": -60.25717,
-   "url": "https://www.openstreetmap.org/way/628057481"
-  },
-  {
-   "id": "osm-w653245420",
-   "nombre": "Autopartes Rodolfo Stockl",
-   "operador": "",
-   "tipo": "factory",
-   "localidad": "",
-   "lat": -34.83584,
-   "lon": -58.41116,
-   "url": "https://www.openstreetmap.org/way/653245420"
-  },
-  {
-   "id": "osm-w707967100",
-   "nombre": "Parque Eólico Aluar I",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -42.63889,
-   "lon": -65.25865,
-   "url": "https://www.openstreetmap.org/way/707967100"
-  },
-  {
-   "id": "osm-w710536668",
-   "nombre": "Laminados Industriales",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -33.26989,
-   "lon": -60.28254,
-   "url": "https://www.openstreetmap.org/way/710536668"
-  },
-  {
-   "id": "osm-w734481068",
-   "nombre": "Centro de Distribución Metalfor",
-   "operador": "",
-   "tipo": "distributor",
-   "localidad": "",
-   "lat": -33.00622,
-   "lon": -60.68145,
-   "url": "https://www.openstreetmap.org/way/734481068"
-  },
-  {
-   "id": "osm-w781622770",
-   "nombre": "Tenaris Siderca",
-   "operador": "Nicastro José Salvador",
-   "tipo": "factory",
-   "localidad": "Neuquén",
-   "lat": -38.90365,
-   "lon": -68.08237,
-   "url": "https://www.openstreetmap.org/way/781622770"
-  },
-  {
-   "id": "osm-w828302291",
-   "nombre": "Pauny S.A.",
-   "operador": "",
-   "tipo": "factory",
-   "localidad": "",
-   "lat": -31.87938,
-   "lon": -62.7182,
-   "url": "https://www.openstreetmap.org/way/828302291"
-  },
-  {
-   "id": "osm-w845038984",
-   "nombre": "Tenaris SIAT",
-   "operador": "",
-   "tipo": "factory",
-   "localidad": "",
-   "lat": -34.66226,
-   "lon": -58.40981,
-   "url": "https://www.openstreetmap.org/way/845038984"
-  },
-  {
-   "id": "osm-w853204304",
-   "nombre": "Metalúrgica Arancibia",
-   "operador": "",
-   "tipo": "factory",
-   "localidad": "San Juan",
-   "lat": -31.51447,
-   "lon": -68.53855,
-   "url": "https://www.openstreetmap.org/way/853204304"
-  },
-  {
-   "id": "osm-w906403805",
-   "nombre": "Inaforja",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -34.57058,
-   "lon": -59.15044,
-   "url": "https://www.openstreetmap.org/way/906403805"
-  },
-  {
-   "id": "osm-w906802472",
-   "nombre": "Sirometal",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -32.86355,
-   "lon": -60.71744,
-   "url": "https://www.openstreetmap.org/way/906802472"
-  },
-  {
-   "id": "osm-w930421942",
-   "nombre": "Aluar (Puerto Madryn) Power Plant",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -42.73902,
-   "lon": -65.05338,
-   "url": "https://www.openstreetmap.org/way/930421942"
-  },
-  {
-   "id": "osm-w954544949",
-   "nombre": "Fabrica de tubos",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -27.51237,
-   "lon": -58.82996,
-   "url": "https://www.openstreetmap.org/way/954544949"
-  },
-  {
-   "id": "osm-w1068785162",
-   "nombre": "Tenaris SIAT",
-   "operador": "",
-   "tipo": "factory",
-   "localidad": "",
-   "lat": -33.26406,
-   "lon": -60.28902,
-   "url": "https://www.openstreetmap.org/way/1068785162"
-  },
-  {
-   "id": "osm-w1069445002",
-   "nombre": "Central Térmica Siderca",
-   "operador": "Tenaris Siderca",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -34.1519,
-   "lon": -58.97595,
-   "url": "https://www.openstreetmap.org/way/1069445002"
-  },
-  {
-   "id": "osm-w1079052816",
-   "nombre": "Ref Metalurgica",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -33.0573,
-   "lon": -60.64848,
-   "url": "https://www.openstreetmap.org/way/1079052816"
-  },
-  {
-   "id": "osm-w1160297766",
-   "nombre": "Red Acindar",
-   "operador": "",
-   "tipo": "factory",
-   "localidad": "",
-   "lat": -34.6618,
-   "lon": -59.41178,
-   "url": "https://www.openstreetmap.org/way/1160297766"
-  },
-  {
-   "id": "osm-w1180114155",
-   "nombre": "Potenza Metalurgica",
-   "operador": "Potenza S.A.",
-   "tipo": "factory",
+   "id": "osm-w1185603686",
+   "nombre": "Aladdin - Planta José León Suárez",
+   "operador": "Aladdin S.R.L.",
+   "tipo": "metal;plastic;electrics",
    "localidad": "José León Suarez",
-   "lat": -34.52377,
-   "lon": -58.5729,
-   "url": "https://www.openstreetmap.org/way/1180114155"
+   "lat": -34.53144,
+   "lon": -58.5685,
+   "url": "https://www.openstreetmap.org/way/1185603686"
   },
   {
-   "id": "osm-w1218165849",
-   "nombre": "Seanmetal",
-   "operador": "Seanmetal S.R.L.",
-   "tipo": "industrial",
-   "localidad": "José León Suarez",
-   "lat": -34.51929,
-   "lon": -58.57025,
-   "url": "https://www.openstreetmap.org/way/1218165849"
-  },
-  {
-   "id": "osm-w1245434760",
-   "nombre": "Metalmecánica Vitus Braig",
+   "id": "osm-w1191524573",
+   "nombre": "Gherbezza",
    "operador": "",
-   "tipo": "scrap_yard",
+   "tipo": "machinery",
    "localidad": "",
-   "lat": -43.07163,
-   "lon": -71.46203,
-   "url": "https://www.openstreetmap.org/way/1245434760"
+   "lat": -32.99003,
+   "lon": -60.71327,
+   "url": "https://www.openstreetmap.org/way/1191524573"
   },
   {
-   "id": "osm-w1274772910",
-   "nombre": "Cooperativa Forja San Martín",
-   "operador": "Cooperativa Forja San Martín Ltda.",
-   "tipo": "industrial",
-   "localidad": "Villa Bonich",
-   "lat": -34.57323,
-   "lon": -58.56831,
-   "url": "https://www.openstreetmap.org/way/1274772910"
+   "id": "osm-w1191524577",
+   "nombre": "AFG",
+   "operador": "",
+   "tipo": "machinery",
+   "localidad": "",
+   "lat": -32.98583,
+   "lon": -60.7128,
+   "url": "https://www.openstreetmap.org/way/1191524577"
   },
   {
-   "id": "osm-w1303607749",
-   "nombre": "Metalúrgica Del Valle",
+   "id": "osm-w1203025078",
+   "nombre": "Fundición Bonelli S.R.L.",
+   "operador": "",
+   "tipo": "metal",
+   "localidad": "",
+   "lat": -34.59061,
+   "lon": -58.55778,
+   "url": "https://www.openstreetmap.org/way/1203025078"
+  },
+  {
+   "id": "osm-w1211986733",
+   "nombre": "Corifersa",
+   "operador": "Corifersa SA",
+   "tipo": "metal;steel;iron",
+   "localidad": "",
+   "lat": -34.56326,
+   "lon": -58.59141,
+   "url": "https://www.openstreetmap.org/way/1211986733"
+  },
+  {
+   "id": "osm-w1265935278",
+   "nombre": "Echevarne Hnos",
    "operador": "",
    "tipo": "factory",
    "localidad": "",
-   "lat": -31.5326,
-   "lon": -68.57361,
-   "url": "https://www.openstreetmap.org/way/1303607749"
+   "lat": -33.88039,
+   "lon": -60.57675,
+   "url": "https://www.openstreetmap.org/way/1265935278"
   },
   {
-   "id": "osm-w1314890519",
-   "nombre": "Metalúrgica Spaltro SA",
+   "id": "osm-w1305136596",
+   "nombre": "Fundinox SRL",
    "operador": "",
-   "tipo": "industrial",
-   "localidad": "Ramos Mejía",
-   "lat": -34.65741,
-   "lon": -58.5435,
-   "url": "https://www.openstreetmap.org/way/1314890519"
-  },
-  {
-   "id": "osm-w1316403197",
-   "nombre": "Metales Concepción",
-   "operador": "",
-   "tipo": "industrial",
+   "tipo": "steel",
    "localidad": "",
-   "lat": -31.52001,
-   "lon": -68.50592,
-   "url": "https://www.openstreetmap.org/way/1316403197"
+   "lat": -32.97429,
+   "lon": -60.72192,
+   "url": "https://www.openstreetmap.org/way/1305136596"
+  },
+  {
+   "id": "osm-w1317761266",
+   "nombre": "OxBeel",
+   "operador": "OxBeel S.R.L.",
+   "tipo": "gas;petroleum;metal",
+   "localidad": "Cipolletti",
+   "lat": -38.92494,
+   "lon": -67.97171,
+   "url": "https://www.openstreetmap.org/way/1317761266"
   },
   {
    "id": "osm-w1317761273",
@@ -815,124 +645,14 @@
    "url": "https://www.openstreetmap.org/way/1317761273"
   },
   {
-   "id": "osm-w1330908183",
-   "nombre": "SG Desarrollos Especiales de Autopartes",
+   "id": "osm-w1330059083",
+   "nombre": "Monge Construcciones S.A.",
    "operador": "",
-   "tipo": "factory",
-   "localidad": "",
-   "lat": -31.55164,
-   "lon": -68.51176,
-   "url": "https://www.openstreetmap.org/way/1330908183"
-  },
-  {
-   "id": "osm-w1344872910",
-   "nombre": "FABACC Autopartes",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "Roldán",
-   "lat": -32.90735,
-   "lon": -60.90242,
-   "url": "https://www.openstreetmap.org/way/1344872910"
-  },
-  {
-   "id": "osm-w1347373287",
-   "nombre": "ALUAR",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "Abasto",
-   "lat": -35.00109,
-   "lon": -58.11951,
-   "url": "https://www.openstreetmap.org/way/1347373287"
-  },
-  {
-   "id": "osm-w1355953306",
-   "nombre": "Gabotti Metalúrgica",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -33.72953,
-   "lon": -62.00721,
-   "url": "https://www.openstreetmap.org/way/1355953306"
-  },
-  {
-   "id": "osm-w1417955234",
-   "nombre": "Electrometalúrgica Andina",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -31.49953,
-   "lon": -68.59763,
-   "url": "https://www.openstreetmap.org/way/1417955234"
-  },
-  {
-   "id": "osm-w1540877148",
-   "nombre": "Industrias Metalúrgicas Jaime",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -31.48656,
-   "lon": -68.52168,
-   "url": "https://www.openstreetmap.org/way/1540877148"
-  },
-  {
-   "id": "osm-w1568061498",
-   "nombre": "Metalcon S.A.S.",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -24.82593,
-   "lon": -65.37736,
-   "url": "https://www.openstreetmap.org/way/1568061498"
-  },
-  {
-   "id": "osm-w1568067837",
-   "nombre": "Metalúrgica JABO",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -24.8285,
-   "lon": -65.37474,
-   "url": "https://www.openstreetmap.org/way/1568067837"
-  },
-  {
-   "id": "osm-w1568067841",
-   "nombre": "Fundición Metalúrgica Camacho Hnos. NGC",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -24.82942,
-   "lon": -65.37462,
-   "url": "https://www.openstreetmap.org/way/1568067841"
-  },
-  {
-   "id": "osm-r8733392",
-   "nombre": "Acindar San Nicolás (Aceros Largos)",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -33.34023,
-   "lon": -60.19409,
-   "url": "https://www.openstreetmap.org/relation/8733392"
-  },
-  {
-   "id": "osm-r13894463",
-   "nombre": "Acoplados Petinari",
-   "operador": "",
-   "tipo": "industrial",
-   "localidad": "",
-   "lat": -34.67316,
-   "lon": -58.75298,
-   "url": "https://www.openstreetmap.org/relation/13894463"
-  },
-  {
-   "id": "osm-r16131610",
-   "nombre": "Metalpar Argentina S.A.",
-   "operador": "",
-   "tipo": "works",
-   "localidad": "",
-   "lat": -34.5583,
-   "lon": -58.60578,
-   "url": "https://www.openstreetmap.org/relation/16131610"
+   "tipo": "steel_products",
+   "localidad": "Totoras",
+   "lat": -32.58431,
+   "lon": -61.18937,
+   "url": "https://www.openstreetmap.org/way/1330059083"
   },
   {
    "id": "osm-n3467767651",
@@ -1303,16 +1023,6 @@
    "lat": -34.56255,
    "lon": -58.56619,
    "url": "https://www.openstreetmap.org/way/1188175984"
-  },
-  {
-   "id": "osm-w1203025078",
-   "nombre": "Fundición Bonelli S.R.L.",
-   "operador": "",
-   "tipo": "metal",
-   "localidad": "",
-   "lat": -34.59061,
-   "lon": -58.55778,
-   "url": "https://www.openstreetmap.org/way/1203025078"
   },
   {
    "id": "osm-w1216113143",
