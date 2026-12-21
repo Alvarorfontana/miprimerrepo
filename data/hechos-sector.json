@@ -1,6 +1,39 @@
 {
  "hechos": [
   {
+   "id": "prensa-TVRGcllWVT9vYz01",
+   "fecha": "2026-12-20",
+   "tipo": "despidos",
+   "cantidad": 525,
+   "fuente": "Diario El Norte - San Nicolás",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMnQtTEVBaGtBTVNXTFhyekc0VVVRUnVGaXlYMWNjN0FLZmpJNEFMcXRKcFdoNUh2TExiUE91dWhXVnhPVnlOQWRUaUVrbXlITHpCV2JVb29LenBVajNiVUNfbTVNS1FuQVFFcVFjMmdJSmFveEpVRlZBM2tFdEdYUVZyX3FyenlEbFRTbU4xaDltUXRmejlLb0o5Q1hwT3hCV1N2WW1UU3JFbDJORmxJSWJfUG9sMzhXZXozY1drX3F4a2diRk45TEx6dEJxeUJVSmo0SDRmd1FjN0JBX24xZnp0MTFrYVU?oc=5",
+   "nota": "En lo que va del año, se produjeron 525 despidos en siderúrgicas y metalúrgicas de San Nicolás, Ramallo y Villa Constitución - Diario El Norte",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-U2paamIxRT9vYz01",
+   "fecha": "2026-12-20",
+   "tipo": "despidos",
+   "cantidad": null,
+   "fuente": "DeGremiales.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ2lFZDY4VGtsb2Y0SWtfYU1STjJ1U1dFZGlvVlFRcnNjN0hjWkFNMElTMjU1eUtLTjdIX3BJZ2pSSnV0QzRibmRKeFBkSTkzdGtJSDB4MndkOHZ4OWcxLVdIc0pYeGd3aTkxR2dxRTZZNkRxcmdPMGVyYzZlS0U0TWZVd2pOVmhuSHplQzhMT2lKYXRrZDZ1X3lOcE0tZDUxeld2bzkzQjB1T2FhR3RDNUZMcDN3RjJ6QUdySzRhOHduMFl5dkVMSzB6THBESU1aVFVSQjlYLXpRSjZjb1E?oc=5",
+   "nota": "Crisis en la cadena automotriz: la autopartista Clapp despide a la mitad de su planta y queda al borde del cierre",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-zaDZlVGhaP29jPTU",
+   "fecha": "2026-12-20",
+   "tipo": "despidos",
+   "cantidad": null,
+   "fuente": "El Mañana de Reynosa",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY1R2eTloYVlpRzN1a3EwYktwTkRycWFYd21RVURZRWZUZkcwWnZHdnNacDQtXzZLSmtZekVoRHplaFpVbEhKeVhPSHFUMmhPUEdlNGxMckpvMXdKMGdYN093NTM4bjhTVFlpMjh6eU81RnlWdTlZdXBRQk5obHN0NDFhZDJzZ1V3TDFEOTFOYWpsaGtBMDlPNnlpQW96UdIBowFBVV95cUxQQ09aSDJpT2JNeEh2aWFXSHllaFpLX3hGLVNlN0NrNlhMU2FHTjVqMVBaV0x6ZVlIVTIyVTFvZWhLdVVEN1prcHpJWFJOaDdzQVlKY2Vybi1JZlM5Y2NnVTFBMlplWC1oNjFIQzhQcHRBR1FtVnkxX3lOYjl4aUJPZ0NjWVR1TVYtQXlncFFqNWhrUGhicThGOUNhS0dHU3h6eThZ?oc=5",
+   "nota": "Los fabricantes de autopartes encabezan despidos en el país",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-xNM0pyWnc_b2M9NQ",
    "fecha": "2026-12-19",
    "tipo": "despidos",
@@ -748,11 +781,6 @@
     {
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
-     "fecha": "2026-12-07"
-    },
-    {
-     "fuente": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-09"
     },
     {
@@ -799,6 +827,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-18"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
+     "fecha": "2026-12-20"
     },
     {
      "fuente": "DeGremiales.com",
@@ -1022,6 +1055,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }
