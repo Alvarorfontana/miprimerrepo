@@ -1,6 +1,28 @@
 {
  "acuerdos": [
   {
+   "fecha": "2026-12-22",
+   "norma": "Disposición 1209/2026",
+   "empresa": "TERNIUM ARGENTINA SOCIEDAD ANONIMA",
+   "cuit": "",
+   "gremio": "UOM",
+   "seccional": "Avellaneda",
+   "tipo": "suspensiones",
+   "enAnexo": false,
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352228/20261222"
+  },
+  {
+   "fecha": "2026-12-22",
+   "norma": "Disposición 1208/2026",
+   "empresa": "ISRINGHAUSEN ARGENTINA SOCIEDAD ANONIMA",
+   "cuit": "",
+   "gremio": "UOM",
+   "seccional": "",
+   "tipo": "suspensiones",
+   "enAnexo": false,
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352229/20261222"
+  },
+  {
    "fecha": "2026-12-18",
    "norma": "Disposición 1169/2026",
    "empresa": "",
@@ -222,7 +244,7 @@
   }
  ],
  "menciones": [],
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "fuente": "Boletín Oficial de la República Argentina (primera y segunda sección)",
  "nota": "Acuerdos homologados por la Secretaría de Trabajo donde firma la UOM o ASIMRA, y avisos de la segunda sección que nombran empresas seguidas. Cuando la empresa figura solo en el anexo, se marca enAnexo."
 }
