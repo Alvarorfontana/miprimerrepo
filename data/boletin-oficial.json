@@ -1,6 +1,17 @@
 {
  "acuerdos": [
   {
+   "fecha": "2026-12-23",
+   "norma": "Disposición 1239/2026",
+   "empresa": "SIDERCA SOCIEDAD ANONIMA INDUSTRIAL Y COMERCIAL",
+   "cuit": "",
+   "gremio": "UOM",
+   "seccional": "",
+   "tipo": "acuerdo",
+   "enAnexo": false,
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352316/20261223"
+  },
+  {
    "fecha": "2026-12-22",
    "norma": "Disposición 1209/2026",
    "empresa": "TERNIUM ARGENTINA SOCIEDAD ANONIMA",
@@ -244,7 +255,7 @@
   }
  ],
  "menciones": [],
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "fuente": "Boletín Oficial de la República Argentina (primera y segunda sección)",
  "nota": "Acuerdos homologados por la Secretaría de Trabajo donde firma la UOM o ASIMRA, y avisos de la segunda sección que nombran empresas seguidas. Cuando la empresa figura solo en el anexo, se marca enAnexo."
 }
