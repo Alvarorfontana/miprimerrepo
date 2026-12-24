@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "fuente": "BCRA, Central de Deudores (API pública)",
  "nota": "Situación 1 es normal; 2 a 6 indican atrasos crecientes. Cheques rechazados de los últimos 12 meses.",
  "empresas": [
@@ -30,7 +30,11 @@
   {
    "empresa": "Aluar",
    "cuit": "30522780606",
-   "error": "HTTP 429",
+   "denominacion": "ALUAR ALUMINIO ARGENTINO SOCIEDAD ANONIMA INDUSTRIAL Y",
+   "periodo": "202610",
+   "situacionMax": 1,
+   "deudaMiles": 128064942,
+   "entidades": 15,
    "cheques12m": 0,
    "montoCheques12m": 0,
    "chequesSinPagar": 0
