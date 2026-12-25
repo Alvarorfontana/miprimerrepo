@@ -1,6 +1,39 @@
 {
  "hechos": [
   {
+   "id": "prensa-dFkyZ3ROdz9vYz01",
+   "fecha": "2026-12-25",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "DeGremiales.com",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY09DZkxwazJLZEI5YXp5emJnWmNHTmRNYnZUQkY5MUw5c0dZeDYzbjFOTjF3Zk82R1BvaVljZnlxRzlwY0swUDd2Rlh5VnBDMzk3QXhPZC1rWUN6QzNmT3czNFNLYVdmYXFiU1JWbGtqNGNJN1lIdGtzaWhoYVlfR3hjRnpOYlBlUTRGTEZYblZzNmlVZzlkc0NtOWpmSGJxc1YxSW04UEdQbU9hVHI2VlVtVm1OekJmLVFKeUFDR0xhREtFUXV3VkJTeHdkX3BmaTh4ZGhGc2kxUE0tY2gtNw?oc=5",
+   "nota": "Tres exfuncionarios del macrismo desembarcan en la UOM intervenida y crecen las alertas por un posible vaciamiento",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-XcFBSbVYzP29jPTU",
+   "fecha": "2026-12-25",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSFpaWmhHdTZPZFNGUnk4bkZVQTdGaVlKRWIyY1liNnZ6eG1TeGlGVnMyUlhWOHBvUFhoZUF3RllfbUlZVzV4dHlHSHdvdWNncGx5cnlGeGlDVFJkdzB3djN2bEM5OUxOal9ONU40UjhYdjdmSkg1WmZBWm5OZGpBaFc2Q1lFb1hvZjl4MF9qZHZFWTEyQVZfWEEtWXZYQUlNVUhQVElrZW5vV1dwcmxCUWcxMHA1QVFLTUxJdVdhRjdnNnVPQ3JIWTF2ZktsZHpVS2hRcW8zXzJZZE80djBHOEJsWVBFbGNKZkdTR0lPaEJ5a0o2amJNTk45VGltc0NLLWpPRmV3?oc=5",
+   "nota": "Una fábrica de maquinaria agrícola vendió 2 tractores que fabricaron sus trabajadores para pagarles parte de los sueldos atrasados",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-ZoM2FsaFY_b2M9NQ",
+   "fecha": "2026-12-24",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Diario El Norte - San Nicolás",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOWpyOXFwVnNtWS1YbGc4NXZuU1dOS0FBazlUdTlRRHdaeUN6bUJCWGR1NnVVXzdLMXBwSnhaREFiMG1PV1lCZzVMNEM3d1I0RmUxSlFEWjRxVV9iWTJ6S0dWMnBuLTg0U2EyTWdyQXlxRUJMTFhGWENscHhlZThxbl9MRThvWmQ2Y0RVaVNkSHdISFh3alhV?oc=5",
+   "nota": "Revocan la inhibición de bienes de Abel Furlán en la causa UOM - Diario El Norte",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-TekV6YzNBP29jPTU",
    "fecha": "2026-12-22",
    "tipo": "conflicto",
@@ -334,7 +367,13 @@
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcmlPb1VleC04MGlaNjFkSGx3ZG80dm9tejhFMTExZnlPcE1WWkFjdkdQLXY4bXNQXzdpT21oNWVGUHhRbVJPTG40UzRxcEMxWTk3Y2lvOHdNdFpaTmVWb1hYd1FNQWRwbGROb3d4bWpoYkZpV0IzMmJQdWQwbHRJY1QxS2NabVY5VTdtMU5wVlp4TFpsWklpaGUzcFBhX0RzTmVzOU5EUjV6MHpoX05NT3BXUFU0al94OVR1MVl4bFlvbkMtdG5tWFBjMl9BbGhva3lVVV9MU1JELThCUzdMNlU2LVoyVFFyNEZDV09CYjJxTExfdVZoZzlHeE5HRUdvSnYtTDVkanlWdExi?oc=5",
    "nota": "La intervención de la UOM presentó ante la Justicia un informe reservado con observaciones sobre contratos, pagos y posibles conflictos de intereses",
    "origen": "prensa",
-   "otras": []
+   "otras": [
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcmlPb1VleC04MGlaNjFkSGx3ZG80dm9tejhFMTExZnlPcE1WWkFjdkdQLXY4bXNQXzdpT21oNWVGUHhRbVJPTG40UzRxcEMxWTk3Y2lvOHdNdFpaTmVWb1hYd1FNQWRwbGROb3d4bWpoYkZpV0IzMmJQdWQwbHRJY1QxS2NabVY5VTdtMU5wVlp4TFpsWklpaGUzcFBhX0RzTmVzOU5EUjV6MHpoX05NT3BXUFU0al94OVR1MVl4bFlvbkMtdG5tWFBjMl9BbGhva3lVVV9MU1JELThCUzdMNlU2LVoyVFFyNEZDV09CYjJxTExfdVZoZzlHeE5HRUdvSnYtTDVkanlWdExi?oc=5",
+     "fecha": "2026-12-23"
+    }
+   ]
   },
   {
    "id": "prensa-UkdkblYxVT9vYz01",
@@ -729,6 +768,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmJydDVuc3JuN19mVmZ2NVVMb0dLczJoZUVqNjlfTFhmbFBZbk1OQ0hnTHVFYmk3RTZpbEFNdU5LUm1ma1BGOTFCMkQ3YjRvQVpRZkFhZXBfQ1dpWm11eWxLQmdTNlBtZjhXY19URm5KVElBZlg4Sk50cE1EUm5LOVo1MEc1R2ZZVGp1RWFLZ1lFZGVJRkRfRGI1Z0xlRkhzMFdSVlp4d3U2RmxiYm4xaWpGWFY4WGctd0pyMEJkVHEyNDg?oc=5",
      "fecha": "2026-12-24"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmJydDVuc3JuN19mVmZ2NVVMb0dLczJoZUVqNjlfTFhmbFBZbk1OQ0hnTHVFYmk3RTZpbEFNdU5LUm1ma1BGOTFCMkQ3YjRvQVpRZkFhZXBfQ1dpWm11eWxLQmdTNlBtZjhXY19URm5KVElBZlg4Sk50cE1EUm5LOVo1MEc1R2ZZVGp1RWFLZ1lFZGVJRkRfRGI1Z0xlRkhzMFdSVlp4d3U2RmxiYm4xaWpGWFY4WGctd0pyMEJkVHEyNDg?oc=5",
+     "fecha": "2026-12-25"
     }
    ]
   },
@@ -803,6 +847,11 @@
      "fuente": "Notitdf",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHBMNmFUcV9TQkV6bW1rZWZkblFaRkhZZVQ0VDRUSDYwZ1BHNDY5SjNMa2g3S29BeE91VVN0RmU5Vm9WMGVpaUpPSmxmZ2JtZTVwcFloU2VKZnNjQ1N4WF84Y2NNWElzd2hIVFZ0aFA2eVFRU0tvRnZzSWFaTzZTb1hzTFhaT0ROLWY1aFVqbzlkVkdjeElCekhFMmZkSHBMekhqM3JwLXhIMG5MMmlEb1M0a3FnMkQ4VC03Q1lPb0NDSFRPU0pN?oc=5",
      "fecha": "2026-12-14"
+    },
+    {
+     "fuente": "Notitdf",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVHBMNmFUcV9TQkV6bW1rZWZkblFaRkhZZVQ0VDRUSDYwZ1BHNDY5SjNMa2g3S29BeE91VVN0RmU5Vm9WMGVpaUpPSmxmZ2JtZTVwcFloU2VKZnNjQ1N4WF84Y2NNWElzd2hIVFZ0aFA2eVFRU0tvRnZzSWFaTzZTb1hzTFhaT0ROLWY1aFVqbzlkVkdjeElCekhFMmZkSHBMekhqM3JwLXhIMG5MMmlEb1M0a3FnMkQ4VC03Q1lPb0NDSFRPU0pN?oc=5",
+     "fecha": "2026-12-25"
     }
    ]
   },
@@ -1093,6 +1142,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }
