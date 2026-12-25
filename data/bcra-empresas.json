@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "fuente": "BCRA, Central de Deudores (API pública)",
  "nota": "Situación 1 es normal; 2 a 6 indican atrasos crecientes. Cheques rechazados de los últimos 12 meses.",
  "empresas": [
@@ -35,9 +35,7 @@
    "situacionMax": 1,
    "deudaMiles": 128064942,
    "entidades": 15,
-   "cheques12m": 0,
-   "montoCheques12m": 0,
-   "chequesSinPagar": 0
+   "errorCheques": "HTTP 429"
   }
  ]
 }
