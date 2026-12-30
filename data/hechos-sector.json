@@ -1,6 +1,61 @@
 {
  "hechos": [
   {
+   "id": "prensa-zQnpUSE5SP29jPTU",
+   "fecha": "2026-12-30",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "iProfesional",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX0tDVjh6NkdHRE9WRmdTQy1xbFlTVUk4NHZwLWxFU09TMjBGNDcxdW5RYlZScTNXdHF4eUFjdFltbUoxSDNuMlo3ZEZod1JySzZ3aURFanU0Yjc2T0gxU3FYbGVUNlZzLXZZWTNnMlIzdlMyX0NmZVFyN0U5My1XdmQ3bDFyZ1VnMDY2YmRHT0FVdkZOS1hqQWxFZDVTTGtlTnhyS0lWZnhqdU1aVkRvb2lDbE3SAboBQVVfeXFMT0VOZDExQ2xWdnRnOFFSanNlM3VQMWtiSFo1Qks1Qk9vd2lmbVZET1FNZUtUYkZYRUF3MWxVMTFKZk5hOE94Qlh1R0dvTU9pTTB3V1JmVmhmV0tjbEd4WHFJYUpENlVUOXkySFlaZ0kzYmI5RUlsSF9LcktfRUpBWElyQjdENXVSZE96MDk1d0xQRFZNUktwaF9zRy1hejR0dF9KUnBsUndOcldjSHQwU19XS19YX3BzTHNR?oc=5",
+   "nota": "Reforma laboral: qué pasó con la cuota solidaria de la UOM en Automotor",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-RubGZlR2M_b2M9NQ",
+   "fecha": "2026-12-30",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Diario Socialista",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMHNua0MycnJJeGhlOHZzcTloam05QnE4RmxVM0NLU2lpandPRm5nQ3hRdmFRMEZPN0ZoZkJtTUFoREZpQlJCTDI4TXZ1UWZHUm5LWFlybkdmSDdMZWhmV19jWVdqUGdzbnJRMlB3STRJdHFUN1o3QmpySUs4QnJNOHNoT0FpT2tFWGxLNUY5T2NXUDFvY1NPaUVCVnU2aVRCWGZiQjVOQzEyb2IxTnBtdXR3MlY2dXhHV19JNDl0NmlfMlVfMHg5M2lBR0lxcGhlRFFlRmVUZnlfaWwxU29kZmZVTGhTREN4Mm1PcWJOTnlfeGc?oc=5",
+   "nota": "Los trabajadores toman una fábrica en Argentina: montan y venden dos tractores para cobrar parte de tres meses de impagos",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-xvemVVTXo_b2M9NQ",
+   "fecha": "2026-12-29",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "LA17",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMXptMTA1aFA3M2NzTDhsbXRuRXByWm5mZXV2ZmtzdVhvTUVrYUoyX2VnM1VGMHBLUUtEMGkxSDhrWjRhYzFTd2NiZzRVOFdpUDU0cnBYc2o0R2JhUlU5LXVvY0dpOGtpaU4tOFVlMWx2Q2hHU1pwQV9nTTJ1THVIQXJOSGZTWmZEeWpOSW9ScnBQZU02bDQ4Z0lUYWMyMmJ0R2FjN3ZLR2RmVFZXTzQxcEZnNFhpalVZZUFTbHJGWlozeUMz?oc=5",
+   "nota": "Las autopartistas deberán seguir descontando la cuota solidaria de la UOM por orden judicial",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-TE1FTm1kdz9vYz01",
+   "fecha": "2026-12-29",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Noticias Tornquist",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGhUdVpjOW5qbU8wdHNDUFA5TDFPWXdwRHE0NDcwY0lfVzA5c09sVGRxYUV5RVBVQkFmV1VmVHNaeloyTGhuZEVzbTNlckNCb1ZiVE8zWHh3VVlJSWtMRWNZZ0h4M01fMUM4UE5YZnFkdDFKX1lBc1FyTlpBQXd3WkVKaDM0UktRZzVCenJ5bDgtN1JSOU1QY0p2X1BqWjhudjBtVVpLQnBkcFhIaHJLMENmdw?oc=5",
+   "nota": "La Justicia ordenó mantener el aporte solidario del 2% a la UOM",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-dVdFFSVlE_b2M9NQ",
+   "fecha": "2026-12-29",
+   "tipo": "conflicto",
+   "cantidad": null,
+   "fuente": "Radio El Condor",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYjdnN2RUcm9OSDk1RjljRDB0aVhKNi1acjBMUFA4RTNOTkJGeTNDYnl4WDl1NGZ3amRtNkl6TjRFTkhTNGMtWFlsY2ptYjBEUE12VUo5dlJsT0o4WVQwa3plSktPUFo4cjdZUks1ZHp6bF9jRmRRanJjZ1RVeEFNalFvNlFzZWNLaHptMm9VeDh6ZG8xQ0JnQ0JTZTloeWtXczRnNkJ6NlJoR2VINWNkWUtQRVQ?oc=5",
+   "nota": "La UOM logra una cautelar que asegura la cuota solidaria en el sector autopartista",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-kyOWhiVFE_b2M9NQ",
    "fecha": "2026-12-26",
    "tipo": "cierre",
@@ -500,6 +555,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNzV2d285UWdjcGQwWXFTOVg2QWl6SFJzU2RIRzR1c25qUDd5b0R2WlJCaWJpcjg5SEVvUVUzc1JsUk9SUXJ0SG9NczdlbXBIdV9pRnd2NWN6Tlc5ZlJaajYwN01idXJTM3pkbzJqQWdkU0JvLW0weDBpcU9PNjZKUGdJQmVLOTMwQlNfcTUzU1FzWDA2UzMtSHdlcGZ5SVVSaU1vLVgtdk5aZ2RkZXBtdnB6VUlkdkVyMFhOXzdRcG5jT0c3anV0cGdzVjlGdkNST2VUYlZ6RkxHZ2tjLXA2cWZvVVQ0S2toZHBDbV93?oc=5",
      "fecha": "2026-12-14"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNzV2d285UWdjcGQwWXFTOVg2QWl6SFJzU2RIRzR1c25qUDd5b0R2WlJCaWJpcjg5SEVvUVUzc1JsUk9SUXJ0SG9NczdlbXBIdV9pRnd2NWN6Tlc5ZlJaajYwN01idXJTM3pkbzJqQWdkU0JvLW0weDBpcU9PNjZKUGdJQmVLOTMwQlNfcTUzU1FzWDA2UzMtSHdlcGZ5SVVSaU1vLVgtdk5aZ2RkZXBtdnB6VUlkdkVyMFhOXzdRcG5jT0c3anV0cGdzVjlGdkNST2VUYlZ6RkxHZ2tjLXA2cWZvVVQ0S2toZHBDbV93?oc=5",
+     "fecha": "2026-12-30"
     }
    ]
   },
@@ -944,11 +1004,6 @@
     {
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
-     "fecha": "2026-12-15"
-    },
-    {
-     "fuente": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-16"
     },
     {
@@ -1000,6 +1055,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-28"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
+     "fecha": "2026-12-30"
     }
    ]
   },
@@ -1218,6 +1278,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }
