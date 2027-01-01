@@ -1,6 +1,39 @@
 {
  "hechos": [
   {
+   "id": "prensa-XZFhNR2htP29jPTU",
+   "fecha": "2027-01-01",
+   "tipo": "cierre",
+   "cantidad": null,
+   "fuente": "Diario El Norte - San Nicolás",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSDh5XzZYVHhQVVJHNFV6eGRYSGIyM3JfSEFaZkZNVXZJdTJpSWpDcjg3N0ZTUjBkRV9fR0VXNFgwNVBDNmxSRnBLd2Q5NkdhUFVRUGVQc0IzdU1qaElzdnZMcDVfUTJRZUc0bzNHRVlPaUNXMlNRNHZxaWFxaDd6RHZhTFRjSWtrcWttY2oyN0x6c0p4eExMd2E2MXF0V3pjZjBJZGY5NWdXMGhm?oc=5",
+   "nota": "UOM cerró un año de despidos, conflictos salariales y una intervención judicial - Diario El Norte",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-bWh6YUhnND9vYz01",
+   "fecha": "2026-12-31",
+   "tipo": "cierre",
+   "cantidad": null,
+   "fuente": "DeGremiales.com",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdEZtTXpiR2hpSFN1d1JnTDBEY3VNT1pKaU1xbGtBUjh4eHN3LWxuWHotM3c2NHc0dEdnX0hzOW5xc19zcS1mNE1YQWd6STBud1V4RzFmczVmVHZ0U3cyTFZWZHB6RTh6dTBsUzhndzVseGlkVW1zREVIbjRQV0NCTFZjc3ZzNTJxTE5FMGJMWmxpeTZ2NVdZbjg4UDZRTVZMWFBoYTVfc0dBY1JCSVdlLTlWUEVzbi1wNElhakNqNjBvNzNsSlFYUGdqblhKZ3RPTVN6dGRPMlJ6MUNtcjhnNHBJMzdiX195d2FkdHg4eTVWWmhzaHg4?oc=5",
+   "nota": "La UOM Jujuy-Salta cerró un acuerdo con Zapla: la empresa pagará la deuda salarial en 20 cuotas y otorgará aumentos superiores al 80%",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
+   "id": "prensa-R1V5Y2w5dj9vYz01",
+   "fecha": "2026-12-31",
+   "tipo": "cierre",
+   "cantidad": null,
+   "fuente": "Radio Vive",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNanoyMWowTzJZUWZNcFRWYlRGWlEzWFFRc1BkLV9zYTF5bWdfVUhXR3ZzOS1Ed3hlRXVqUy0zbUVldXBDTGQ2UFBIMm9Id1V6aWxmWXdsZkJTY3NiNndtcHJsYWk0dmdNbXBlcXZYUWNJMFZfVnN6SFJSaEVUSzZZSnVYUUx4UU1yTmhUYWpVV2tzclVsR3ZRMzdsMnM3OC1xUzVoYUFqQVRUQ2RzalotN0M4cGdra2dFOXVYMm1ZQUcwcFRJRjR6Rk1YcFdReDFPdVo4djIzay1OSlJySmY2ak11UGxZVFR1UnpxMVNwZTJyX2_SAfMBQVVfeXFMTWp6MjFqME8yWVFmTXBUVmJURlpRM1hRUXNQZC1fc2ExeW1nX1VIV0d2czktRHd4ZUV1alMtM21FZXVwQ0xkNlBQSDJvSHdVemlsZll3bGZCU2NzYjZ3bXBybGFpNHZnTW1wZXF2WFFjSTBWX1ZzekhSUmhFVEs2WUp1WFFMeFFNck5oVGFqVVdrc3JVbEd2UTM3bDJzNzgtcVM1aGFBakFUVENkc2paLTdDOHBna2tnRTl1WDJtWUFHMHBUSUY0ekZNWHBXUXgxT3VaOHYyM2stTkpSckpmNmpNdVBsWVRUdVJ6cTFTcGUycl9v?oc=5",
+   "nota": "“Nuestro cliente no tiene rentabilidad”: la maquinaria agrícola cierra un año dispar y con un aluvión de equipos de China",
+   "origen": "prensa",
+   "otras": []
+  },
+  {
    "id": "prensa-zQnpUSE5SP29jPTU",
    "fecha": "2026-12-30",
    "tipo": "conflicto",
@@ -1038,11 +1071,6 @@
     {
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
-     "fecha": "2026-12-16"
-    },
-    {
-     "fuente": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-18"
     },
     {
@@ -1089,6 +1117,11 @@
      "fuente": "DeGremiales.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
      "fecha": "2026-12-30"
+    },
+    {
+     "fuente": "DeGremiales.com",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYTY4dmZ6MmRiNUZhU05PdjFkWF9YbG10R1BmbDE4NkF5b0thbXBIenJ0WEpPb1VXUFFvT25HZVljNHdES2RYXzZTRDMzQkdaLV9OV0VIaElLTUE5UFhBRlBNWm9Hc3BadGpYMjJMN0Z5OURYS2pZX1lEQkw1Q2JCQ2tIczlCc3FRY1VJUWJZaTViOEMzNlpIUlpFNGV4alFVdTdMYml3RkNfek9ITTR2YU1vbjBScUpKdjRhNlU4RFBPdWdjUFp2MXAwamJ2WFFsTkdKaHhlU2lJUG5p?oc=5",
+     "fecha": "2026-12-31"
     },
     {
      "fuente": "DeGremiales.com",
@@ -1312,6 +1345,6 @@
    "otras": []
   }
  ],
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "nota": "Hechos del sector metalúrgico en empresas que todavía no están en el mapa de plantas, relevados de la prensa. Cada uno con su medio y su link."
 }
